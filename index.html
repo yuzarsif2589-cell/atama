@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hemşire atama takibi</title>
+<meta name="description" content="Hemşire ataması için sıra, tercih, ilan ve haber takibi.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Atama">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#07464c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<link rel="stylesheet" href="yazi.css">
+<style>
+:root,:root[data-theme=light]{--c0:#fff;--c1:#f0f6f3;--c2:#0a2124;--c3:#526b6c;--c4:#dde8e4;--c5:#08686c;--c6:#08686c;--c7:#c23a26;--c8:#8a5a00;--c9:#07464c;--c10:#042c32;--c11:#b9cbc7;--c12:#9db5b1;--c13:#cfdfda;--c14:#4fae9f;--c15:#a9bfbb;--c16:#c9ebe1;--c17:#fff;--c18:#f0f6f3;--c19:#dde8e4;--c20:#0a2b2f;--c21:#fff;--c22:#a5ecda;--c23:#e0a12c;}@media(prefers-color-scheme:dark){:root{--c0:#0a191b;--c1:#132b2e;--c2:#ebf6f4;--c3:#9dbab8;--c4:#21413f;--c5:#69d8ca;--c6:#1d8b8a;--c7:#ff9583;--c8:#f2c35c;--c9:#092f33;--c10:#071e21;--c11:#39595a;--c12:#4d7372;--c13:#2a4c4c;--c14:#3f9a92;--c15:#4d6a69;--c16:#1f4f4c;--c17:#10272b;--c18:#1c3a3e;--c19:#2a4a4c;--c20:#e4f4f1;--c21:#06282c;--c22:#08686c;--c23:#f2c35c;}}:root[data-theme=dark]{--c0:#0a191b;--c1:#132b2e;--c2:#ebf6f4;--c3:#9dbab8;--c4:#21413f;--c5:#69d8ca;--c6:#1d8b8a;--c7:#ff9583;--c8:#f2c35c;--c9:#092f33;--c10:#071e21;--c11:#39595a;--c12:#4d7372;--c13:#2a4c4c;--c14:#3f9a92;--c15:#4d6a69;--c16:#1f4f4c;--c17:#10272b;--c18:#1c3a3e;--c19:#2a4a4c;--c20:#e4f4f1;--c21:#06282c;--c22:#08686c;--c23:#f2c35c;}
+:root{color-scheme:light dark;--bg:var(--c0);--panel:var(--c1);--ink:var(--c2);--soft:var(--c3);--line:var(--c4);--teal:var(--c5);--fill:var(--c6);--hot:var(--c7);--amb:var(--c8);--deep:var(--c9);--deep2:var(--c10);--mint:#a5ecda;--coral:#ff7d69;--nav:62px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}html{background:var(--deep);-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
+body{margin:0;min-height:100dvh;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",-apple-system,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--nav) + 24px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,.num{font-family:"Red Hat Display",-apple-system,system-ui,sans-serif;font-weight:800;line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance}.num{font-variant-numeric:tabular-nums}
+h1{font-size:28px}h2{font-size:22px}h3{font-size:17px;font-weight:700;letter-spacing:-.005em;line-height:1.28}p{margin:0;max-width:62ch}small,.s{font-size:14px;line-height:1.45;color:var(--soft)}a{color:var(--teal)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}[hidden]{display:none!important}.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.w{max-width:760px;margin:auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+.hero{background:linear-gradient(168deg,var(--deep),var(--deep2));color:#fff;padding:calc(18px + env(safe-area-inset-top,0px)) 0 52px}.hero .s,.hero p{color:#cfe9e4}
+.tb{display:flex;align-items:center;gap:10px;min-height:44px}.tb h1{flex:1}.rd{width:44px;height:44px;border:0;border-radius:50%;background:#ffffff1c;color:#fff;display:grid;place-items:center;flex:none;text-decoration:none}
+.sheet{position:relative;margin-top:-28px;background:var(--bg);border-radius:28px 28px 0 0;padding:26px 0 8px}.sec{margin-top:38px}.sec>h2+*{margin-top:14px}.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;padding:4px;border-radius:15px;background:#ffffff1a}.seg button{min-height:44px;border:0;border-radius:11px;background:none;color:inherit;font-weight:600;padding:4px 6px;line-height:1.2;transition:background .2s,color .2s}.seg [aria-pressed=true]{background:#fff;color:#06353a}.seg.l{background:var(--panel)}.seg.l [aria-pressed=true]{background:var(--fill);color:#fff}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border:0;border-radius:15px;padding:0 20px;font-weight:700;text-decoration:none;transition:transform .12s}.b:active,.rd:active{transform:scale(.97)}.b.p{background:var(--fill);color:#fff}.b.c{background:var(--coral);color:#2b0902}.b.g{background:var(--panel);color:var(--teal)}.b:disabled{opacity:.45}.full{width:100%}
+.ln{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;text-decoration:none;color:inherit}.ln>span{flex:1}.ln b{display:block;font-weight:600;line-height:1.3}.ln .i:last-child{width:18px;color:var(--soft)}.ln>.i:first-child{color:var(--teal)}.ln:active{background:var(--panel)}
+.pan{background:var(--panel);border-radius:22px;padding:18px}
+.sw{display:flex;align-items:center;gap:14px;min-height:52px;cursor:pointer}.sw span{flex:1}.sw input{appearance:none;-webkit-appearance:none;width:52px;height:32px;border-radius:16px;background:var(--c11);position:relative;flex:none;margin:0;transition:background .2s;cursor:pointer}.sw input::after{content:"";position:absolute;inset:3px auto 3px 3px;width:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:transform .2s}.sw input:checked{background:var(--fill)}.sw input:checked::after{transform:translateX(20px)}
+.ck{display:flex;gap:14px;align-items:flex-start;min-height:52px;padding:13px 0;cursor:pointer}.ck input{appearance:none;-webkit-appearance:none;width:26px;height:26px;border:2px solid var(--c12);border-radius:50%;flex:none;margin:0;display:grid;place-items:center;cursor:pointer;background:var(--bg)}.ck input:checked{background:var(--fill);border-color:var(--fill)}.ck input:checked::after{content:"";width:11px;height:6px;border:solid #fff;border-width:0 0 2.6px 2.6px;transform:translateY(-2px) rotate(-45deg)}.ck input:disabled{opacity:.35}.ck>span{flex:1}
+.fd{display:block;width:100%;height:52px;border:0;border-radius:14px;background:var(--panel);padding:0 16px;font-size:16px;appearance:none;-webkit-appearance:none;text-align:left}select.fd{padding-right:38px;background:linear-gradient(45deg,transparent 50%,var(--soft) 50%) right 21px center/6px 6px no-repeat,linear-gradient(135deg,var(--soft) 50%,transparent 50%) right 15px center/6px 6px no-repeat,var(--panel)}.lb{display:block;font-weight:600;font-size:14px;margin-bottom:6px}::placeholder{color:var(--soft);opacity:1}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer;touch-action:pan-y}input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--fill) var(--v,50%),var(--c13) 0)}input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--fill) var(--v,50%),var(--c13) 0)}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;margin-top:-11px;box-shadow:0 1px 2px #0003,0 3px 10px #0003}input[type=range]::-moz-range-thumb{width:30px;height:30px;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0003,0 3px 10px #0003}input[type=date]{display:flex;align-items:center}input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}input[type=date]::-webkit-datetime-edit{padding:0}
+details.d>summary{display:flex;align-items:center;justify-content:space-between;min-height:56px;font-weight:600;cursor:pointer;list-style:none;border-bottom:1px solid var(--line)}.d>summary::-webkit-details-marker{display:none}.d>summary .i{width:18px;color:var(--soft);transform:rotate(90deg);transition:transform .2s}.d[open]>summary .i{transform:rotate(-90deg)}.d>div{padding:16px 0 4px}.d p+p{margin-top:12px}
+.y{color:var(--teal)}.m{color:var(--amb)}.n{color:var(--hot)}.x{color:var(--soft)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}.view{animation:in .28s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-chance" viewBox="0 0 24 24"><path d="M3 18c4.500 0 5-12 9-12s4.500 12 9 12M12 6v12"/></symbol>
+<symbol id="i-ad" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8.500 3v4M15.500 3v4M4 10.500h16M9 15.500l2.200 2.200 4-4.200"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4.500 5l1.200-1v4M4 11h2.400L4 14h2.500M4 17h2.500l-1.300 1.500L6.500 20"/></symbol>
+<symbol id="i-hosp" viewBox="0 0 24 24"><path d="M5 21V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v15M3 21h18M12 8v5M9.500 10.500h5M10 21v-4h4v4"/></symbol>
+<symbol id="i-news" viewBox="0 0 24 24"><path d="M4 6a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13H6a2 2 0 0 1-2-2zM17 10h3v7a2 2 0 0 1-2 2M7.500 9h6M7.500 12.500h6M7.500 16h3.500"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c1-4 4-5.500 7.500-5.500s6.500 1.500 7.500 5.500"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+<symbol id="i-grip" viewBox="0 0 24 24"><path d="M5 8h14M5 12h14M5 16h14"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.200 5.300L20 10l-4.300 3.800L17 19.500 12 16.400 7 19.500l1.300-5.700L4 10l5.800-.7z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</defs></svg>
+<main>
+
+<div id="v-sansim" class="view">
+<style>
+.rk{display:flex;align-items:center;gap:6px;height:44px;border-radius:22px;background:#ffffff1c;padding:0 14px;cursor:text}.rk input{width:74px;border:0;background:none;color:#fff;font:700 18px "Red Hat Display",system-ui,sans-serif;text-align:right;padding:0;outline:0}.rk:focus-within{background:#ffffff38}.rk .i{width:16px;opacity:.75}
+#rs{margin-top:16px}.huge{margin-top:24px}.huge .num{display:block;font-size:clamp(92px,30vw,136px);line-height:.84;letter-spacing:-.025em;white-space:nowrap;margin-left:-.03em}.huge p{font-size:16px;line-height:1.4;margin-top:14px;min-height:2.8em;max-width:34ch}.num sub{font-size:.42em;vertical-align:baseline;letter-spacing:0;margin-left:.12em}
+#cv{display:block;width:100%;height:196px;margin-top:8px;overflow:visible}#cv text{font:600 14px "Red Hat Text",system-ui,sans-serif;fill:#fff}#cv .t{font-size:13px;font-weight:500;fill:#a9cec8}
+#v-sansim .hero{padding-bottom:44px;overflow:hidden}
+</style>
+<div class="hero"><div class="w"><div class="tb"><h1>Şansım</h1><label class="rk"><input id="rank" inputmode="numeric" autocomplete="off" aria-label="Hemşirelik lisans branş sıran"><svg class="i"><use href="#i-pen"/></svg></label></div>
+<div class="seg" id="rs" role="group" aria-label="Alım"><button data-r="0" aria-pressed="true">1. alım</button><button data-r="1" aria-pressed="false">2. alım</button><button data-r="2" aria-pressed="false">3. alım</button></div>
+<div class="huge"><span class="num" id="big"></span><p id="bigt"></p></div></div>
+<svg id="cv" role="img"></svg></div>
+<div class="sheet"><div class="w">
+<label class="sw"><span><b style="font-weight:600">Listeme İstanbul'u yazacağım</b><br><small>Kapatırsan yalnızca diğer illere göre hesaplar</small></span><input type="checkbox" role="switch" id="ist" checked></label>
+<a class="b c full" href="#tercihim" style="margin-top:14px">Tercihlerini kur ve dene</a>
+<div class="sec"><h2>Sırada ne var</h2><div id="next"></div></div>
+<style>.hist{display:grid;gap:20px}.hr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;line-height:1.3}.hr b{font-weight:600}.hr .br{grid-column:1/-1;height:14px;border-radius:7px;margin:3px 0 2px}.hr .br u{border-radius:7px}.hr .b1{color:var(--c14)}.hr .b0{color:var(--c15)}</style>
+<div class="sec"><h2>Bu sırayla önceki alımlarda</h2><p class="s">Çubuk atamanın indiği yaklaşık son sıra, kırmızı çizgi senin sıran.</p><div class="hist" id="hist" style="margin-top:18px"></div></div>
+<div class="sec"><details class="d"><summary>Kadro sayısını değiştir<svg class="i"><use href="#i-go"/></svg></summary><div><p class="s" id="kadroNote">Bakanlık toplam 12.966 hemşire açıkladı. Lisans payı geçmiş oranla (%87) tahmin edildi.</p><div id="sliders"></div><button class="b g" id="reset" style="margin-top:8px">Başlangıç değerlerine dön</button></div></details>
+<details class="d"><summary>Hesap nasıl yapılıyor?<svg class="i"><use href="#i-go"/></svg></summary><div><p>Son yerleşen sıra, açılan toplam lisans kadrosunun geçmişte 7.300 ile 10.000 arası gerisinde kaldı. Uygulama bu farkın ortalamasını (yaklaşık 8.700) yeni kadroya ekler. Eğri, atamanın nerede bitebileceğini gösterir. Eğrinin senin sırandan sonraki kısmı yerleşme ihtimalindir.</p><p>2. ve 3. alımın yapılacağı açıklanmadı. O yüzdeler, alımlar yapılırsa o alıma kadar yerleşme ihtimalidir. Bunlar tahmindir, ÖSYM sonucu değildir.</p><p class="s">Sıra verileri: kpssrobotu.com derlemesi ve aday beyanları. Kadrolar: ÖSYM verilerinden derlenmiştir.</p></div></details></div>
+</div></div></div>
+
+<div id="v-ilanlar" class="view" hidden>
+<style>
+.ad+.ad{margin-top:14px}.ad .t{display:flex;gap:16px;align-items:center}.ad .t>div:last-child{flex:1}.dy{width:66px;height:70px;border-radius:18px;background:var(--bg);display:grid;place-content:center;text-align:center;flex:none}.dy .num{font-size:30px;line-height:1}.dy small{font-size:13px;line-height:1.2}.ad h3{font-size:19px}.fit{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin-top:14px;line-height:1.35}.fit .i{width:20px;height:20px;margin-top:1px}
+.ad ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}.ad li{padding-left:18px;position:relative;line-height:1.4}.ad li::before{content:"";position:absolute;left:2px;top:.58em;width:6px;height:6px;border-radius:50%;background:var(--teal)}.ad .bt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.ad .b{padding:0 10px}.ad .b.g{background:var(--bg)}.ad .b[aria-pressed=true]{background:var(--c16)}
+.cal{display:grid;grid-template-columns:52px 14px minmax(0,1fr);gap:0 14px}.cal>b{text-align:center;line-height:1}.cal>b .num{font-size:24px;display:block}.cal>b small{font-size:13px;font-weight:500}.cal>i{position:relative;background:linear-gradient(var(--line),var(--line)) center/2px 100% no-repeat}.cal>i::before{content:"";position:absolute;top:4px;left:1px;width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px var(--bg)}.cal.q>i::before{background:var(--bg);border:2px solid var(--soft)}.cal:last-child>i{background:none}.cal div{padding-bottom:24px}.cal strong{display:block;font-weight:600;line-height:1.3}
+</style>
+<div class="hero"><div class="w"><div class="tb"><h1>Açık ilanlar</h1><button class="rd" data-open="prof" aria-label="Bilgilerim"><svg class="i"><use href="#i-user"/></svg></button></div><p id="adLead" style="margin-top:4px">Yükleniyor…</p></div></div>
+<div class="sheet"><div class="w"><div id="ads"><p class="s">Yükleniyor…</p></div><div class="sec"><h2>Takvim</h2><div id="cal" style="margin-top:20px"><p class="s">Yükleniyor…</p></div></div></div></div></div>
+
+<div id="v-tercihim" class="view" hidden>
+<style>
+#tips{scroll-margin-top:22px}#abc button{min-height:58px}#abc b{display:block;font:800 19px/1.15 "Red Hat Display",system-ui,sans-serif}#abc small{color:inherit;opacity:.8;font-size:13px}
+.sum{display:flex;align-items:center;gap:16px;margin:20px 0 18px}.sum .num{font-size:clamp(58px,18vw,76px);line-height:.9;letter-spacing:-.02em;flex:none}.sum p{font-size:15px;line-height:1.38}
+.ls{list-style:none;margin:6px 0 0;padding:0}.li{display:grid;grid-template-columns:34px minmax(0,1fr) 48px;align-items:center;background:var(--bg);border-bottom:1px solid var(--line);position:relative}.li>.num{font-size:18px;color:var(--soft)}.li .rm{display:none;width:34px;height:52px;border:0;background:none;padding:0}.li .rm .i{width:24px;height:24px;padding:3px;border-radius:50%;background:var(--hot);color:var(--bg);stroke-width:3.500;display:block}.ed .li .rm{display:block}.ed .li>.num{display:none}
+.ro{border:0;background:none;text-align:left;padding:14px 0;display:block;width:100%}.ro:active{opacity:.6}.ro .a{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.ro .a b{font-weight:700;line-height:1.28}.ro .a em{font-style:normal;font-weight:700;font-size:14px;flex:none}.ro small{display:block;margin-top:2px}
+.br{display:block;position:relative;height:8px;border-radius:4px;background:var(--panel);margin-top:9px}.br u{position:absolute;inset:0 auto 0 0;border-radius:4px;background:currentColor;opacity:.75}.br s{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1.500px;border-radius:2px;background:var(--coral);box-shadow:0 0 0 2px var(--bg)}
+.dg{height:100%;min-height:60px;width:48px;border:0;background:none;color:var(--soft);touch-action:none;cursor:grab;display:grid;place-items:center;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.li.mv{z-index:3;background:var(--panel);box-shadow:0 0 0 8px var(--panel),0 14px 36px 8px #02202440;border-radius:10px;border-color:transparent}.li.mv .br{background:var(--bg)}.sh .li:not(.mv){transition:transform .18s}.sh{-webkit-user-select:none;user-select:none}
+.ac{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}.ac .b{padding:0 8px}
+.tip{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center;justify-content:space-between;line-height:1.42}.tip>div{flex:1}.tip .b{min-height:44px}
+</style>
+<div class="hero"><div class="w"><div class="tb"><h1>Tercih listem</h1><button class="rd" data-open="prof" aria-label="Bilgilerim"><svg class="i"><use href="#i-user"/></svg></button></div>
+<div class="seg" id="abc" role="group" aria-label="Listelerim" style="margin-top:14px"></div>
+<div class="sum"><span class="num" id="lp"></span><p id="ls"></p></div><button class="b c full" id="run" style="min-height:56px;font-size:18px">Yerleştirmeyi başlat</button></div></div>
+<div class="sheet"><div class="w"><div class="hd"><h2>Tercih sıram</h2><button class="b g" id="edit" aria-pressed="false" style="min-height:44px;padding:0 16px">Düzenle</button></div>
+<p class="s" id="lr"></p><ol class="ls" id="list"></ol>
+<button class="b p full" id="add" style="margin-top:18px"><svg class="i"><use href="#i-plus"/></svg>Hastane ekle</button>
+<div class="ac"><button class="b g" id="opt">Listemi iyileştir</button><button class="b g" id="sug">Örnek liste kur</button><span id="cp" style="display:contents"></span></div><button class="b full n" id="clr" style="background:none;margin-top:6px">Listeyi temizle</button>
+<div id="tips" aria-live="polite" style="margin-top:26px"></div>
+<a class="ln" href="#atama-sonrasi" style="margin-top:22px;border-top:1px solid var(--line)"><svg class="i"><use href="#i-ad"/></svg><span><b>Atama sonrası</b><small>Adımlar, evraklar, maaş ve tayin</small></span><svg class="i"><use href="#i-go"/></svg></a>
+<p class="s" id="sv" role="status" style="margin-top:18px"></p><p class="s" style="margin-top:8px">Yüzdeler geçen alımın sonuçlarına dayanan tahmindir. Önceki merkezi yerleştirmede sınır 30 tercihti, bu alımın sınırını kılavuzdan kontrol et. Bu liste ÖSYM'ye gönderilmez.</p></div></div></div>
+
+<div id="v-atama-sonrasi" class="view" hidden>
+<style>.tl .ck{position:relative}.tl .ck:not(:last-child)::before{content:"";position:absolute;left:12px;top:39px;bottom:-13px;width:2px;background:var(--line)}.pg{height:8px;border-radius:4px;background:var(--panel);overflow:hidden;margin:12px 0 6px}.pg i{display:block;height:100%;background:var(--fill);border-radius:4px;transition:width .3s}
+.mny .num{font-size:clamp(38px,12vw,52px)}.stk{display:flex;gap:3px;height:22px;margin:16px 0}.stk i{border-radius:5px;transition:flex-grow .2s}.pl{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:center;margin:0}.pl i{width:12px;height:12px;border-radius:4px}.pl dd{margin:0;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.fa{padding:16px 0;border-bottom:1px solid var(--line)}.fa b{display:block;font-weight:700;margin-bottom:2px}</style>
+<div class="hero"><div class="w"><div class="tb"><a class="rd" href="#tercihim" aria-label="Tercih listeme dön"><svg class="i"><use href="#i-back"/></svg></a><h1>Atama sonrası</h1></div><p style="margin-top:8px">Sonuçtan göreve başlamaya, maaştan tayine.</p></div></div>
+<div class="sheet"><div class="w"><h2>Adım adım</h2><p class="s" style="margin-top:6px">Tarihler geçen alımdan (KPSS 2025/5). Kılavuzdan göreve başlamaya yaklaşık 3,5 ay sürdü.</p><div id="steps" class="tl" style="margin-top:10px"></div>
+<div class="sec"><div class="hd"><h2>Evraklar</h2><b id="dn"></b></div><div class="pg"><i id="dp"></i></div><div id="docs"></div><p class="s">KPSS 2025/5'te Bakanlığın istediği liste (kaynak: Karar). Bu alımda değişebilir.</p></div>
+<div class="sec"><h2>Maaş</h2><div class="pan mny"><span class="num" id="np"></span><p class="s">ayda ele geçen yaklaşık tutar</p><div class="stk" id="stk" aria-hidden="true"></div><dl class="pl" id="pl"></dl>
+<label class="lb" for="nh" style="display:flex;justify-content:space-between;font-size:16px;margin:20px 0 0"><span>Aylık ücretli nöbet</span><b id="no"></b></label><input type="range" id="nh" min="0" max="130" step="2" value="40"><label class="sw"><span>Yoğun bakım, acil gibi riskli birim</span><input type="checkbox" role="switch" id="rb"></label></div>
+<details class="d"><summary>Bu hesap neye dayanıyor?<svg class="i"><use href="#i-go"/></svg></summary><div><p class="s">Temmuz-Aralık 2026 için yaklaşık hesap. Temel maaş, ikinci sözleşme yılındaki bekâr ve çocuksuz sözleşmeli hemşire örneği. Taban ek ödemeyi kaynaklar farklı veriyor, yuvarlandı. Nöbet gündüz saat ücretiyle hesaplandı, gece ve bayram daha yüksek. Yalnızca aylık mesaiyi aşan saatler ücretli nöbet sayılır. Teşvik ödemesi dahil değil. Ocakta zamla değişecek. Kaynaklar: Hep-Sen, İşin Olsa, attyiz, saglikpersoneliyiz.</p></div></details></div>
+<div class="sec"><h2>Kadro ve tayin</h2><div><div class="fa"><b>İlk 3 yıl sözleşmelisin</b>Bu sürede can güvenliği ve sağlık dışında başka yere atanamazsın.</div><div class="fa"><b>3 yıl dolunca kadro için 30 günün var</b>Geçiş kendiliğinden olmaz, yazılı talep vermen gerekir.</div><div class="fa"><b>Kadrodan sonra 1 yıl daha aynı yerdesin</b>İsteğe bağlı tayin pratikte 4. yılın sonunda açılır.</div><div class="fa"><b>Eş durumu tartışmalı</b>Kaynaklar sözleşmeliyken eş durumu hakkı konusunda çelişiyor. Evliysen İl Sağlık Müdürlüğüne sor.</div><div class="fa"><b>İstifa edersen 1 yıl beklersin</b>Sözleşmeni kendin bitirirsen 1 yıl yeniden sözleşmeli olarak atanamazsın.</div></div><p class="s" style="margin-top:14px">657 sayılı Kanun 4/B ve Sözleşmeli Personel Esasları özetidir. Kaynak: ayboga.av.tr. Kesin bilgi için Bakanlığa danış.</p></div></div></div></div>
+
+<div id="v-hastaneler" class="view" hidden>
+<style>
+.sr{position:sticky;top:0;z-index:2;background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) minmax(134px,.75fr);gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 0 10px;margin-top:8px}
+.ho{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;padding:14px 0}.ho:active{background:var(--panel)}.ho b{font-weight:700;line-height:1.28}.ho em{font-style:normal;font-weight:700;text-align:right}.ho small:last-child{text-align:right}.ho .st{color:var(--teal);font-weight:600}
+.wt{padding:18px 0;border-bottom:1px solid var(--line)}.wt h3{font-size:19px}.wt b{display:block;color:var(--teal);font-weight:600;margin:3px 0}.wt a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.ct{margin-top:14px}.ct .h{display:flex;justify-content:space-between;align-items:center}.ct h3{font-size:21px}.ct .rd{background:none;color:var(--soft)}.ct .br{height:12px;border-radius:6px;background:var(--bg);margin:6px 0 12px;color:var(--teal)}.ct .br u{border-radius:6px}
+</style>
+<div class="hero"><div class="w"><div class="tb"><h1>Hastaneler</h1><button class="rd" data-open="prof" aria-label="Bilgilerim"><svg class="i"><use href="#i-user"/></svg></button></div><p id="hosLead" style="margin-top:4px">Yeni açılan birimler bu alımda öncelikli.</p><div class="seg" id="hv" role="group" aria-label="Görünüm" style="margin-top:16px"><button data-v="sira" aria-pressed="true">Sıralar</button><button data-v="yeni" aria-pressed="false">Yeni açılan</button><button data-v="sehir" aria-pressed="false">Şehirler</button></div></div></div>
+<div class="sheet"><div class="w">
+<div id="h-sira"><p class="s" id="kl"></p><div class="sr"><input class="fd" id="q" type="search" placeholder="Hastane ara" aria-label="Hastane ara"><select class="fd" id="il" aria-label="İl"></select></div><div id="hos"></div><button class="b g full" id="more" style="margin-top:18px">Daha fazla göster</button><p class="s" style="margin-top:18px">KPSS 2025/5'te lisans hemşire alan hastaneler, aile sağlığı merkezleri hariç. Kaynak: tabanpuanlari.tr. Taban puanlar yaklaşık sıraya çevrildi, kadrolar değişirse sıralar da değişir. 1-2 kadrolu yerlerde sıra çok oynar. Önceki kılavuzlarda lisans hemşirelik 4605 nitelik koduyla aranıyordu.</p></div>
+<div id="h-yeni" hidden><h2>Kadro açması beklenenler</h2><p class="s" style="margin-top:6px">Resmî kadro sayısı ÖSYM kılavuzuyla belli olacak.</p><div id="watch"><p class="s">Yükleniyor…</p></div></div>
+<div id="h-sehir" hidden><h2>Nerede yaşarsın?</h2><p class="s" style="margin-top:6px">Kirayı, ailene uzaklığı ve en olası hastaneyi kıyasla.</p><select class="fd" id="addC" aria-label="Şehir ekle" style="margin-top:16px"></select><div id="cities"></div><p class="s" style="margin-top:16px">Ortalama kira Şubat 2026 verisi (kaynak: Karar, Endeksa), bugün daha yüksek. Oran 74.436 TL temel maaşa göre, ek ödeme ve nöbet hariç. Uzaklık kuş uçuşu.</p></div>
+</div></div></div>
+
+<div id="v-haberler" class="view" hidden>
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;margin-inline:-20px;padding:0 20px 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;min-height:44px;border:0;border-radius:22px;background:var(--panel);padding:0 18px;font-weight:600}.chips [aria-pressed=true]{background:var(--fill);color:#fff}
+.nw{display:block;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}.nw:active{opacity:.6}.nw small{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}.nw h3{font-size:18px;margin:5px 0 4px}.nw:first-child h3{font:800 27px/1.14 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.015em;margin:8px 0}.nw p{color:var(--soft);line-height:1.45}.nw:first-child p{color:inherit}.of{display:inline-flex;align-items:center;gap:4px;color:var(--teal);font-weight:700}.of .i{width:15px;height:15px;stroke-width:3}
+.src{columns:2 150px;column-gap:20px;padding:0;margin:0 0 14px;list-style:none}.src a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+</style>
+<div class="hero"><div class="w"><div class="tb"><h1>Haberler</h1></div><p id="upd" style="margin-top:4px">Yükleniyor…</p></div></div>
+<div class="sheet"><div class="w"><div class="chips" id="chips" role="group" aria-label="Haber türü"></div><div id="news"><p class="s">Yükleniyor…</p></div><div class="sec"><details class="d"><summary>Taranan 19 kaynak<svg class="i"><use href="#i-go"/></svg></summary><div><h3>Resmî</h3><ul class="src" id="so"></ul><h3>Haber ve kamu personeli siteleri</h3><ul class="src" id="sn"></ul></div></details></div></div></div></div>
+</main>
+<style>body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:4}</style>
+
+<style>
+nav{position:fixed;inset:auto 0 0 0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px max(6px,calc(50vw - 300px)) calc(4px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 95%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.600);backdrop-filter:blur(20px) saturate(1.600);border-top:1px solid var(--line);-webkit-user-select:none;user-select:none}
+nav a{display:grid;justify-items:center;align-content:center;gap:3px;min-height:52px;text-decoration:none;color:var(--soft);font-size:13px;line-height:1.2;font-weight:500;letter-spacing:-.01em}nav .i{width:25px;height:25px}nav a[aria-current]{color:var(--teal);font-weight:700}nav a[aria-current] .i{stroke-width:2.400}nav a:active .i{transform:scale(.9)}@media(max-width:345px){nav a{font-size:11.500px}}
+dialog{--bg:var(--c17);--panel:var(--c18);--line:var(--c19);border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:min(92dvh,900px);border-radius:28px 28px 0 0;background:var(--bg);color:inherit;overflow:hidden;overscroll-behavior:contain}dialog[open]{display:flex;flex-direction:column;animation:up .34s cubic-bezier(.2,.85,.25,1)}dialog:focus{outline:0}dialog::backdrop{background:#01151899;animation:fd .25s}dialog.bye{transform:translateY(105%);transition:transform .2s ease-in}dialog.bye::backdrop{opacity:0;transition:opacity .2s}@keyframes up{from{transform:translateY(60%);opacity:.4}}@keyframes fd{from{opacity:0}}
+.gh{flex:none;padding:10px 20px 12px;touch-action:none;position:relative}.gh::before{content:"";display:block;width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 12px}.gh>div{display:flex;align-items:center;gap:12px}.gh h2{flex:1;font-size:24px}.gh .rd{background:var(--panel);color:inherit}.bd{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:0 20px 24px;flex:1}.ft{flex:none;padding:12px 20px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:10px;grid-auto-flow:column;grid-auto-columns:1fr}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(var(--nav) + 18px + env(safe-area-inset-bottom,0px));z-index:6;max-width:480px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:6px 8px 6px 18px;border-radius:17px;background:var(--c20);color:var(--c21);font-weight:500;animation:in .25s}#toast button{border:0;background:none;min-height:44px;padding:0 14px;font-weight:700;color:var(--c22)}
+</style>
+<nav aria-label="Bölümler"><a href="#sansim"><svg class="i"><use href="#i-chance"/></svg>Şansım</a><a href="#ilanlar"><svg class="i"><use href="#i-ad"/></svg>İlanlar</a><a href="#tercihim"><svg class="i"><use href="#i-list"/></svg>Tercihim</a><a href="#hastaneler"><svg class="i"><use href="#i-hosp"/></svg>Hastaneler</a><a href="#haberler"><svg class="i"><use href="#i-news"/></svg>Haberler</a></nav>
+<div id="toast" role="status" hidden><span></span><button>Geri al</button></div>
+
+<dialog id="prof" aria-labelledby="pr-h"><div class="gh"><div><h2 id="pr-h">Bilgilerim</h2><button class="rd" data-close aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div></div><div class="bd" style="display:grid;gap:18px;align-content:start"><p class="s">Yalnızca sen görürsün. İlanlara uygunluk ve şehir kıyası bunlarla hesaplanır.</p>
+<div><label class="lb" for="rank2">Hemşirelik lisans branş sıran</label><input class="fd" id="rank2" inputmode="numeric" autocomplete="off"></div><div><label class="lb" for="dob">Doğum tarihin</label><input class="fd" type="date" id="dob"></div><div><label class="lb" for="home">Ailenin yaşadığı il</label><select class="fd" id="home"></select></div>
+<style>.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.pick button{display:flex;align-items:center;gap:6px;min-height:44px;border:0;border-radius:22px;background:var(--fill);color:#fff;padding:0 12px 0 16px;font-weight:600}.pick .i{width:16px}</style>
+<div><label class="lb" for="addIl">En çok istediğin iller</label><select class="fd" id="addIl"></select><div class="pick" id="iller"></div></div><details class="d"><summary>Listelerimi başka yere taşı<svg class="i"><use href="#i-go"/></svg></summary><div style="display:grid;gap:12px"><p class="s">Kodu kopyala, öteki telefonda aynı yere yapıştır. Sıran, listelerin ve notların birlikte gider.</p><button class="b g full" id="bkC">Kodu kopyala</button><div><label class="lb" for="bkI">Kodu yapıştır</label><textarea id="bkI" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></div><button class="b g full" id="bkR">Geri yükle</button><p class="s" id="bkM" role="status"></p></div></details></div><div class="ft"><button class="b p" data-close>Tamam</button></div></dialog>
+
+<dialog id="pick" aria-labelledby="pk-h" style="height:min(92dvh,900px)"><div class="gh"><div><h2 id="pk-h">Hastane seç</h2><button class="rd" data-close aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div></div>
+<style>.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(134px,.75fr);gap:10px;padding:0 20px 12px;border-bottom:1px solid var(--line);flex:none}#pk .ck{border-bottom:1px solid var(--line);align-items:center}#pk .ck>span{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px}#pk b{font-weight:600;line-height:1.28}#pk em{font-style:normal;font-weight:700;text-align:right}#pk small:last-child{text-align:right}</style>
+<div class="pf"><input class="fd" id="pq" type="search" placeholder="Hastane ara" aria-label="Seçmek için hastane ara"><select class="fd" id="pil" aria-label="Seçmek için il"></select></div><div class="bd"><div id="pk"></div><button class="b g full" id="pm" style="margin-top:16px">Daha fazla göster</button></div><div class="ft"><button class="b p" data-close id="pd"></button></div></dialog>
+
+<dialog id="hosp" aria-labelledby="hh"><div class="gh"><div><h2 id="hh"></h2><button class="rd" data-close aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div></div>
+<style>.vd{margin-top:2px}.vd .num{font-size:30px}.vd .br{height:14px;border-radius:7px;margin:16px 0 8px}.vd .br u{border-radius:7px}.vd .ft2{display:flex;justify-content:space-between;gap:12px}.kv{display:grid;grid-template-columns:auto minmax(0,1fr);margin:20px 0 0}.kv dt,.kv dd{padding:13px 0;border-bottom:1px solid var(--line);margin:0}.kv dt{color:var(--soft);padding-right:16px}.kv dd{text-align:right;font-weight:600}.mvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}.mvs .b{padding:0 6px;font-size:15px}textarea{display:block;width:100%;min-height:92px;border:0;border-radius:14px;background:var(--panel);font-size:16px;padding:14px 16px;resize:vertical}</style>
+<div class="bd"><div id="hd"></div><label class="lb" for="note" style="margin-top:22px">Notum</label><textarea id="note" maxlength="500" placeholder="Örnek: Arkadaşım burada çalışıyor, lojmanı sor"></textarea></div><div class="ft" id="hf"></div></dialog>
+
+<dialog id="res" aria-labelledby="rt" style="height:min(92dvh,900px)"><div class="gh"><div><p class="s" style="flex:1">Simülasyon, resmî ÖSYM sonucu değildir</p><button class="rd" data-close aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div></div>
+<style>
+#ra{height:100%;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding-bottom:40px}#ra .rg{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--bg) 88%,transparent 89%),conic-gradient(var(--teal) var(--p,0%),var(--panel) 0)}#ra .num{font-size:52px}#ra h2{min-height:54px;max-width:280px;display:grid;place-items:center}
+.win{border-radius:24px;padding:26px 22px;background:linear-gradient(165deg,#b4f1e1,#8fdfcb);color:#05302f;animation:pop .45s cubic-bezier(.2,1.300,.4,1)}.win.no{background:var(--panel);color:inherit}.win h2{font-size:clamp(28px,8.500vw,38px);margin:14px 0 8px}.win .o{width:54px;height:54px;border-radius:50%;background:#05302f;color:#a5ecda;display:grid;place-items:center}.win.no .o{background:var(--hot);color:var(--bg)}.win .o .i{width:30px;height:30px;stroke-width:2.800;stroke-dasharray:40;animation:dr .6s .2s both}@keyframes pop{from{transform:scale(.9);opacity:0}}@keyframes dr{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+.mn{display:grid;gap:15px;margin-top:16px}.mn div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;line-height:1.3}.mn span{font-weight:500}.mn i{grid-column:1/-1;height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.mn u{display:block;height:100%;border-radius:5px;background:var(--teal)}.mn .z u{background:var(--coral)}
+.ou{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}.ou .num{font-size:17px;color:var(--soft)}.ou b{font-weight:600;line-height:1.28;display:block}.ou>span:last-child{font-weight:600;font-size:14px;text-align:right}.ou.off{opacity:.55}.ou.hit b,.ou.hit>span:last-child{color:var(--teal);font-weight:700}
+</style>
+<div class="bd"><div id="ra" aria-hidden="true"><div class="rg"><span class="num" id="rn"></span></div><h2 id="rh"></h2><p class="s">Sırana göre tek tek bakılıyor</p></div><div id="rb2" hidden><div aria-live="polite" id="win"></div><div class="sec"><h2>Aynı listeyle 1.000 deneme</h2><p class="s" style="margin-top:6px">Asıl bakman gereken yer burası. Tek deneme her seferinde değişir.</p><div class="mn" id="rm"></div></div><label class="sw" style="margin-top:22px"><span>Yeni şehir hastaneleri de kadro açsın<br><small>Son sıraları varsayımdır</small></span><input type="checkbox" role="switch" id="yn" checked></label><div class="sec"><h2>Tercih tercih</h2><div id="ro" style="margin-top:6px"></div></div></div></div><div class="ft"><button class="b p" id="rr">Tekrar dene</button></div></dialog>
+<script>
+// Girişsiz sürüm: haber ve ilanlar yanındaki data.json dosyasından okunur, listeler yalnızca bu telefonda durur.
+(()=>{const subs=[];let D=null,last=0,raw='';
+ const snap=(d,id)=>({id,exists:d!=null,data:()=>d,metadata:{fromCache:false}});
+ const give=([k,f])=>f(k==='meta'?snap(D.meta,'alim'):{docs:(Array.isArray(D[k])?D[k]:[]).map((x,i)=>snap(x,String(x.id||i)))});
+ async function load(){const r=await fetch('data.json?t='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)throw Error(r.status);const t=await r.text();last=Date.now();if(t===raw)return;D=JSON.parse(t);raw=t;subs.forEach(give)}
+ const on=k=>({onSnapshot(f,err){const s=[k,f];subs.push(s);if(D)give(s);else first.catch(e=>err&&err(e))}});
+ const first=load();first.catch(()=>{});
+ const again=()=>{if(!document.hidden&&Date.now()-last>6e5)load().catch(()=>{})};
+ document.addEventListener('visibilitychange',again);setInterval(again,18e5);addEventListener('online',()=>load().catch(()=>{}));
+ window.claude={use:async n=>n==='db'?{collection:on,doc:()=>on('meta')}:null};
+ if('serviceWorker'in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+ navigator.storage?.persist?.().catch(()=>{});
+})();
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),n=x=>Math.round(x).toLocaleString('tr-TR'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const tr=s=>String(s).toLocaleLowerCase('tr-TR');
+const DEF={k:[11280,5400,5000]};
+let S={rank:16800,ist:true,k:[...DEF.k],touched:false,dob:'',iller:[],list:[],docs:[],done:[],alt:{A:[],B:[],C:[]},cur:'A',home:'',cities:['İstanbul','Trabzon'],notes:{}},official=null,db=null,me=null;
+const GAP=8700,SD=[2700,3100,3500],MAX=36000;
+// normal dağılım
+const phi=z=>{const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2);const p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p};
+const cutAll=i=>S.k.slice(0,i+1).reduce((a,b)=>a+b,0)+GAP;
+const cut=i=>S.ist?cutAll(i):S.k.slice(0,i+1).reduce((a,b)=>a+b,0)*.7+GAP*.75;
+const prob=i=>phi((cut(i)-S.rank)/SD[i]);
+const pct=p=>p>.95?'%95+':p<.05?'%5 altı':'%'+Math.round(p*100);
+const HIST=[['KPSS 2022, 1. alım',4998,15000],['KPSS 2022, 2. alım',5202,18000],['KPSS 2022, 3. alım',13000,32000],['KPSS 2024, 1. alım',6628,16400],['KPSS 2024, 2. alım',5598,19400]];
+const NAME=['1. alımda','2. alıma kadar','3. alıma kadar'];
+// 2024 KPSS sıra → puan (aday beyanları)
+const RP=[[1,95.25],[4132,81.12],[16383,75.065],[18001,74.48],[19500,73.85],[28546,69.21],[40000,64]];
+const eqScore=()=>{const r=Math.min(40000,Math.max(1,S.rank/cutAll(0)*16383));for(let i=1;i<RP.length;i++)if(r<=RP[i][0]){const[a,b]=RP[i-1],[c,d]=RP[i];return b+(d-b)*(r-a)/(c-a)}return 64};
+let H=`İstanbul|Başakşehir Çam ve Sakura Şehir|395|76.14
+İstanbul|Bakırköy Dr. Sadi Konuk EAH|65|76.24
+İstanbul|Bağcılar EAH|60|75.76
+İstanbul|Gaziosmanpaşa EAH|52|75.90
+İstanbul|İstanbul EAH|26|75.98
+İstanbul|Haseki EAH|76|76.00
+İstanbul|Taksim EAH|22|76.02
+İstanbul|Kanuni Sultan Süleyman EAH|70|76.02
+İstanbul|Şişli Hamidiye Etfal EAH|102|76.03
+İstanbul|Yedikule Göğüs Hastalıkları EAH|37|76.03
+İstanbul|Mehmet Akif Ersoy Göğüs Kalp EAH|52|76.08
+İstanbul|Zeynep Kamil Kadın ve Çocuk EAH|34|76.34
+İstanbul|Prof. Dr. Mazhar Osman Ruh Sağlığı EAH|42|76.34
+İstanbul|Baltalimanı Kemik Hastalıkları EAH|13|76.36
+İstanbul|Haydarpaşa Numune EAH|25|76.50
+İstanbul|Prof. Dr. Cemil Taşçıoğlu Şehir|69|76.50
+İstanbul|Dr. Siyami Ersek Göğüs Kalp EAH|35|76.52
+İstanbul|Sultan 2. Abdülhamid Han EAH|26|76.56
+İstanbul|Süreyyapaşa Göğüs Hastalıkları EAH|30|76.59
+İstanbul|Sancaktepe Şehit Prof. Dr. İlhan Varank EAH|170|76.70
+İstanbul|Göztepe Prof. Dr. Süleyman Yalçın Şehir|79|76.76
+İstanbul|Kartal Koşuyolu Yüksek İhtisas EAH|52|76.97
+İstanbul|Ümraniye EAH|51|76.98
+İstanbul|Çatalca İlyas Çokay Devlet|9|77.03
+İstanbul|Marmara Üniversitesi Pendik EAH|101|77.13
+İstanbul|Silivri Devlet|17|77.19
+İstanbul|Büyükçekmece Mimar Sinan Devlet|22|77.30
+İstanbul|Fatih Sultan Mehmet EAH|12|77.30
+İstanbul|Kartal Dr. Lütfi Kırdar Şehir|86|77.50
+İstanbul|Beylikdüzü Devlet|26|77.51
+İstanbul|Sultanbeyli Devlet|25|77.54
+İstanbul|Başakşehir Devlet|9|77.61
+İstanbul|Fizik Tedavi ve Rehabilitasyon EAH|25|77.68
+İstanbul|Beykoz Devlet|17|77.72
+İstanbul|Arnavutköy Devlet|9|77.76
+İstanbul|Avcılar Murat Kölük Devlet|6|77.78
+İstanbul|Bahçelievler Devlet|18|77.79
+İstanbul|Tuzla Devlet|17|78.49
+İstanbul|Erenköy Ruh ve Sinir EAH|4|78.50
+İstanbul|Beyoğlu Göz EAH|9|78.75
+İstanbul|Eyüpsultan Devlet|4|80.04
+İstanbul|Bayrampaşa Devlet|4|81.38
+Erzurum|Erzurum Şehir|120|77.97
+Erzurum|Tekman Devlet|5|77.35
+Erzurum|Karayazı Devlet|6|77.50
+Erzurum|Hınıs Devlet|6|77.55
+Erzurum|Oltu Devlet|7|77.78
+Erzurum|Aşkale Devlet|8|77.81
+Erzurum|Horasan Devlet|10|78.27
+Ankara|Bilkent Şehir|270|78.07
+Ankara|Etlik Şehir|134|78.60
+Ankara|Gülhane EAH|68|78.62
+Ankara|Ankara EAH|26|78.94
+Ankara|Polatlı Duatepe Devlet|4|79.01
+Ankara|Atatürk Sanatoryum EAH|26|80.00
+Ankara|Sincan EAH|10|81.17
+Ordu|Ordu EAH|179|78.29
+Ordu|Gölköy Devlet|8|77.75
+Ordu|Aybastı Devlet|6|77.81
+Ordu|Ünye Devlet|3|82.51
+Şanlıurfa|Mehmet Akif İnan EAH|318|78.73
+Şanlıurfa|Balıklıgöl Devlet|139|78.27
+Şanlıurfa|Şanlıurfa EAH|50|79.10
+Şanlıurfa|Birecik Devlet|8|82.46
+Şanlıurfa|Viranşehir Devlet|8|84.13
+Giresun|Giresun EAH|28|78.22
+Rize|Rize EAH|9|78.28
+Rize|Güneysu Tenzile Erdoğan Devlet|4|78.24
+Trabzon|Of Devlet|2|82.92
+Trabzon|Kanuni EAH|2|85.03
+Bayburt|Bayburt Devlet|6|78.12
+Gümüşhane|Kelkit Devlet|5|78.52
+Artvin|Artvin Devlet|1|77.74
+Kastamonu|İnebolu Devlet|7|78.90
+Kastamonu|Kastamonu EAH|6|79.83
+Çankırı|Çankırı Devlet|7|78.82
+Ardahan|Ardahan Devlet|5|78.80
+Erzincan|Mengücek Gazi EAH|19|79.02
+Edirne|Uzunköprü Devlet|5|78.06
+Edirne|Sultan 1. Murat Devlet|4|79.02
+Kırklareli|Kırklareli EAH|3|78.89
+Tekirdağ|Malkara Devlet|5|77.67
+Tekirdağ|Kapaklı Devlet|10|78.45
+Tekirdağ|Çorlu Devlet|11|78.56
+Tekirdağ|Dr. İsmail Fehmi Cumalıoğlu Şehir|5|79.71
+Samsun|Vezirköprü Devlet|14|78.71
+Samsun|Havza Devlet|13|79.28
+Samsun|Çarşamba Devlet|28|79.36
+Samsun|Bafra Devlet|7|81.29
+İzmir|Tepecik EAH|32|78.68
+İzmir|Dr. Suat Seren Göğüs EAH|27|78.75
+İzmir|Dr. Behçet Uz Çocuk EAH|13|79.01
+İzmir|İzmir Şehir|45|79.40
+İzmir|Çiğli EAH|18|79.72
+İzmir|Atatürk EAH|4|82.59
+İzmir|Buca Seyfi Demirsoy EAH|4|84.82
+Bursa|Yüksek İhtisas EAH|86|78.77
+Bursa|İnegöl Devlet|16|79.78
+Bursa|Gemlik Devlet|18|80.34
+Bursa|Bursa Şehir|18|81.96
+Aydın|Kadın Doğum ve Çocuk Hastalıkları|17|79.09
+Aydın|Aydın Devlet (Aydın Şehir)|69|79.17
+Aydın|Atatürk Devlet (Aydın Şehir)|44|79.90
+Konya|Kulu Bölge Devlet|9|78.97
+Konya|Akşehir Devlet|18|79.63
+Konya|Seydişehir Devlet|16|79.93
+Konya|Beyşehir Devlet|10|80.85
+Sakarya|Hendek Devlet|5|79.23
+Sakarya|Sakarya EAH|15|80.11
+Kahramanmaraş|Necip Fazıl Şehir|57|80.19
+Kahramanmaraş|Kahramanmaraş Devlet|13|82.57
+Yozgat|Yozgat Şehir|7|79.85
+Sivas|Sivas Numune|15|80.66
+Çorum|Erol Olçok EAH|6|80.77
+Karabük|Karabük EAH|5|80.04
+Zonguldak|Çaycuma Devlet|3|80.60
+Bilecik|Bilecik EAH|4|80.70
+Bolu|İzzet Baysal EAH|4|81.06
+Tokat|Turhal Devlet|4|81.50
+Antalya|Elmalı Devlet|7|79.59
+Antalya|Manavgat Devlet|8|81.03
+Antalya|Antalya Şehir|10|82.45
+Antalya|Alanya EAH|3|82.93
+Mersin|Mut Devlet|10|81.05
+Mersin|Mersin Şehir|12|85.92
+Kütahya|Kütahya Şehir|4|81.29
+Karaman|Karaman EAH|2|81.49
+Gaziantep|Nizip Devlet|17|81.80
+Gaziantep|Abdulkadir Yüksel Devlet|9|83.17
+Gaziantep|Gaziantep Şehir|19|83.53
+Manisa|Manisa Şehir|2|81.95
+Kayseri|Kayseri Şehir|8|82.09
+Kayseri|Kayseri Devlet|13|82.43
+Nevşehir|Nevşehir Devlet|4|82.45
+Uşak|Uşak EAH|2|82.51
+Denizli|Güney İlçe Devlet|1|83.38
+Aksaray|Aksaray EAH|4|83.81
+Eskişehir|Eskişehir Şehir|6|83.95
+Amasya|Sabuncuoğlu Şerefeddin EAH|1|84.04
+Muğla|Muğla EAH|1|85.77
+Kocaeli|Kocaeli Şehir|2|86.19
+Balıkesir|Atatürk Şehir|1|87.15
+Elazığ|Fethi Sekin Şehir|2|90.13
+Osmaniye|Osmaniye Devlet|1|91.10
+Adana|Ceyhan Devlet|1|90.22
+Adana|Saimbeyli İlçe Devlet|1|82.09
+Şırnak|Şırnak Devlet|1|89.44
+Çankırı|Atkaracalar İlçe Devlet|1|88.45
+Çankırı|Kurşunlu Devlet|1|78.27
+Çankırı|Ilgaz Devlet|1|78.18
+Çankırı|Şabanözü Dr. Sami Baran İlçe Devlet|1|77.98
+Çankırı|Kızılırmak İlçe Devlet|1|77.85
+Çankırı|Orta İlçe Devlet|2|77.74
+Bitlis|Adilcevaz Onkoloji|1|88.43
+Bitlis|Hizan Devlet|1|87.67
+Bitlis|Mutki İlçe Devlet|2|86.77
+Hakkari|Hakkari Devlet|1|87.73
+Elazığ|Kovancılar Devlet|2|87.61
+Elazığ|Karakoçan Devlet|2|85.51
+Mersin|Toros Devlet|1|87.54
+Mersin|Tarsus Devlet|6|85.17
+Mersin|Çamlıyayla İlçe Devlet|1|83.63
+Mersin|Gülnar Devlet|3|80.82
+İzmir|Alsancak Nevvar Salih İşgören Devlet|1|87.25
+İzmir|Bornova Türkan Özilhan Devlet|2|87.06
+İzmir|Kemalpaşa Devlet|1|84.27
+İzmir|Seferihisar Necat Hepkon Devlet|1|82.98
+İzmir|Bergama Necla Mithat Öztüre Devlet|1|82.11
+İzmir|Tire Devlet|4|81.67
+İzmir|Urla Devlet|2|81.16
+İzmir|Torbalı Devlet|2|80.52
+İzmir|Çeşme Alper Çizgenakat Devlet|2|80.18
+İzmir|Ödemiş Devlet|4|79.70
+İzmir|Beydağ İlçe Devlet|1|79.66
+İzmir|Bayındır Devlet|1|78.94
+İzmir|Karaburun İlçe Devlet|1|78.81
+Muş|Bulanık Devlet|1|87.01
+Ağrı|Diyadin Devlet|1|86.84
+Ağrı|Patnos Devlet|1|84.47
+Bolu|Mengen İlçe Devlet|1|86.86
+Bolu|Gerede Devlet|1|81.12
+Bolu|Mudurnu İlçe Devlet|1|80.72
+Bolu|Göynük Şehit Ziya Sarpkaya İlçe Devlet|1|79.37
+Manisa|Demirci Devlet|1|86.27
+Manisa|Alaşehir Devlet|1|84.84
+Manisa|Turgutlu Devlet|1|83.82
+Manisa|Merkezefendi Devlet|2|83.34
+Manisa|Sarıgöl Devlet|1|82.37
+Amasya|Merzifon Kara Mustafa Paşa Devlet|1|85.95
+Şanlıurfa|Hilvan Şehit Halit Şiltak Devlet|4|85.85
+Şanlıurfa|Ceylanpınar Devlet|4|83.39
+Şanlıurfa|Suruç Devlet|3|82.99
+Şanlıurfa|Akçakale Devlet|4|79.98
+Şanlıurfa|Şanlıurfa EAH (Şanlıurfa Şehir)|302|77.84
+Eskişehir|Yunus Emre Devlet|3|85.82
+Eskişehir|Mahmudiye İlçe Devlet|1|81.87
+Eskişehir|Günyüzü Şehit Melih Özcan İlçe Devlet|1|78.94
+Gaziantep|Araban İlçe Devlet|1|85.76
+Gaziantep|25 Aralık Devlet|5|85.10
+Gaziantep|Dr. Ersin Arslan EAH|5|84.28
+Gaziantep|Şehitkamil Devlet|4|83.16
+Gaziantep|Cengiz Gökçek Kadın Doğum ve Çocuk|6|82.94
+Gaziantep|Karkamış Şehit Fuat Oğuzcan İlçe Devlet|2|80.72
+Kırıkkale|Sulakyurt İlçe Devlet|1|85.17
+Isparta|Şehit Yunus Emre Devlet|2|84.98
+Isparta|Uluborlu İlçe Devlet|2|80.49
+Isparta|Şarkikaraağaç Dr. Sadettin Bilgiç Devlet|1|79.55
+Isparta|Senirkent İlçe Devlet|1|79.31
+Isparta|Yalvaç Devlet|1|79.21
+Aydın|Buharkent İlçe Devlet|1|84.89
+Aydın|Kuşadası Devlet|3|81.50
+Aydın|Söke Fehime Faik Kocagöz Devlet|3|81.42
+Aydın|Çine Devlet|5|80.22
+Aydın|Didim Devlet|5|79.86
+Aydın|Karacasu İlçe Devlet|1|79.58
+Kocaeli|Derince EAH|1|84.38
+Kocaeli|Gölcük Necati Çelik Devlet|1|83.66
+Düzce|Akçakoca Devlet|1|84.02
+Sakarya|Serdivan Devlet|3|83.88
+Sakarya|Sapanca İlçe Devlet|2|83.33
+Sakarya|Sadıka Sabancı Devlet|3|82.27
+Sakarya|Yenikent Devlet|3|81.15
+Sakarya|Geyve Devlet|1|80.07
+Sakarya|Akyazı Devlet|5|79.51
+Sakarya|Pamukova Devlet|1|79.32
+Sakarya|Ferizli İlçe Devlet|1|79.22
+Ankara|Akyurt Devlet|1|83.68
+Ankara|Çubuk Halil Şıvgın Devlet|2|83.13
+Ankara|Kahramankazan Devlet|1|82.66
+Ankara|Haymana Devlet|2|79.11
+Ankara|Ayaş Şehit Mehmet Çifci Devlet|2|79.00
+Ankara|Bala İlçe Devlet|2|78.83
+Ankara|Nallıhan Devlet|2|78.60
+Ankara|Güdül İlçe Devlet|2|78.04
+Kars|Akyaka İlçe Devlet|1|83.52
+Ordu|Ordu Devlet|3|83.51
+Ordu|Fatsa Devlet|2|81.93
+Ordu|Korgan Devlet|4|78.06
+Ordu|Kumru Devlet|3|78.02
+Ordu|Gürgentepe Devlet|3|77.99
+Ordu|Mesudiye İlçe Devlet|3|77.63
+Ordu|Akkuş Devlet|3|77.39
+Nevşehir|Derinkuyu İlçe Devlet|1|83.39
+Nevşehir|Kozaklı Devlet|2|82.06
+Osmaniye|Düziçi Devlet|1|83.34
+Antalya|Kepez Devlet|4|82.68
+Antalya|Kaş Devlet|2|81.68
+Antalya|Serik Devlet|1|81.04
+Antalya|Kumluca Devlet|3|80.87
+Antalya|Kemer Devlet|3|80.74
+Antalya|Demre Devlet|2|80.55
+Antalya|Korkuteli Devlet|3|80.42
+Sivas|Kangal Devlet|1|82.50
+Sivas|Zara Devlet|2|80.28
+Sivas|Yıldızeli Devlet|2|80.26
+Sivas|Suşehri Devlet|2|79.00
+Sivas|Divriği Sadık Özgür Devlet|3|78.95
+Sivas|Koyulhisar İlçe Devlet|1|78.39
+Sivas|İmranlı İlçe Devlet|2|78.20
+Sivas|Gölova İlçe Devlet|2|77.84
+Konya|Çumra Devlet|8|82.32
+Konya|Cihanbeyli Devlet|8|79.71
+Konya|Hüyük Devlet|1|79.59
+Konya|Cihanbeyli Yeniceoba İlçe Devlet|2|78.66
+Konya|Yunak Devlet|3|78.41
+Konya|Çeltik Şehit Ramazan Gülle İlçe Devlet|2|78.26
+Bartın|Amasra İlçe Devlet|1|82.12
+Bartın|Bartın Devlet|2|80.35
+Kayseri|Felahiye İlçe Devlet|1|82.05
+Kayseri|Develi Dr. Ekrem Karakaya Devlet|5|81.72
+Kayseri|Akkışla İlçe Devlet|1|81.46
+Kayseri|Yahyalı Devlet|4|81.43
+Bilecik|Bozüyük Devlet|5|81.78
+Samsun|Ladik Devlet|2|81.71
+Samsun|Terme Devlet|5|81.00
+Samsun|Alaçam Devlet|3|80.16
+Samsun|Asarcık İlçe Devlet|3|79.29
+Samsun|Ayvacık Devlet|7|78.59
+Bursa|Mustafakemalpaşa Devlet|4|81.68
+Bursa|Karacabey Devlet|3|81.26
+Bursa|İznik Devlet|3|80.38
+Bursa|Yenişehir Devlet|8|79.31
+Giresun|Doğankent İlçe Devlet|1|81.26
+Giresun|Çamoluk İlçe Devlet|1|77.21
+Giresun|Alucra İlçe Devlet|1|76.94
+Kahramanmaraş|Andırın Devlet|4|81.12
+Kahramanmaraş|Nurhak Devlet|8|79.22
+Uşak|Banaz Devlet|3|81.03
+Uşak|Sivaslı İlçe Devlet|2|79.87
+Uşak|Eşme Devlet|4|78.91
+Yozgat|Sorgun Devlet|2|80.95
+Yozgat|Şefaatli Şehit Osman Belkaya Devlet|1|80.86
+Yozgat|Yerköy Şehit Osman Erbaş Devlet|1|79.30
+Yozgat|Akdağmadeni Şehit Sinan Babacan Devlet|2|79.09
+Yozgat|Aydıncık İlçe Devlet|1|78.87
+Erzurum|Çat İlçe Devlet|2|80.95
+Erzurum|Pasinler İbrahim Hakkı Devlet|4|77.95
+Erzurum|Köprüköy İlçe Devlet|1|77.93
+Erzurum|Karaçoban İlçe Devlet|4|77.69
+Erzurum|Tortum İlçe Devlet|3|77.57
+Erzurum|İspir Devlet|3|77.57
+Erzurum|Pazaryolu Hasan Basri Demirbağ İlçe Devlet|2|77.55
+Erzurum|Uzundere Şehit İhsan Erdoğan İlçe Devlet|2|77.31
+Erzurum|Olur İlçe Devlet|2|77.27
+Erzurum|Narman İlçe Devlet|1|77.16
+Kırklareli|Lüleburgaz Devlet|2|80.92
+Rize|Rize Devlet|1|80.80
+Tokat|Reşadiye Devlet|4|80.34
+Afyonkarahisar|Sandıklı Devlet|1|80.22
+Afyonkarahisar|Emirdağ Devlet|1|80.19
+Afyonkarahisar|Çay Devlet|1|78.96
+Erzincan|Üzümlü İlçe Devlet|1|80.18
+Erzincan|Refahiye Dr. Fahrettin Uğur İlçe Devlet|1|78.85
+Erzincan|Tercan İlçe Devlet|1|78.73
+Erzincan|Kemah İlçe Devlet|1|77.99
+Erzincan|İliç İlçe Devlet|1|77.68
+Erzincan|Çayırlı İlçe Devlet|1|77.51
+Sinop|Erfelek İlçe Devlet|2|80.14
+Kastamonu|Devrekani İlçe Devlet|1|79.72
+Kastamonu|Cide Devlet|2|79.49
+Kastamonu|Araç İlçe Devlet|3|79.00
+Kastamonu|Tosya Devlet|3|78.81
+Kastamonu|Küre İlçe Devlet|1|78.38
+Kastamonu|Çatalzeytin İlçe Devlet|1|78.21
+Kastamonu|Bozkurt İlçe Devlet|5|78.08
+Kastamonu|Azdavay İlçe Devlet|4|78.07
+Kastamonu|Hanönü İlçe Devlet|1|77.89
+Kastamonu|Şenpazar İlçe Devlet|2|77.84
+Kastamonu|Doğanyurt İlçe Devlet|2|77.72
+Kastamonu|Pınarbaşı İlçe Devlet|1|77.62
+Zonguldak|Devrek Devlet|3|79.14
+Ardahan|Göle Devlet|1|78.66
+Ardahan|Çıldır İlçe Devlet|1|77.99
+Edirne|Keşan Devlet|2|78.67
+Edirne|Meriç İlçe Devlet|2|77.89
+Tekirdağ|Marmara Ereğlisi Devlet|2|78.98
+Tekirdağ|Çerkezköy Devlet|6|78.53
+Artvin|Hopa Devlet|1|78.47
+Artvin|Borçka Devlet|1|77.95
+Artvin|Yusufeli Devlet|1|77.14
+Çorum|Kargı Ahmet Hamdi Akpınar İlçe Devlet|1|78.24
+Gümüşhane|Şiran Devlet|2|77.98
+Bayburt|Demirözü İlçe Devlet|1|77.44
+İstanbul|Esenler Kadın Doğum ve Çocuk Hastalıkları|4|77.42
+İstanbul|Marmara Ceza İnfaz Kurumu Devlet|4|76.63`.split('\n').map(l=>{const[il,ad,k,t]=l.split('|');return{il,ad,k:+k,t:+t}}).sort((a,b)=>a.t-b.t);
+const SRC=[[['Sağlık Bakanlığı YHGM','https://yhgm.saglik.gov.tr'],['Sağlık Bakanlığı','https://www.saglik.gov.tr'],['ÖSYM','https://www.osym.gov.tr'],['Resmî Gazete','https://www.resmigazete.gov.tr'],['Kamu İlan (SBB)','https://kamuilan.sbb.gov.tr'],['İŞKUR','https://www.iskur.gov.tr'],['İlan.gov.tr','https://www.ilan.gov.tr'],['Kariyer Kapısı','https://kariyerkapisi.gov.tr']],[['Anadolu Ajansı','https://www.aa.com.tr'],['TRT Haber','https://www.trthaber.com'],['NTV','https://www.ntv.com.tr'],['Hürriyet','https://www.hurriyet.com.tr'],['Milliyet','https://www.milliyet.com.tr'],['Habertürk','https://www.haberturk.com'],['Yeni Şafak','https://www.yenisafak.com'],['Karar','https://www.karar.com'],['Memurlar.net','https://www.memurlar.net'],['Medimagazin','https://medimagazin.com.tr'],['İşin Olsa','https://www.isinolsa.com']]];
+// eski taban puanını bu alımdaki yaklaşık sıraya çevirir
+const tr26=t=>{for(let i=1;i<RP.length;i++)if(t>=RP[i][1]){const[a,b]=RP[i-1],[c,d]=RP[i];return Math.max(100,Math.round((a+(c-a)*(b-t)/(b-d))*cutAll(0)/16383/100)*100)}return 4e4};
+const YENI=[['Trabzon','Trabzon Şehir'],['Rize','Rize Şehir'],['İstanbul','Sancaktepe Şehir'],['Samsun','Samsun Şehir'],['Denizli','Denizli Şehir'],['Sakarya','Sakarya Şehir']].map(([il,ad])=>({il,ad,k:0,t:null}));
+const H0=H,key=h=>h.il+'|'+h.ad,LIM=30;let ALL=[...YENI,...H],BY=new Map(ALL.map(h=>[key(h),h])),IL,KL=null,klWait='';
+// kayıtlı bir hastane listede bulunamazsa kaybolmasın
+const G1=k=>BY.get(k)||{il:k.split('|')[0],ad:k.split('|')[1]||k,k:0,t:null,closed:!!KL},LS=l=>l.map(G1);
+const ils=()=>[...new Set(ALL.map(h=>h.il))].sort((a,b)=>a.localeCompare(b,'tr'));IL=ils();
+// kılavuz gelince: hastaneleri adla eşleştir, kadro değişimini son sıraya yansıt (kadro iki katına çıkarsa 0,5 puan, en çok 1 puan)
+const fold=x=>tr(x).replace(/eğitim ve araştırma/g,'eah').replace(/[çğıöşüâîû]/g,c=>'cgiosuaiu'['çğıöşüâîû'.indexOf(c)]).replace(/[^a-z0-9]+/g,' ').trim().split(' ');
+const TY=['eah','sehir','devlet'],SKIP=['hastanesi','hastane','prof','dr','sbu','saglik','bilimleri','universitesi','bakanligi','t','c','sehit','ilce','ve'];
+const tok=(x,il)=>{const w=fold(x).filter(v=>v&&!SKIP.includes(v)),i=fold(il);return{c:new Set(w.filter(v=>!TY.includes(v)&&!i.includes(v))),y:new Set(w.filter(v=>TY.includes(v)))}};
+const inter=(a,b)=>[...a].filter(x=>b.has(x)).length,jac=(a,b)=>{const k=inter(a,b);return a.size+b.size?k/(a.size+b.size-k):1};
+const sim2=(a,b)=>{if(a.y.size&&b.y.size&&!inter(a.y,b.y))return 0;if(!a.c.size&&!b.c.size)return jac(a.y,b.y);if(!a.c.size||!b.c.size)return 0;return .7*inter(a.c,b.c)/Math.min(a.c.size,b.c.size)+.2*jac(a.c,b.c)+.1*jac(a.y,b.y)};
+let gdocs=[];
+function useGuide(docs){if(docs)gdocs=docs;const rows=gdocs.flatMap(d=>(Array.isArray(d.rows)?d.rows:[]).map(x=>({il:String(d.il||''),ad:String(x.ad||''),kadro:+x.kadro||0,kod:String(x.kod||'')}))).filter(x=>x.il&&x.ad&&x.kadro>0);if(!rows.length)return;
+ const sum=rows.reduce((a,b)=>a+b.kadro,0);if(!official||sum<official*.98){klWait=official?`Yükleniyor. ${n(official)} lisans kadrosunun ${n(sum)} tanesi geldi, tamamlanınca açılacak.`:'Kılavuz tablosu geldi. Toplam kadro doğrulanınca açılacak.';drawKl();return}
+ const G=new Map();rows.forEach(x=>{const k=x.il+'|'+x.ad,o=G.get(k);if(o){o.kadro+=x.kadro;if(x.kod)o.kod+=', '+x.kod}else G.set(k,x)});
+ const base=[...H0,...YENI],P=[];[...G.values()].forEach(g=>{const tg=tok(g.ad,g.il);base.forEach(h=>{if(h.il===g.il){const v=sim2(tg,tok(h.ad,h.il));if(v>=.5)P.push([v,g,h])}})});P.sort((a,b)=>b[0]-a[0]);
+ const mg=new Map(),used=new Set();P.forEach(([,g,h])=>{if(!mg.has(g)&&!used.has(h)){mg.set(g,h);used.add(h)}});
+ const med=il=>{const l=H0.filter(h=>h.il===il).map(h=>h.t);return l.length?l[l.length>>1]:78.7};
+ const now=[...G.values()].map(g=>{const h=mg.get(g),t=h?.t!=null?h.t-Math.max(-1,Math.min(1,.5*Math.log2(g.kadro/Math.max(1,h.k)))):g.kadro>=60?(g.il==='İstanbul'?76.7:78.7):med(g.il);return{il:g.il,ad:h?h.ad:g.ad,k:g.kadro,t,kod:g.kod,yeni:h?.t==null}});
+ KL={n:now.length,s:now.reduce((a,b)=>a+b.k,0)};H=now.sort((a,b)=>a.t-b.t);ALL=H;BY=new Map([...base.map(h=>[key(h),{...h,t:null,closed:true}]),...H.map(h=>[key(h),h])]);IL=ils();
+ fillIl();draw()}
+const fillIl=()=>['il','pil'].forEach(i=>{const v=$(i).value;$(i).innerHTML='<option value="">Bütün iller</option>'+IL.map(x=>`<option>${esc(x)}</option>`).join('');$(i).value=v});
+// ortak belirsizlik 1,6 puan, hastaneye özel 1,36 puan. Genel sınır sıranın gerisinde kalırsa hiçbir yere yerleşilmez.
+function chance(L){const e=eqScore(),z0=-(cutAll(0)-S.rank)/SD[0],pl=L.map(()=>0);let tot=0,W=0;for(let c=-4;c<=4.001;c+=.05){const w=Math.exp(-c*c/2);W+=w;if(c<z0)continue;let no=1;L.forEach((h,i)=>{if(h.t==null)return;const q=phi((e+1.6*c-h.t)/1.36);pl[i]+=w*no*q;no*=1-q});tot+=w*(1-no)}
+ return{tot:tot/W,pl:pl.map(x=>x/W)}}
+const alone=h=>h.t==null?null:chance([h]).tot;
+const ILCE={"Başakşehir Çam ve Sakura Şehir": "Başakşehir", "Bakırköy Dr. Sadi Konuk EAH": "Bakırköy", "Bağcılar EAH": "Bağcılar", "Gaziosmanpaşa EAH": "Gaziosmanpaşa", "İstanbul EAH": "Fatih", "Haseki EAH": "Sultangazi", "Taksim EAH": "Beyoğlu", "Kanuni Sultan Süleyman EAH": "Küçükçekmece", "Yedikule Göğüs Hastalıkları EAH": "Zeytinburnu", "Mehmet Akif Ersoy Göğüs Kalp EAH": "Küçükçekmece", "Zeynep Kamil Kadın ve Çocuk EAH": "Üsküdar", "Prof. Dr. Mazhar Osman Ruh Sağlığı EAH": "Bakırköy", "Baltalimanı Kemik Hastalıkları EAH": "Sarıyer", "Haydarpaşa Numune EAH": "Üsküdar", "Prof. Dr. Cemil Taşçıoğlu Şehir": "Şişli", "Dr. Siyami Ersek Göğüs Kalp EAH": "Üsküdar", "Sultan 2. Abdülhamid Han EAH": "Üsküdar", "Süreyyapaşa Göğüs Hastalıkları EAH": "Maltepe", "Sancaktepe Şehit Prof. Dr. İlhan Varank EAH": "Sancaktepe", "Göztepe Prof. Dr. Süleyman Yalçın Şehir": "Kadıköy", "Kartal Koşuyolu Yüksek İhtisas EAH": "Kartal", "Ümraniye EAH": "Ümraniye", "Marmara Üniversitesi Pendik EAH": "Pendik", "Kartal Dr. Lütfi Kırdar Şehir": "Kartal", "Bilkent Şehir": "Çankaya", "Etlik Şehir": "Yenimahalle", "Gülhane EAH": "Keçiören"},CO=Object.fromEntries('Adana 37.00 35.32,Adıyaman 37.76 38.28,Afyonkarahisar 38.76 30.54,Ağrı 39.72 43.05,Aksaray 38.37 34.04,Amasya 40.65 35.83,Ankara 39.93 32.86,Antalya 36.89 30.71,Ardahan 41.11 42.70,Artvin 41.18 41.82,Aydın 37.85 27.84,Balıkesir 39.65 27.88,Bartın 41.63 32.34,Batman 37.88 41.13,Bayburt 40.26 40.23,Bilecik 40.15 29.98,Bingöl 38.88 40.50,Bitlis 38.40 42.11,Bolu 40.74 31.61,Burdur 37.72 30.29,Bursa 40.19 29.06,Çanakkale 40.15 26.41,Çankırı 40.60 33.62,Çorum 40.55 34.95,Denizli 37.78 29.09,Diyarbakır 37.91 40.24,Düzce 40.84 31.16,Edirne 41.68 26.56,Elazığ 38.68 39.22,Erzincan 39.75 39.49,Erzurum 39.90 41.27,Eskişehir 39.78 30.52,Gaziantep 37.07 37.38,Giresun 40.91 38.39,Gümüşhane 40.46 39.48,Hakkari 37.58 43.74,Hatay 36.20 36.16,Iğdır 39.92 44.05,Isparta 37.76 30.55,İstanbul 41.01 28.98,İzmir 38.42 27.14,Kahramanmaraş 37.58 36.93,Karabük 41.20 32.63,Karaman 37.18 33.22,Kars 40.60 43.10,Kastamonu 41.39 33.78,Kayseri 38.72 35.49,Kilis 36.72 37.12,Kırıkkale 39.85 33.51,Kırklareli 41.74 27.22,Kırşehir 39.15 34.16,Kocaeli 40.77 29.92,Konya 37.87 32.48,Kütahya 39.42 29.98,Malatya 38.35 38.31,Manisa 38.61 27.43,Mardin 37.31 40.74,Mersin 36.80 34.63,Muğla 37.22 28.36,Muş 38.73 41.49,Nevşehir 38.62 34.71,Niğde 37.97 34.68,Ordu 40.98 37.88,Osmaniye 37.07 36.25,Rize 41.02 40.52,Sakarya 40.77 30.40,Samsun 41.29 36.33,Siirt 37.93 41.94,Sinop 42.03 35.15,Sivas 39.75 37.02,Şanlıurfa 37.16 38.79,Şırnak 37.52 42.46,Tekirdağ 40.98 27.51,Tokat 40.31 36.55,Trabzon 41.00 39.72,Tunceli 39.11 39.55,Uşak 38.67 29.41,Van 38.49 43.38,Yalova 40.65 29.27,Yozgat 39.82 34.81,Zonguldak 41.45 31.79'.split(',').map(x=>{const a=x.split(' ');return[a[0],[+a[1],+a[2]]]}));
+// Şubat 2026 ortalama kiranın net asgari ücrete (28.075,50 TL) oranı, %
+const KR=Object.fromEntries('İstanbul 133,Ankara 104.6,İzmir 104.5,Erzurum 63.9,Ordu 76.5,Şanlıurfa 59.1,Giresun 64.7,Rize 76.9,Trabzon 73.8,Samsun 68.5,Bursa 80.7,Aydın 88,Konya 75.9,Sakarya 74.2,Denizli 65.7,Tekirdağ 73.5,Edirne 78.8,Kırklareli 78,Kastamonu 59.1,Çankırı 64.9,Artvin 82.5,Bayburt 47,Gümüşhane 62.6,Ardahan 47.5,Erzincan 59.4,Kahramanmaraş 63.6,Sivas 68.2,Antalya 93.7,Mersin 75.6,Gaziantep 59.1,Kayseri 59,Eskişehir 66.6,Yozgat 51.3,Çorum 69.3,Karabük 77.9,Zonguldak 53.5,Bilecik 64.3,Bolu 72.7,Tokat 66.5,Kütahya 58.3,Karaman 54.9,Manisa 76.2,Nevşehir 60.6,Uşak 62.1,Aksaray 36.4,Amasya 60.3,Muğla 123.9,Kocaeli 77.9,Balıkesir 80.1,Elazığ 53.5,Osmaniye 66.5,Adana 56.6,Afyonkarahisar 68.8,Ağrı 54.9,Bartın 75,Bitlis 53.4,Düzce 64.7,Hakkari 46,Isparta 66.7,Kars 45.3,Kırıkkale 66.1,Muş 41.8,Sinop 72.8,Şırnak 51.9'.split(',').map(x=>{const a=x.split(' ');return[a[0],Math.round(+a[1]*280.755/100)*100]})),PAY=74436;
+const km=(a,b)=>{const p=CO[a],q=CO[b];if(!p||!q)return null;const d=Math.PI/180,x=Math.sin((q[0]-p[0])*d/2)**2+Math.cos(p[0]*d)*Math.cos(q[0]*d)*Math.sin((q[1]-p[1])*d/2)**2;return Math.round(12742*Math.asin(Math.sqrt(x))/10)*10};
+// listeye tek hastane eklemenin kazancı
+function gains(L,C){const e=eqScore(),z0=-(cutAll(0)-S.rank)/SD[0],g=C.map(()=>0);let W=0;for(let c=-4;c<=4.001;c+=.05){const w=Math.exp(-c*c/2);W+=w;if(c<z0)continue;let no=1;L.forEach(h=>{if(h.t!=null)no*=1-phi((e+1.6*c-h.t)/1.36)});C.forEach((h,i)=>{g[i]+=w*no*phi((e+1.6*c-h.t)/1.36)})}return C.map((h,i)=>({h,g:g[i]/W}))}
+// --- yerleştirme simülasyonu: her denemede genel sınır ve hastanelerin son sıraları yeniden çekilir
+const gs=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random());
+const simT=h=>h.closed?null:h.t!=null?h.t:$('yn').checked?(h.il==='İstanbul'?76.7:78.7):null;
+const rk=t=>{if(t>=95.25)return 1;for(let i=1;i<RP.length;i++)if(t>=RP[i][1]){const[a,b]=RP[i-1],[c,d]=RP[i];return(a+(c-a)*(b-t)/(b-d))*cutAll(0)/16383}return RP.at(-1)[0]*cutAll(0)/16383};
+function sim(L){const z=gs(),G=cutAll(0)+SD[0]*z;let at=-1;const last=L.map((h,i)=>{const t=simT(h);if(t==null)return null;const x=Math.max(1,Math.round(Math.min(G,rk(t-1.6*z-1.36*gs()))));if(at<0&&S.rank<=x)at=i;return x});return{at,last}}
+const DOC=['Beyan formu (Ek-2): kimlik, adres, sağlık, adli sicil ve erkekler için askerlik beyanı','Diploma sureti ya da e-Devlet barkodlu mezuniyet belgesi','KPSS yerleştirme sonuç belgesi çıktısı','1 fotoğraf, 4,5 x 6 cm, arkasında ad soyad yazılı','Mal bildirim formu, kapalı zarf içinde','SGK hizmet dökümü, e-Devlet üzerinden'];
+const STEP=['ÖSYM kılavuzu çıkar (29 Eylül 2025)','Tercihini yap ve ücretini öde (son gün 6 Ekim 2025)','Yerleştirme sonucunu ÖSYM sayfasından öğren','Arşiv araştırması tamamlanır, beklersin','Bakanlığın göreve başlama duyurusunu takip et (yhgm.saglik.gov.tr)','Evraklarını komisyona şahsen teslim et (2-14 Ocak 2026)','Sözleşmeni imzala ve göreve başla (son gün 15 Ocak 2026)'];
+let ads=null,cal=null;const TZ={timeZone:'Europe/Istanbul'},ymd=d=>d.toLocaleDateString('sv-SE',TZ),left=d=>Math.round((Date.parse(ymd(d))-Date.parse(ymd(new Date())))/864e5),hm=d=>d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',...TZ}).replace(':','.'),gun=(d,o)=>d.toLocaleDateString('tr-TR',{...o,...TZ});
+const dt=x=>new Date(/^\d{4}-\d\d-\d\d$/.test(x||'')?x+'T23:59:00+03:00':x||NaN);
+// 2026 KPSS sıra → yaklaşık puan (haber ve aday beyanları); yalnızca ilan alt sınırıyla kıyas için
+const R26=[[1,97],[618,88.39],[11274,81.17],[28000,77],[34294,75],[60000,66],[120000,45]];
+const p26=x=>{for(let i=1;i<R26.length;i++)if(x<=R26[i][0]){const[a,b]=R26[i-1],[c,d]=R26[i];return b+(d-b)*(x-a)/(c-a)}return 45};
+function fit(a){const no=[],q=[],end=dt(a.bitis);let ed='';if(+a.minPuan){const g=p26(S.rank)-a.minPuan;if(g<-2)no.push('sıran bu ilanın alt sınırının gerisinde');else if(g<2)ed=' Sıran alt sınıra çok yakın, sonuç belgenden kontrol et.'}
+ if(+a.yasSinir){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(S.dob);if(!m)q.push('doğum tarihini gir');else{if(`${+m[1]+ +a.yasSinir}-${m[2]}-${m[3]}`<=ymd(end))no.push(`son başvuru gününde ${+a.yasSinir} yaşını doldurmuş oluyorsun`)}}
+ return no.length?['n','Uymuyor, çünkü '+no.join(' ve ')+'.']:q.length?['','Yaş kontrolü için '+q.join(' ve ')+'.']:['y','Sıran ve yaşın şarta uygun.'+ed]}
+const ds=d=>{const[y,m,g]=String(d||'').split('-').map(Number);return g?new Date(y,m-1,g).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'}):''};
+
+// ---------- yardımcılar
+const svg=k=>`<svg class="i"><use href="#i-${k}"/></svg>`,bin=x=>n(Math.round(x/100)*100),still=matchMedia('(prefers-reduced-motion:reduce)');
+let news=null,watch=null,kind='Tümü',lim=20,plim=12,old=null,round=0,curH=null,hv='sira',rid=0,tt=0;
+const V1=h=>{if(h.closed)return{c:'n',w:'Kadro yok'};const t=h.t??(h.il==='İstanbul'?76.7:78.7),x=tr26(t),g=t-eqScore(),[c,w]=g<=0?['y','Sıran yetiyor']:g<=1?['m','Sınırda']:g<=2.8?['n','Zor']:['x','Çok zor'];return{c,w,x,d:x-S.rank}};
+const bp=t=>t.replace(/^(%\d+)(\+| altı)$/,(m,a,b)=>a+`<sub>${b.trim()}</sub>`);
+const diff=d=>Math.abs(d)<100?'tam sınırdasın':bin(Math.abs(d))+(d>0?' öndesin':' geridesin');
+const br=x=>{const mx=Math.max(24000,S.rank*1.3),q=v=>Math.min(99,v/mx*100);return`<span class="br"><u style="width:${q(x)}%"></u><s style="left:${q(S.rank)}%"></s></span>`};
+const noData=L=>L.length>0&&L.every(h=>h.t==null);
+const press=(box,f)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',f(b)));
+// ---------- paneller
+const D=id=>$(id);
+function openD(id){const d=D(id);if(d.open)return;d.classList.remove('bye');d.style.transform='';d.tabIndex=-1;d.showModal();d.focus({preventScroll:true});document.documentElement.classList.add('lock')}
+function closeD(d){if(!d.open)return;const end=()=>{d.classList.remove('bye');d.style.transform='';d.close()};if(still.matches)return end();d.style.transform='';d.classList.add('bye');setTimeout(end,200)}
+document.querySelectorAll('dialog').forEach(d=>{
+ d.addEventListener('cancel',e=>{e.preventDefault();closeD(d)});
+ d.addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))document.documentElement.classList.remove('lock');if(d.id==='res')rid++;if(d.id==='hosp')curH=null});
+ d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))closeD(d)});
+ const g=d.querySelector('.gh');let y=null;
+ g.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;y=e.clientY;g.setPointerCapture(e.pointerId);d.style.animation='none'});
+ g.addEventListener('pointermove',e=>{if(y!=null)d.style.transform=`translateY(${Math.max(0,e.clientY-y)}px)`});
+ const up=e=>{if(y==null)return;const m=e.clientY-y;y=null;if(m>90)closeD(d);else{d.style.transition='transform .2s';d.style.transform='';setTimeout(()=>d.style.transition='',220)}};g.addEventListener('pointerup',up);g.addEventListener('pointercancel',up)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openD(b.dataset.open);const h=e.target.closest('[data-h]');if(h)openH(h.dataset.h)});
+function toast(t){const e=$('toast');e.firstElementChild.textContent=t;e.hidden=false;e.style.animation='none';e.offsetWidth;e.style.animation='';clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,6000)}
+$('toast').querySelector('button').addEventListener('click',()=>{$('toast').hidden=true;if(!old)return;S.list=old;old=null;clean();drawList();hos();save()});
+// ---------- Şansım: son sıranın dağılımı
+let cv=null,raf=0;
+function paint(){const s=$('cv'),W=s.clientWidth;if(!W||!cv)return;const HH=196,B=HH-28,X0=4000,X1=44000,x=v=>(v-X0)/(X1-X0)*W,{c,sd,r}=cv,top=98*Math.pow(2700/sd,.7),y=v=>B-top*Math.exp(-((v-c)**2)/(2*sd*sd));
+ const area=(a,b)=>{if(b<=a)return'';let p=`M${x(a).toFixed(1)} ${B}`;const st=(b-a)/Math.max(2,Math.ceil((x(b)-x(a))/4));for(let v=a;v<=b+1;v+=st)p+=`L${x(v).toFixed(1)} ${y(v).toFixed(1)}`;return p+`L${x(b).toFixed(1)} ${B}Z`};
+ const rr=Math.min(X1,Math.max(X0,r)),px=Math.min(W-2,Math.max(2,x(rr))),lab='Sen '+n(S.rank),lw=lab.length*8.4+24,lx=Math.min(W-12-lw,Math.max(12,px-lw/2)),pk=x(c),side=pk>=px?1:-1,tx=Math.min(W-14,Math.max(14,pk+side*6)),p=phi((c-r)/sd);
+ s.setAttribute('viewBox',`0 0 ${W} ${HH}`);s.setAttribute('aria-label',`Beklenen son sıra ${bin(c)}, senin sıran ${n(S.rank)}, ihtimal ${pct(p)}`);
+ s.innerHTML=`<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9f5e6"/><stop offset="1" stop-color="#5fc9b6"/></linearGradient></defs><path d="${area(X0,rr)}" fill="#ff7d69" opacity=".55"/><path d="${area(rr,X1)}" fill="url(#g1)"/><path d="M0 ${B+.5}H${W}" stroke="#ffffff40"/>${[10,20,30,40].map(k=>`<text class="t" x="${x(k*1000)}" y="${HH-8}" text-anchor="middle">${k===10&&W<360?'10.000':k+'.000'}</text>`).join('')}<path d="M${pk} ${y(c)}V${y(c)-9}" stroke="#ffffffb0" stroke-width="1.5"/><text x="${tx}" y="${y(c)-16}" text-anchor="${W-tx<120&&side>0?'end':side>0?'start':'end'}" ${side>0&&W-tx<120?`dx="${W-tx-14}"`:''}>son sıra ~${bin(c)}</text><path d="M${px} 34V${B}" stroke="#ff7d69" stroke-width="3" stroke-linecap="round"/><rect x="${lx}" y="4" width="${lw}" height="30" rx="15" fill="#ff7d69"/><text x="${lx+lw/2}" y="24" text-anchor="middle" style="fill:#2b0902;font-weight:700">${lab}</text>`;
+ $('big').innerHTML=bp(pct(p))}
+function chanceView(){const to={c:cut(round),sd:SD[round],r:S.rank},d=to.c-to.r,t=['1. alımda yerleşme ihtimalin.','2. alıma kadar, alım yapılırsa.','3. alıma kadar, alım yapılırsa.'][round];
+ $('bigt').textContent=`${t} Beklenen sınırın ${bin(Math.abs(d))} sıra ${d>=0?'önündesin':'gerisindesin'}.`;press($('rs'),b=>+b.dataset.r===round);
+ cancelAnimationFrame(raf);if(!cv||still.matches||!$('cv').clientWidth){cv=to;paint();return}const a={...cv},t0=performance.now();
+ const go=now=>{const k=Math.min(1,(now-t0)/420),e=1-(1-k)**3;cv={c:a.c+(to.c-a.c)*e,sd:a.sd+(to.sd-a.sd)*e,r:a.r+(to.r-a.r)*e};paint();if(k<1)raf=requestAnimationFrame(go)};raf=requestAnimationFrame(go)}
+const cvo=new ResizeObserver(paint);cvo.observe($('cv'));
+$('rs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){round=+b.dataset.r;chanceView()}});
+function hist(){const M=36000;$('hist').innerHTML=HIST.map(([t,k,c])=>{const ok=S.rank<=c;return`<div class="hr"><b>${t.replace('KPSS ','')}</b><b class="${ok?'y':'n'}">${ok?'Yerleşirdin':'Yetmezdi'}</b><span class="br ${ok?'b1':'b0'}"><u style="width:${c/M*100}%;opacity:1"></u><s style="left:${Math.min(99,S.rank/M*100)}%"></s></span><small style="grid-column:1/-1">${n(k)} kadro, son sıra ~${n(c)}</small></div>`}).join('')}
+const SL=[['1. alım lisans kadrosu',3000,14000],['2. alım (varsayım)',0,14000],['3. alım (varsayım)',0,14000]];
+$('sliders').innerHTML=SL.map(([t,a,b],i)=>`<label for="k${i}" style="display:flex;justify-content:space-between;align-items:baseline;margin-top:14px"><span>${t}</span><b id="o${i}" class="num"></b></label><input type="range" id="k${i}" min="${a}" max="${b}" step="20">`).join('');
+const fillR=e=>e.style.setProperty('--v',(e.value-e.min)/(e.max-e.min)*100+'%');
+function sliders(){S.k.forEach((v,i)=>{const e=$('k'+i);if(document.activeElement!==e)e.value=v;fillR(e);$('o'+i).textContent=n(v)})}
+const events=()=>[...(cal||[]).map(x=>({d:x.date?dt(x.date):null,t:x.title,n:x.note})),...(ads||[]).flatMap(a=>[{d:dt(a.bitis),t:a.kurum+' son başvuru',n:'Saat '+hm(dt(a.bitis)),past:dt(a.bitis)<new Date()},...(a.evrakBitis?[{d:dt(a.evrakBitis),t:a.kurum+' belge teslimi',n:a.evrakNot||''}]:[])])].filter(x=>!x.past&&(!x.d||left(x.d)>=0)).sort((a,b)=>(a.d||9e15)-(b.d||9e15));
+const inD=d=>{const k=left(d);return k<=0?'Bugün':k===1?'Yarın':k+' gün sonra'};
+function drawNext(){const E=events().filter(x=>x.d).slice(0,2),w=(news||[])[0];$('next').innerHTML=E.map(x=>`<a class="ln" href="#ilanlar">${svg('ad')}<span><b>${esc(x.t)}</b><small>${inD(x.d)}, ${gun(x.d,{day:'numeric',month:'long'})}</small></span>${svg('go')}</a>`).join('')+(w?`<a class="ln" href="#haberler">${svg('news')}<span><b>${esc(w.title)}</b><small>${esc(w.source)}, ${esc(ds(w.date))}</small></span>${svg('go')}</a>`:'')+`<a class="ln" href="#atama-sonrasi">${svg('list')}<span><b>Atama sonrası</b><small>Adımlar, evraklar, maaş ve tayin</small></span>${svg('go')}</a>`}
+// ---------- ilanlar
+function drawAds(){if(!ads)return;drawNext();const L=ads.filter(a=>dt(a.bitis)>new Date()).sort((a,b)=>dt(a.bitis)-dt(b.bitis));
+ $('adLead').textContent=L.length?`${L.length} açık hemşire ilanı var. İlk son gün ${gun(dt(L[0].bitis),{day:'numeric',month:'long'})}.`:'Şu an kayıtlı açık ilan yok.';
+ $('ads').innerHTML=L.length?L.map(a=>{const d=dt(a.bitis),k=left(d),[c,t]=fit(a),id=String(a.id),on=S.done.includes(id);return`<article class="pan ad"><div class="t"><div class="dy"><span class="num ${k<=3?'n':''}">${k>0?k:'!'}</span><small>${k>0?'gün kaldı':'bugün'}</small></div><div><h3>${esc(a.kurum)}</h3><small>${esc(a.il)}, ${n(+a.kadro||0)} lisans hemşire</small></div></div><p class="fit ${c}">${svg(c==='y'?'ok':c==='n'?'x':'user')}<span>${esc(t)}</span></p><ul>${(Array.isArray(a.sartlar)?a.sartlar:[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="s" style="margin-top:12px">Son başvuru ${gun(d,{day:'numeric',month:'long'})} saat ${hm(d)}. ${esc(a.yer)}</p><div class="bt">${url(a.url)?`<a class="b p" href="${url(a.url)}" target="_blank" rel="noopener">İlanı aç</a>`:''}<button class="b g" data-id="${esc(id)}" aria-pressed="${on}">${on?svg('ok'):''}Başvurdum</button></div></article>`}).join(''):'<p>Yeni ilan çıkınca burada görünecek.</p>'}
+$('ads').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b){S.done=flip(S.done,b.dataset.id,!S.done.includes(b.dataset.id));drawAds();$('ads').querySelectorAll('[data-id]').forEach(x=>x.dataset.id===b.dataset.id&&x.focus({preventScroll:true}));save()}});
+function drawCal(){if(!cal&&!ads)return;drawNext();const E=events();$('cal').innerHTML=E.map(x=>`<div class="cal ${x.d?'':'q'}"><b><span class="num">${x.d?gun(x.d,{day:'numeric'}):'?'}</span><small>${x.d?gun(x.d,{month:'short'}):'belirsiz'}</small></b><i></i><div><strong>${esc(x.t)}</strong>${x.n?`<small>${esc(x.n)}</small>`:''}</div></div>`).join('')||'<p>Yaklaşan tarih yok.</p>'}
+// ---------- tercih listesi
+function clean(){rid++;$('tips').innerHTML=''}
+function setList(l,msg){old=[...S.list];S.list=l;clean();drawList();hos();save();if(msg)toast(msg);else $('toast').hidden=true}
+function drawList(){const L=LS(S.list),{tot,pl}=chance(L),nd=noData(L),b=pl.length?pl.indexOf(Math.max(...pl)):-1;
+ $('lp').innerHTML=nd?'?':L.length?bp(pct(tot)):'0';
+ $('ls').textContent=nd?'Listendeki hastanelerin geçmiş verisi yok. Geçmiş verisi olan hastaneler de ekle.':L.length?`${tot<.5?'Liste riskli.':tot<.75?'Liste orta güçte.':'Liste güçlü.'} 1. alımda birine yerleşme ihtimalin.${pl[b]>0?' En olası yer '+L[b].ad+'.':''}`:'tercih var. Hastane ekle ya da örnek liste kur.';
+ $('lr').innerHTML=L.length?`Sıran <b>${n(S.rank)}</b>. Hastanenin son sırası bundan büyükse girersin. Kırmızı çizgi senin sıran.`:'En çok istediğin hastaneyi en üste yaz. Sağdaki çizgilerden tutup sürükleyerek sıralarsın.';
+ $('list').innerHTML=L.map((h,i)=>{const v=V1(h);return`<li class="li"><span class="num">${i+1}</span><button class="rm" data-rm="${i}" aria-label="${esc(h.ad)} sil">${svg('minus')}</button><button class="ro" data-h="${esc(key(h))}"><span class="a"><b>${esc(h.ad)}</b><em class="${v.c}">${v.w}</em></span><small>${esc(h.il)}${v.x?`, son sıra ~${n(v.x)}, ${diff(v.d)}`:', kılavuzda yok'}${h.t==null&&v.x?' (varsayım)':''}</small>${v.x?`<span class="${v.c}">${br(v.x)}</span>`:''}</button><button class="dg" data-i="${i}" aria-label="${esc(h.ad)}, ${i+1}. sıra. Yukarı ve aşağı oklarla taşı">${svg('grip')}</button></li>`}).join('');
+ $('run').hidden=!L.length;['clr','opt','edit'].forEach(i=>$(i).hidden=!L.length);$('add').hidden=L.length>=LIM;if(!L.length)$('list').classList.remove('ed');$('edit').textContent=$('list').classList.contains('ed')?'Bitti':'Düzenle';
+ $('abc').innerHTML=['A','B','C'].map(c=>{const x=LS(c===S.cur?S.list:S.alt[c]);return`<button data-c="${c}" aria-pressed="${c===S.cur}"><small>${c} listesi</small><b>${noData(x)?'?':x.length?pct(chance(x).tot):'Boş'}</b></button>`}).join('');
+ $('cp').innerHTML=L.length?'':['A','B','C'].filter(c=>c!==S.cur&&S.alt[c].length).map(c=>`<button class="b g" data-cp="${c}">${c} listesini kopyala</button>`).join('');
+ drawPick();if(curH)drawH()}
+$('abc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.c===S.cur)return;S.alt[S.cur]=[...S.list];S.cur=b.dataset.c;S.list=[...S.alt[S.cur]];old=null;$('toast').hidden=true;clean();drawList();hos();save();$('abc').querySelector('[aria-pressed=true]').focus({preventScroll:true})});
+$('cp').addEventListener('click',e=>{const c=e.target.dataset.cp;if(c)setList([...S.alt[c]],c+' listesi kopyalandı')});
+$('edit').addEventListener('click',()=>{$('list').classList.toggle('ed');drawList()});
+const move=(i,j)=>{const l=[...S.list],[x]=l.splice(i,1);l.splice(j,0,x);return l};
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){const i=+b.dataset.rm;setList(S.list.filter((x,j)=>j!==i),G1(S.list[i]).ad+' çıkarıldı')}});
+$('list').addEventListener('keydown',e=>{const g=e.target.closest('.dg'),k=e.key==='ArrowUp'?-1:e.key==='ArrowDown'?1:0;if(!g||!k)return;e.preventDefault();const i=+g.dataset.i,j=i+k;if(j<0||j>=S.list.length)return;setList(move(i,j));$('list').querySelectorAll('.dg')[j].focus()});
+// parmakla sürükleyerek sıralama
+$('list').addEventListener('pointerdown',e=>{const g=e.target.closest('.dg');if(!g||e.button)return;e.preventDefault();g.setPointerCapture(e.pointerId);const box=$('list'),R=[...box.children],i=+g.dataset.i,row=R[i],tp=R.map(r=>r.offsetTop),hh=R.map(r=>r.offsetHeight),y0=e.clientY+scrollY;let cy=e.clientY,to=i,on=true;row.classList.add('mv');box.classList.add('sh');
+ const place=()=>{const dy=Math.max(tp[0]-tp[i]-10,Math.min(tp[R.length-1]+hh[R.length-1]-hh[i]-tp[i]+10,cy+scrollY-y0)),mid=tp[i]+dy+hh[i]/2;row.style.transform=`translateY(${dy}px)`;to=i;for(let j=i+1;j<R.length;j++)if(mid>tp[j]+hh[j]/2-hh[i]/2)to=j;for(let j=i-1;j>=0;j--)if(mid<tp[j]+hh[j]/2+hh[i]/2)to=j;R.forEach((r,j)=>{if(j!==i)r.style.transform=j>i&&j<=to?`translateY(${-hh[i]}px)`:j<i&&j>=to?`translateY(${hh[i]}px)`:''})};
+ const auto=()=>{if(!on)return;const b=innerHeight-130,s=cy<110?-(110-cy)/7:cy>b?(cy-b)/7:0;if(s){scrollBy(0,s);place()}requestAnimationFrame(auto)};requestAnimationFrame(auto);
+ const mv=x=>{cy=x.clientY;place()},end=x=>{on=false;g.removeEventListener('pointermove',mv);g.removeEventListener('pointerup',end);g.removeEventListener('pointercancel',end);row.classList.remove('mv');box.classList.remove('sh');R.forEach(r=>r.style.transform='');if(x.type==='pointerup'&&to!==i)setList(move(i,to))};
+ g.addEventListener('pointermove',mv);g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end)});
+$('clr').addEventListener('click',()=>setList([],'Liste temizlendi'));
+$('sug').addEventListener('click',()=>{const l=[],add=a=>a.forEach(h=>{if(l.length<LIM&&!l.includes(key(h)))l.push(key(h))}),mine=S.iller.filter(i=>i!=='İstanbul'),Y=KL?H.filter(h=>h.yeni&&h.k>=60):YENI;
+ mine.forEach(il=>{const a=H.filter(h=>h.il===il);add(Y.filter(h=>h.il===il));add([...a.filter(h=>h.k>=5),...a.filter(h=>h.k<5)].slice(0,mine.length>4?2:3))});l.splice(12);
+ add(Y.filter(h=>['Trabzon','Rize'].includes(h.il)));if(!mine.length)add(H.filter(h=>h.k>=60&&h.il!=='İstanbul').slice(0,6));add(H.filter(h=>h.il==='İstanbul'&&h.k>=20));setList(l,'Örnek liste kuruldu')});
+function tips(){const L=LS(S.list);if(!L.length)return;const{tot,pl}=chance(L),has=new Set(S.list),T=t=>`<div class="tip"><div>${t}</div></div>`,nm=a=>esc(a.slice(0,4).map(([h,i])=>(i+1)+'. '+h.ad).join(', '))+(a.length>4?` ve ${a.length-4} tercih daha`:'');
+ const up=L.length>=LIM?[]:gains(L,H.filter(h=>!has.has(key(h)))).map(x=>({h:x.h,g:tot+x.g})).filter(x=>x.g-tot>=.01&&pct(x.g)!==pct(tot)).sort((a,b)=>b.g-a.g).slice(0,4);
+ const ix=L.map((h,i)=>[h,i]),hard=ix.filter(([h])=>h.t!=null&&alone(h)<.05),late=ix.filter(([h,i])=>h.t!=null&&alone(h)>=.05&&pl[i]<.005),shut=L.filter(h=>h.closed);let o='<h2>Öneriler</h2>';
+ if(shut.length)o+=T(`Kılavuzda kadrosu olmayan ${shut.length} tercih var: ${esc(shut.map(h=>h.ad).join(', '))}. Çıkar.`);
+ o+=up.map(x=>`<div class="tip"><div><b>${esc(x.h.ad)}</b>, ${esc(x.h.il)}<br><small>Sona eklersen ihtimal ${pct(tot)} yerine ${pct(x.g)}</small></div><button class="b g" data-add="${esc(key(x.h))}">Ekle</button></div>`).join('');
+ if(!up.length)o+=T(L.length>=LIM?'30 tercihin doldu. Zayıf bir tercihi çıkarıp yerine son sırası daha geride olan bir hastane koyabilirsin.':'Yeni hastane eklemek ihtimalini artık belirgin artırmıyor.');
+ if(hard.length)o+=T(`Çok zor tercihler: ${nm(hard)}. Üstte durmalarının zararı yok, ama yer kaplıyorlar.`);
+ if(late.length)o+=T(`Sıra neredeyse hiç gelmeyenler: ${nm(late)}. Üstlerindeki tercihler önce tutuyor. Daha çok istiyorsan yukarı al.`);
+ if(!KL)o+=T('İstanbul\'daki aile sağlığı merkezleri geçen alımda hastanelerden de düşük puanla kapattı. Kılavuzda lisans hemşire kadrosu çıkarsa listenin en sonuna eklemek ihtimalini artırır.');
+ $('tips').innerHTML=o+'<p class="s" style="margin-top:14px">Tercihlerin yerini değiştirmek yerleşme ihtimalini değil, nereye yerleşeceğini değiştirir.</p>'}
+$('opt').addEventListener('click',()=>{tips();$('tips').scrollIntoView({behavior:still.matches?'auto':'smooth',block:'start'})});$('tips').addEventListener('click',e=>{const k=e.target.dataset.add;if(k){setList([...S.list,k],G1(k).ad+' eklendi');tips()}});
+// ---------- hastane seçme paneli
+const find=(A,q,il)=>A.filter(h=>(!il||h.il===il)&&(!q||tr(h.il+' '+h.ad).includes(q)));
+function drawPick(){const full=S.list.length>=LIM,L=find(ALL,tr($('pq').value.trim()),$('pil').value).sort((a,b)=>S.iller.includes(b.il)-S.iller.includes(a.il));
+ $('pd').textContent=S.list.length?`Tamam, ${S.list.length} / ${LIM} tercih`:'Tamam';
+ $('pk').innerHTML=(full?`<p class="s" style="padding:12px 0">${LIM} tercihin doldu. Yenisini eklemek için birini çıkar.</p>`:'')+L.slice(0,plim).map(h=>{const k=key(h),on=S.list.includes(k),v=V1(h);return`<label class="ck"><input type="checkbox" data-k="${esc(k)}" ${on?'checked':full?'disabled':''}><span><b>${esc(h.ad)}</b><em class="${h.t==null?'':v.c}">${h.t==null?'Yeni':pct(alone(h))}</em><small>${esc(h.il)}${h.k?', '+n(h.k)+' kadro':''}</small><small>${h.t==null?'kadro belli değil':'son sıra ~'+n(v.x)}</small></span></label>`}).join('')||'<p style="padding:20px 0">Bu aramaya uyan hastane yok.</p>';
+ $('pm').hidden=L.length<=plim}
+$('add').addEventListener('click',()=>{plim=12;drawPick();openD('pick');document.querySelector('#pick .bd').scrollTop=0});
+$('pk').addEventListener('change',e=>{const k=e.target.dataset.k;if(k){setList(e.target.checked?[...S.list,k]:S.list.filter(x=>x!==k));[...$('pk').querySelectorAll('input')].find(x=>x.dataset.k===k)?.focus({preventScroll:true})}});
+$('pq').addEventListener('input',()=>{plim=12;drawPick()});$('pil').addEventListener('change',()=>{plim=12;drawPick()});$('pm').addEventListener('click',()=>{plim+=24;drawPick()});
+// ---------- hastane paneli
+function openH(k){curH=k;$('hh').textContent=G1(k).ad;$('note').value=S.notes[k]||'';drawH();openD('hosp');document.querySelector('#hosp .bd').scrollTop=0}
+function drawH(){const k=curH,h=G1(k),v=V1(h),i=S.list.indexOf(k),R=[['İl',h.il+(ILCE[h.ad]?', '+ILCE[h.ad]:'')]];if(h.k)R.push([KL?'Bu alımda kadro':'Geçen alımda kadro',n(h.k)]);if(h.kod)R.push(['Kadro kodu',h.kod]);if(KR[h.il])R.push(['İlde ortalama kira','~'+n(KR[h.il])+' TL']);if(S.home&&km(S.home,h.il)!=null)R.push([S.home+' uzaklığı',h.il===S.home?'aynı il':'~'+n(km(S.home,h.il))+' km']);
+ $('hd').innerHTML=`<div class="vd"><span class="num ${v.c}">${v.w}</span>${v.x?`<p>${h.t==null?'Geçmiş verisi yok, son sıra varsayım.':`Tek başına yazsan ihtimalin ${pct(alone(h))}.`}${h.t!=null&&h.k<3?' Kadrosu az, sırası çok değişebilir.':''}</p><div class="${v.c}">${br(v.x)}</div><div class="ft2"><small>Son sıra ~${n(v.x)}</small><small>${diff(v.d)}</small></div>`:'<p>Kılavuzda lisans hemşire kadrosu görünmüyor.</p>'}</div>${i>=0?`<div class="mvs"><button class="b g" data-mv="0" ${i?'':'disabled'}>En üste</button><button class="b g" data-mv="${i-1}" ${i?'':'disabled'}>${svg('up')}Yukarı</button><button class="b g" data-mv="${i+1}" ${i<S.list.length-1?'':'disabled'}>${svg('down')}Aşağı</button></div>`:''}<dl class="kv">${i>=0?`<dt>Tercih sıran</dt><dd>${i+1}.</dd>`:''}${R.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`;
+ $('hf').innerHTML=`<a class="b g" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.ad.replace('EAH','Eğitim ve Araştırma')+' Hastanesi '+h.il)}">${svg('pin')}Harita</a><button class="b ${i>=0?'g':'p'}" data-tg ${i<0&&S.list.length>=LIM?'disabled':''}>${i>=0?'Listemden çıkar':S.list.length>=LIM?'30 tercihin doldu':'Listeme ekle'}</button>`}
+$('hd').addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(b)setList(move(S.list.indexOf(curH),+b.dataset.mv))});
+$('hf').addEventListener('click',e=>{if(e.target.closest('[data-tg]'))setList(S.list.includes(curH)?S.list.filter(x=>x!==curH):[...S.list,curH])});
+$('note').addEventListener('input',e=>{if(!curH)return;if(e.target.value.trim())S.notes[curH]=e.target.value;else delete S.notes[curH];save()});
+// ---------- yerleştirme
+function showSim(L,R){const h=L[R.at];$('ra').hidden=true;$('rb2').hidden=false;
+ $('win').innerHTML=h?`<div class="win"><div class="o">${svg('ok')}</div><h2 id="rt">${esc(h.ad)}</h2><p>${esc(h.il)}. ${R.at+1}. tercihine yerleştin. Hastane ${n(R.last[R.at])}. sırada kapattı, senin sıran ${n(S.rank)}.${h.t==null?' Bu hastanenin son sırası varsayım.':''}</p></div>`:`<div class="win no"><div class="o">${svg('x')}</div><h2 id="rt">Bu denemede yerleşemedin</h2><p>Sıran ${n(S.rank)}, listendeki hiçbir hastanenin son sırasına yetmedi.</p></div>`;
+ $('ro').innerHTML=L.map((x,i)=>{const v=R.last[i],c=i===R.at?'hit':R.at>=0&&i>R.at||v==null?'off':'';return`<div class="ou ${c}"><span class="num">${i+1}</span><div><b>${esc(x.ad)}</b><small>${esc(x.il)}${v==null?'':', son sıra '+n(v)}</small></div><span>${i===R.at?'Yerleştin':v==null?'Kadro yok':R.at>=0&&i>R.at?'Bakılmadı':'Yetmedi'}</span></div>`}).join('');
+ const C=new Map();for(let i=0;i<1000;i++){const a=sim(L).at;C.set(a,(C.get(a)||0)+1)}
+ const top=[...C].filter(x=>x[0]>=0).sort((a,b)=>b[1]-a[1]),rest=top.slice(7).reduce((a,b)=>a+b[1],0),bar=(t,v,c='')=>`<div class="${c}"><span>${esc(t)}</span><b class="num">${n(v)}</b><i><u style="width:${v/10}%"></u></i></div>`;
+ $('rm').innerHTML=top.slice(0,7).map(([i,v])=>bar(`${i+1}. tercih, ${L[i].ad}`,v)).join('')+(rest?bar('Diğer tercihlerin',rest):'')+bar('Yerleşemedin',C.get(-1)||0,'z')}
+function runSim(){const L=LS(S.list);if(!L.length)return;const R=sim(L),end=R.at<0?L.length:R.at+1,my=++rid,ms=still.matches?0:Math.max(70,Math.min(420,2000/end));openD('res');document.querySelector('#res .bd').scrollTop=0;$('ra').hidden=false;$('rb2').hidden=true;$('rr').disabled=true;let i=0;
+ const step=()=>{if(my!==rid)return;if(ms&&i<end){$('rn').textContent=i+1;$('rh').textContent=L[i].ad;document.querySelector('.rg').style.setProperty('--p',(++i/end*100)+'%');setTimeout(step,ms)}else{showSim(L,R);$('rr').disabled=false}};step()}
+$('run').addEventListener('click',runSim);$('rr').addEventListener('click',runSim);$('yn').addEventListener('change',()=>{const L=LS(S.list);showSim(L,sim(L))});
+// ---------- atama sonrası
+const flip=(a,v,on)=>on?[...new Set([...a,v])]:a.filter(x=>x!==v),cks=(A,p)=>A.map((t,i)=>`<label class="ck"><input type="checkbox" data-i="${p+i}" ${S.docs.includes(p+i)?'checked':''}><span>${t}</span></label>`).join('');
+const prog=()=>{const k=DOC.filter((x,i)=>S.docs.includes(String(i))).length;$('dn').textContent=`${k} / ${DOC.length} hazır`;$('dp').style.width=k/DOC.length*100+'%'};
+function drawDocs(){$('docs').innerHTML=cks(DOC,'');$('steps').innerHTML=cks(STEP,'s');prog()}
+['docs','steps'].forEach(id=>$(id).addEventListener('change',e=>{S.docs=flip(S.docs,e.target.dataset.i,e.target.checked);prog();save()}));
+const pay=()=>{fillR($('nh'));const h=+$('nh').value,k=$('rb').checked,x=k?7500:5000,f=k?201.43:134.28,y=Math.round(h*f),C=['var(--fill)','var(--coral)','var(--c23)'];$('no').textContent=h+' saat';$('np').textContent='~'+n(Math.round((PAY+x+y)/100)*100)+' TL';$('stk').innerHTML=[PAY,x,y].map((v,i)=>v?`<i style="flex:${v} 1 0;background:${C[i]}"></i>`:'').join('');$('pl').innerHTML=[['Temel maaş, net',n(PAY)],['Taban ek ödeme','~'+n(x)],[`Nöbet, ${h} x ${String(f).replace('.',',')}`,n(y)]].map(([a,b],i)=>`<i style="background:${C[i]}"></i><dt>${a}</dt><dd>${b} TL</dd>`).join('')};$('nh').addEventListener('input',pay);$('rb').addEventListener('change',pay);pay();
+// ---------- hastaneler
+function hos(){const L=find(H,tr($('q').value.trim()),$('il').value).sort((a,b)=>S.iller.includes(b.il)-S.iller.includes(a.il)||a.t-b.t);
+ $('hos').innerHTML=L.slice(0,lim).map(h=>{const v=V1(h),k=key(h),on=S.list.includes(k);return`<button class="ho" data-h="${esc(k)}"><b>${esc(h.ad)}</b><em class="${v.c}">${v.w}</em><small>${esc(h.il)}, ${n(h.k)} kadro${on?' <span class="st">Listende</span>':''}</small><small>son sıra ~${n(v.x)}</small></button>`}).join('')||'<p style="padding:20px 0">Bu aramaya uyan hastane yok.</p>';$('more').hidden=L.length<=lim}
+$('q').addEventListener('input',()=>{lim=20;hos()});$('il').addEventListener('change',()=>{lim=20;hos()});$('more').addEventListener('click',()=>{lim+=30;hos()});
+$('hv').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hv=b.dataset.v;press($('hv'),x=>x===b);['sira','yeni','sehir'].forEach(v=>$('h-'+v).hidden=v!==hv)});
+function drawKl(){$('kl').textContent=KL?`Kılavuz modu açık: ${n(KL.n)} kurum, ${n(KL.s)} lisans hemşire kadrosu. Bütün hesaplar ÖSYM kılavuzundaki kadrolarla yapılıyor.`:klWait||'Sıralar geçen alımdan tahmin. ÖSYM kılavuzu çıkınca gerçek kadrolar otomatik yüklenecek.'}
+function drawWatch(){if(!watch)return;$('watch').innerHTML=watch.length?watch.map(w=>`<div class="wt"><h3>${esc(w.name)}</h3><b>${w.seats?n(+w.seats)+' lisans hemşire kadrosu':esc(w.status)}</b><p>${esc(w.note)}</p>${url(w.url)?`<a href="${url(w.url)}" target="_blank" rel="noopener">Kaynak: ${esc(w.source)}</a>`:''}</div>`).join(''):'<p style="padding:16px 0">Henüz kayıtlı hastane yok. Günlük taramada eklenecek.</p>'}
+function drawCity(){const O=Object.keys(CO).sort((a,b)=>a.localeCompare(b,'tr'));$('home').innerHTML='<option value="">Seç</option>'+O.map(i=>`<option ${i===S.home?'selected':''}>${i}</option>`).join('');
+ $('addC').innerHTML='<option value="">Şehir ekle</option>'+IL.filter(i=>!S.cities.includes(i)).map(i=>`<option>${esc(i)}</option>`).join('');
+ $('cities').innerHTML=S.cities.map(c=>{const k=KR[c],d=S.home?km(S.home,c):null,b=H.filter(h=>h.il===c)[0];return`<div class="pan ct"><div class="h"><h3>${esc(c)}</h3><button class="rd" data-rm="${esc(c)}" aria-label="${esc(c)} şehrini çıkar">${svg('x')}</button></div>${k?`<p>Kira ~${n(k)} TL, maaşın %${Math.round(k/PAY*100)} kadarı</p><span class="br"><u style="width:${Math.min(100,k/PAY*100)}%"></u></span>`:'<p>Kira verisi yok</p>'}<p>${d==null?'<button data-open="prof" style="border:0;background:none;padding:0;min-height:44px;color:var(--teal);font-weight:600">Uzaklık için aile ilini seç</button>':c===S.home?'Ailenle aynı il':esc(S.home)+' ~'+n(d)+' km'}</p><p>${b?`En olası hastane ${esc(b.ad)}, <b>${pct(alone(b))}</b>`:'Geçmiş verisi olan hastane yok'}</p></div>`}).join('')||'<p style="padding:16px 0">Karşılaştırmak için şehir ekle.</p>'}
+$('home').addEventListener('change',e=>{S.home=e.target.value;drawCity();drawList();save()});
+$('addC').addEventListener('change',e=>{if(e.target.value){S.cities=[...S.cities,e.target.value];drawCity();save()}});
+$('cities').addEventListener('click',e=>{const c=e.target.closest('[data-rm]')?.dataset.rm;if(c){S.cities=S.cities.filter(x=>x!==c);drawCity();save()}});
+// ---------- bilgilerim
+function drawIl(){$('addIl').innerHTML='<option value="">İl ekle</option>'+IL.filter(i=>!S.iller.includes(i)).map(i=>`<option>${esc(i)}</option>`).join('');$('iller').innerHTML=S.iller.map(i=>`<button data-il="${esc(i)}" aria-label="${esc(i)} ilini çıkar">${esc(i)}${svg('x')}</button>`).join('')}
+const ilCh=()=>{drawIl();drawList();hos();drawNews();save()};
+$('addIl').addEventListener('change',e=>{if(e.target.value){S.iller=[...S.iller,e.target.value];ilCh()}});
+$('iller').addEventListener('click',e=>{const b=e.target.closest('button');if(b){S.iller=S.iller.filter(i=>i!==b.dataset.il);ilCh()}});
+// listeleri kodla taşıma
+const pack=o=>'ATAMA1.'+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const unpack=t=>{try{const m=/ATAMA1\.([\w-]+)/.exec(t.replace(/\s+/g,''));return m?parse(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))))):null}catch{return null}};
+let sure=false;const unsure=()=>{sure=false;$('bkR').textContent='Geri yükle'};
+$('bkC').addEventListener('click',async()=>{const c=pack(snapS());unsure();try{await navigator.clipboard.writeText(c);$('bkM').textContent='Kod kopyalandı.'}catch{$('bkI').value=c;$('bkI').focus();$('bkI').select();$('bkM').textContent='Kod kutuda seçili duruyor, oradan kopyala.'}});
+$('bkI').addEventListener('input',unsure);
+$('bkR').addEventListener('click',()=>{const o=unpack($('bkI').value);if(!o){unsure();$('bkM').textContent='Bu kod eksik ya da hatalı. Baştan sona kopyaladığından emin ol.';return}
+ if(!sure&&Object.values(snapS().alt).some(l=>l.length)){sure=true;$('bkR').textContent='Buradakilerin yerine geçsin';$('bkM').textContent='Bu telefondaki listelerin silinip koddakiler gelecek. Onaylıyorsan düğmeye bir daha dokun.';return}
+ apply(o);save();unsure();$('bkI').value='';$('bkM').textContent='Listelerin geri yüklendi.'});
+$('dob').addEventListener('change',e=>{S.dob=e.target.value;drawAds();save()});
+['rank','rank2'].forEach(id=>{$(id).addEventListener('input',e=>{const v=+e.target.value.replace(/\D/g,'').slice(0,6);e.target.value=v?n(v):'';if(v){S.rank=v;draw();save()}});
+$(id).addEventListener('blur',e=>{if(!e.target.value)e.target.value=n(S.rank)});$(id).addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()})});
+$('ist').addEventListener('change',e=>{S.ist=e.target.checked;draw();save()});
+S.k.forEach((_,i)=>$('k'+i).addEventListener('input',e=>{S.k[i]=+e.target.value;if(!i)S.touched=true;draw();save()}));
+$('reset').addEventListener('click',()=>{S.k=[official||DEF.k[0],DEF.k[1],DEF.k[2]];S.touched=false;document.activeElement.blur();draw();save()});
+// ---------- haberler
+function drawNews(){if(!news)return;drawNext();const K=['Tümü','Resmî',...(S.iller.length?['İllerim']:[]),'Hastane','Kadro','Tarih'];if(!K.includes(kind))kind='Tümü';
+ $('chips').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k}</button>`).join('');
+ const L=news.filter(x=>kind==='Tümü'||(kind==='Resmî'?x.official:kind==='İllerim'?S.iller.some(i=>tr(x.title+' '+x.summary).includes(tr(i))):x.tag===kind));
+ $('news').innerHTML=L.length?L.map(x=>{const u=url(x.url),t=u?'a':'div';return`<${t} class="nw"${u?` href="${u}" target="_blank" rel="noopener"`:''}><small>${x.official?`<span class="of">${svg('ok')}Resmî</span> `:''}${esc(x.source)}, ${esc(ds(x.date))}</small><h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p></${t}>`}).join(''):'<p style="padding:20px 0">Bu başlıkta henüz haber yok.</p>'}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kind=b.dataset.k;drawNews()}});
+SRC.forEach((l,i)=>$(i?'sn':'so').innerHTML=l.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join(''));
+function draw(){clean();['rank','rank2'].forEach(i=>{if(document.activeElement!==$(i))$(i).value=n(S.rank)});chanceView();hist();sliders();hos();drawList();drawDocs();drawCity();drawKl();drawIl();drawAds();drawCal();drawNews()}
+// ---------- gezinme
+const V=['sansim','ilanlar','tercihim','atama-sonrasi','hastaneler','haberler'],pos={};let cur=null;
+function route(){$('toast').hidden=true;const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'sansim';if(cur&&cur!==h)pos[cur]=scrollY;document.querySelectorAll('dialog[open]').forEach(d=>d.close());V.forEach(v=>$('v-'+v).hidden=v!==h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(h==='atama-sonrasi'?'tercihim':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,cur&&h!=='atama-sonrasi'?pos[h]||0:0);cur=h}
+addEventListener('hashchange',route);
+document.querySelector('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash==='#'+cur){e.preventDefault();scrollTo({top:0,behavior:still.matches?'auto':'smooth'})}});
+const snapS=()=>JSON.parse(JSON.stringify({rank:S.rank,ist:S.ist,k:S.k,touched:S.touched,dob:S.dob,iller:S.iller,docs:S.docs,done:S.done,alt:{...S.alt,[S.cur]:S.list},cur:S.cur,home:S.home,cities:S.cities,notes:S.notes}));
+const arr=x=>Array.isArray(x)?x.map(String):[],obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
+// anahtar sırasından bağımsız karşılaştırma
+const st=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort((a,b)=>a[0]<b[0]?-1:1)):v),eq=(a,b)=>st(a)===st(b);
+function parse(d){if(!d||!(d.rank>0))return null;const o=obj(d.alt),t=!!d.touched,k=Array.isArray(d.k)&&d.k.length===3&&d.k.every(x=>+x>=0)?d.k.map(Number):[...DEF.k];if(!t)k[0]=official||DEF.k[0];
+ return{rank:+d.rank,ist:d.ist!==false,k,touched:t,dob:String(d.dob||''),iller:arr(d.iller),docs:arr(d.docs),done:arr(d.done),alt:{A:d.alt?arr(o.A):arr(d.list),B:arr(o.B),C:arr(o.C)},cur:['A','B','C'].includes(d.cur)?d.cur:'A',home:String(d.home||''),cities:d.cities?arr(d.cities):['İstanbul','Trabzon'],notes:{...obj(d.notes)}}}
+function apply(p){S={...p,list:[...p.alt[p.cur]]};$('dob').value=S.dob;$('ist').checked=S.ist;draw()}
+// başka cihazdaki değişiklikle buradakini birleştir: yalnızca burada değişen alan buradan alınır
+function merge(rem,loc,bas){const o={},pick=(r,l,b)=>{if(eq(l,b))return r;if(eq(r,b)||!Array.isArray(l)||!Array.isArray(r)||typeof l[0]==='number')return l;b=b||[];return[...r.filter(x=>!b.includes(x)||l.includes(x)),...l.filter(x=>!r.includes(x)&&!b.includes(x))].slice(0,LIM)};for(const f in loc)o[f]=f==='alt'?Object.fromEntries('ABC'.split('').map(c=>[c,pick(rem.alt[c],loc.alt[c],bas.alt[c])])):f==='notes'?Object.fromEntries([...new Set([...Object.keys(rem.notes),...Object.keys(loc.notes)])].map(k=>[k,pick(rem.notes[k],loc.notes[k],bas.notes[k])]).filter(x=>x[1]!=null)):pick(rem[f],loc[f],bas[f]);return o}
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+let base=null,ready=false,timer=0,busy=false,again=false;
+const say=t=>{$('sv').textContent=t};
+function setBase(b){base=b;ls('atama-b',b)}
+async function push(){clearTimeout(timer);if(!ready)return;if(busy){again=true;return}const x=snapS();if(eq(x,base))return;busy=true;
+ try{await db.doc('data/users/'+me+'/tercih').set(x);setBase(x);say('Listelerin hesabına kaydedildi.')}catch{say('Hesabına kaydedilemedi, şimdilik bu cihazda duruyor. Yeniden denenecek.');clearTimeout(timer);timer=setTimeout(push,15000)}
+ busy=false;if(again){again=false;push()}}
+function save(){ls('atama',snapS());if(ready){clearTimeout(timer);timer=setTimeout(push,700)}}
+function remote(s){if(!s.exists){if(s.metadata?.fromCache)return;ready=true;push();return}const r0=parse(s.data());if(!r0)return;const loc=snapS(),m=merge(r0,loc,base);if(!eq(m,loc)){apply(m);ls('atama',snapS())}setBase(r0);ready=true;if(!eq(snapS(),r0))push()}
+addEventListener('visibilitychange',()=>{if(document.hidden)push();else{drawAds();drawCal()}});addEventListener('pagehide',push);
+
+fillIl();
+{const l=parse(ls('atama'));if(l)apply(l);else draw();const b=parse(ls('atama-b'));base=b||snapS()}
+route();
+const fail=()=>{const m='<p class="s" style="padding:12px 0">Veriler şu an yüklenemedi. İnternet bağlantını kontrol edip yeniden aç.</p>';if(!news){$('news').innerHTML=m;$('upd').textContent='Bağlantı kurulamadı'}if(!watch)$('watch').innerHTML=m;if(!ads){$('ads').innerHTML=m;$('adLead').textContent='Bağlantı kurulamadı'}if(!cal&&!ads)$('cal').innerHTML='';drawNext()};
+const T=setTimeout(fail,10000);
+(async()=>{
+ if(!window.claude?.use)return fail();
+ db=await claude.use('db');if(!db)return fail();
+ db.collection('news').onSnapshot(s=>{news=s.docs.map(d=>d.data()).sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.official?1:0)-(a.official?1:0)).slice(0,120);clearTimeout(T);drawNews()},fail);
+ db.collection('watch').onSnapshot(s=>{watch=s.docs.map(d=>d.data()).sort((a,b)=>(a.order||99)-(b.order||99));drawWatch()},fail);
+ db.collection('ilan').onSnapshot(s=>{ads=s.docs.map(d=>({...d.data(),id:d.id}));drawAds();drawCal()},fail);
+ db.collection('kilavuz').onSnapshot(s=>useGuide(s.docs.map(d=>d.data())),()=>{});
+ db.collection('takvim').onSnapshot(s=>{cal=s.docs.map(d=>d.data());drawCal()},fail);
+ db.doc('meta/alim').onSnapshot(s=>{if(!s.exists)return;const m=s.data();
+  $('upd').textContent='Son tarama: '+(m.checkedAt?new Date(m.checkedAt).toLocaleString('tr-TR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',...TZ})+(Date.now()-Date.parse(m.checkedAt)>30*36e5?'. Tarama gecikmiş, resmî siteleri kendin de kontrol et.':''):'henüz yapılmadı');
+  if(m.lead)$('hosLead').textContent=m.lead;
+  if(+m.lisans>0){official=+m.lisans;$('kadroNote').textContent=`ÖSYM kılavuzuna göre lisans hemşire kadrosu ${n(official)}.`;if(!S.touched){S.k[0]=official;draw()}useGuide()}},()=>{});
+ const u=await claude.use('user');me=u?await u.id():null;
+ if(me)db.doc('data/users/'+me+'/tercih').onSnapshot(remote,()=>say('Hesabına bağlanılamadı, listelerin yalnızca bu cihazda duruyor.'));else say('Listelerin yalnızca bu cihazda duruyor.');
+})().catch(fail);
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+{
+ "news": [
+  {
+   "id": "2026-11-06-46-hastane",
+   "date": "2026-11-06",
+   "official": false,
+   "source": "Memurlar.net",
+   "summary": "Bakan Memişoğlu, son bir yılda 34 hastanenin tamamlandığını söyledi.",
+   "tag": "Hastane",
+   "title": "2027'de 46 yeni hastane açılması planlanıyor",
+   "url": "https://www.memurlar.net/haber/1183302/bakan-memisoglu-2027-de-46-yeni-hastane-hizmete-acilacak.html"
+  },
+  {
+   "id": "2026-12-04-selcuk-12",
+   "date": "2026-12-04",
+   "official": false,
+   "source": "İşin Olsa",
+   "summary": "2026 KPSS P3 puanı en az 60 ve 35 yaşını doldurmamış olmak gerekiyor. İşin Olsa'ya göre son başvuru 21 Aralık 2026 saat 13.00, Kariyer Kapısı üzerinden.",
+   "tag": "Kadro",
+   "title": "Selçuk Üniversitesi 12 lisans mezunu hemşire alıyor",
+   "url": "https://www.isinolsa.com/selcuk-universitesi-18-sozlesmeli-personel-alacak-12-hemsire/"
+  },
+  {
+   "id": "2026-12-10-cerrahpasa-56",
+   "date": "2026-12-10",
+   "official": false,
+   "source": "Milli Gazete",
+   "summary": "2026 KPSS P3 puanı en az 70 ve 35 yaşını doldurmamış olmak gerekiyor. Son başvuru 22 Aralık 2026.",
+   "tag": "Kadro",
+   "title": "İstanbul Üniversitesi-Cerrahpaşa 56 hemşire alıyor",
+   "url": "https://www.milligazete.com.tr/lisans-mezunlarina-kamuda-887-personel-alimi-hangi-kurumlar-kac-kisi-alacak-kpss-taban-puanlari-kac-basvurular-ne-zaman"
+  },
+  {
+   "id": "2026-12-11-trabzon-sayi",
+   "date": "2026-12-11",
+   "official": false,
+   "source": "Haber61",
+   "summary": "İl Sağlık Müdürü, dolaşan kadro sayılarının kesin olmadığını, alımların İŞKUR ve ÖSYM üzerinden yapılacağını söyledi.",
+   "tag": "Hastane",
+   "title": "Trabzon Şehir Hastanesi için kesinleşmiş kadro yok",
+   "url": "https://www.haber61.net/trabzon/trabzon-sehir-hastanesi-personel-aliminda-tartismalara-son-nokta-trabzon-il-saglik-muduru-acikladi/652204"
+  },
+  {
+   "id": "2026-12-16-karar-brans",
+   "date": "2026-12-16",
+   "official": false,
+   "source": "Karar",
+   "summary": "İl ve hastane bazında kesin kadrolar tercih kılavuzuyla belli olacak.",
+   "tag": "Tarih",
+   "title": "Başvurular henüz açılmadı, sıra ÖSYM kılavuzunda",
+   "url": "https://www.karar.com/guncel-haberler/saglik-bakanligi-38-bin-alimda-branslar-belli-oldu-12-bin-966-hemsire-8-2090710"
+  },
+  {
+   "id": "2026-12-16-yhgm-38000",
+   "date": "2026-12-16",
+   "official": true,
+   "source": "Sağlık Bakanlığı YHGM",
+   "summary": "Toplam 29.061 sözleşmeli personel KPSS ile alınacak. Öncelik yeni açılan ve açılacak birimlerde. Tercih tarihi ve hastane listesi henüz yok.",
+   "tag": "Kadro",
+   "title": "Bakanlık 12.966 hemşire alımını duyurdu",
+   "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+  }
+ ],
+ "watch": [
+  {
+   "id": "denizli",
+   "il": "Denizli",
+   "name": "Denizli Şehir Hastanesi",
+   "note": "1.000 yataklı. Kasım 2026'da açılan yer Denizli Devlet Hastanesi, şehir hastanesi değil.",
+   "order": 5,
+   "seats": null,
+   "source": "İşin Olsa",
+   "status": "2027'de tamamlanması hedefleniyor",
+   "url": "https://www.isinolsa.com/46-yeni-hastane-acilmasi-planlaniyor-saglik-bakanligi-personel-alimi-yakinda-mi/"
+  },
+  {
+   "id": "rize",
+   "il": "Rize",
+   "name": "Rize Şehir Hastanesi",
+   "note": "Parti il başkanı bütün görevler için toplam 4.000 kişilik plandan söz etti. Resmî değil.",
+   "order": 2,
+   "seats": null,
+   "source": "Sanayi Gazetesi",
+   "status": "Hemşire kadrosu açıklanmadı",
+   "url": "https://sanayigazetesi.com.tr/gundem/saglik-bakanligi-38-bin-personel-alimi-basvurulari-basladi-mi-sozlesmeli-personel-ve-isci-alimi-ne-zaman-271865"
+  },
+  {
+   "id": "sakarya",
+   "il": "Sakarya",
+   "name": "Sakarya Şehir Hastanesi",
+   "note": "Bakanlığın açılış planında adı geçen şehir hastanelerinden.",
+   "order": 6,
+   "seats": null,
+   "source": "Manşet Haber",
+   "status": "Hemşire kadrosu açıklanmadı",
+   "url": "https://mansethaber.com/haber/saglik-bakanligindan-2027-icin-46-yeni-hastane-hedefi"
+  },
+  {
+   "id": "samsun",
+   "il": "Samsun",
+   "name": "Samsun Şehir Hastanesi",
+   "note": "Toplam 5.419 çalışanın görev yapacağı açıklandı. Kadronun büyük kısmı eski hastaneden taşındı.",
+   "order": 4,
+   "seats": null,
+   "source": "Yozgat Çamlık",
+   "status": "Açıldı, yeni hemşire kadrosu açıklanmadı",
+   "url": "https://www.yozgatcamlik.com/ekonomi/saglikta-is-arayanlara-yeni-kapi-hastanelerde-kadrolar-genisliyor-22165863h"
+  },
+  {
+   "id": "sancaktepe",
+   "il": "İstanbul",
+   "name": "Sancaktepe Şehir Hastanesi",
+   "note": "4.000 yataklı olması planlanıyor. Bu alıma yetişip yetişmeyeceği belli değil.",
+   "order": 3,
+   "seats": null,
+   "source": "Manşet Haber",
+   "status": "2027'de tamamlanması hedefleniyor",
+   "url": "https://mansethaber.com/haber/saglik-bakanligindan-2027-icin-46-yeni-hastane-hedefi"
+  },
+  {
+   "id": "trabzon",
+   "il": "Trabzon",
+   "name": "Trabzon Şehir Hastanesi",
+   "note": "Belediye başkanı 1.500 doktor, hemşire ve diğer sağlık personelinden söz etti. İl Sağlık Müdürü kesin sayı olmadığını söyledi.",
+   "order": 1,
+   "seats": null,
+   "source": "Haber61",
+   "status": "Hemşire kadrosu açıklanmadı",
+   "url": "https://www.haber61.net/trabzon/trabzon-sehir-hastanesi-personel-aliminda-tartismalara-son-nokta-trabzon-il-saglik-muduru-acikladi/652204"
+  }
+ ],
+ "ilan": [
+  {
+   "id": "cerrahpasa-2026-12",
+   "bitis": "2026-12-22T13:00:00+03:00",
+   "evrakBitis": "2026-12-25T17:00:00+03:00",
+   "evrakNot": "Başvuru belgesi elden teslim edilmezse başvuru geçersiz sayılır.",
+   "il": "İstanbul",
+   "kadro": 56,
+   "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
+   "minPuan": 70,
+   "sartlar": [
+    "Hemşirelik lisans mezunu olmak",
+    "Gece dahil vardiyalı çalışmayı kabul etmek",
+    "Kan ve yara fobisi ya da işe engel alerjisi olmamak",
+    "Başvuru belgesini 25 Aralık saat 17.00'ye kadar elden teslim etmek"
+   ],
+   "source": "İşin Olsa",
+   "url": "https://www.isinolsa.com/iu-cerrahpasa-59-sozlesmeli-personel-alacak/",
+   "yasSinir": 35,
+   "yer": "Kariyer Kapısı üzerinden başvurulur."
+  },
+  {
+   "id": "selcuk-2026-12",
+   "bitis": "2026-12-21T13:00:00+03:00",
+   "evrakBitis": null,
+   "evrakNot": null,
+   "il": "Konya",
+   "kadro": 12,
+   "kurum": "Selçuk Üniversitesi",
+   "minPuan": 60,
+   "sartlar": [
+    "Hemşirelik lisans mezunu olmak",
+    "Mülakat yok, KPSS P3 sırasına göre alıyor",
+    "Kadro az, 120 yedek belirlenecek",
+    "Bir haberde son gün 18 Aralık yazıyor, garanti olsun diye erken başvur"
+   ],
+   "source": "İşin Olsa",
+   "url": "https://www.isinolsa.com/selcuk-universitesi-18-sozlesmeli-personel-alacak-12-hemsire/",
+   "yasSinir": 35,
+   "yer": "Kariyer Kapısı üzerinden başvurulur."
+  }
+ ],
+ "takvim": [
+  {
+   "id": "bakanlik-kilavuz",
+   "date": null,
+   "note": "12.966 hemşire alımı için ÖSYM kılavuzu bekleniyor.",
+   "title": "Sağlık Bakanlığı tercih kılavuzu",
+   "url": null
+  },
+  {
+   "id": "kpss-2026-2-baslangic",
+   "date": "2026-12-17",
+   "note": "Bakanlığın büyük hemşire alımı bunun parçası olarak duyurulmadı.",
+   "title": "KPSS-2026/2 tercihleri başlıyor",
+   "url": null
+  },
+  {
+   "id": "kpss-2026-2-bitis",
+   "date": "2026-12-24",
+   "note": "Yerleşirsen aynı puanı tekrar kullanman kısıtlanabilir, kılavuzu oku.",
+   "title": "KPSS-2026/2 tercihlerinin son günü",
+   "url": null
+  }
+ ],
+ "meta": {
+  "checkedAt": "2026-12-16T16:42:21Z",
+  "kilavuzUrl": null,
+  "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
+  "lisans": null,
+  "tercihBaslangic": null,
+  "tercihBitis": null,
+  "toplam": 12966
+ },
+ "kilavuz": []
+}

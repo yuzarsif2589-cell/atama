@@ -18,7 +18,7 @@ low = lambda s: s.replace('İ', 'i').replace('I', 'ı').lower()
 ALIM = r'alım|alac|alıyor|atama|kadro|tercih|kpss|ilan|başvuru|sözleşmeli|yerleştirme'
 def uygun(t):
     t = low(t)
-    if '?' in t or '!' in t or re.search(r'işçi|merak edilen|heyecan|öldü|darp|dava|gözaltı|tutuk|kaza|hayatını|saldır|cinayet|öğrenci alım|ebys|azerbaycan|almanya', t): return False
+    if '?' in t or '!' in t or re.search(r'genelge|muayenehane|tabip|nitelik kod|\b20(1\d|2[0-5])\b(?!.{0,6}kpss)|işçi|merak edilen|heyecan|öldü|darp|dava|gözaltı|tutuk|kaza|hayatını|saldır|cinayet|öğrenci alım|ebys|azerbaycan|almanya', t): return False
     if re.search(r'hemşire', t) and re.search(ALIM, t): return True
     if re.search(r'sağlık bakanlığı|sağlık personeli|memişoğlu', t) and re.search(ALIM, t): return True
     if re.search(r'kpss', t) and re.search(r'tercih|yerleştirme|kılavuz', t): return True

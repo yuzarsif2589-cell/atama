@@ -1,46 +1,6 @@
 {
  "news": [
   {
-   "id": "2026-11-06-46-hastane",
-   "date": "2026-11-06",
-   "official": false,
-   "source": "Memurlar.net",
-   "summary": "Bakan Memişoğlu, son bir yılda 34 hastanenin tamamlandığını söyledi.",
-   "tag": "Hastane",
-   "title": "2027'de 46 yeni hastane açılması planlanıyor",
-   "url": "https://www.memurlar.net/haber/1183302/bakan-memisoglu-2027-de-46-yeni-hastane-hizmete-acilacak.html"
-  },
-  {
-   "id": "2026-12-04-selcuk-12",
-   "date": "2026-12-04",
-   "official": false,
-   "source": "İşin Olsa",
-   "summary": "2026 KPSS P3 puanı en az 60 ve 35 yaşını doldurmamış olmak gerekiyor. İşin Olsa'ya göre son başvuru 21 Aralık 2026 saat 13.00, Kariyer Kapısı üzerinden.",
-   "tag": "Kadro",
-   "title": "Selçuk Üniversitesi 12 lisans mezunu hemşire alıyor",
-   "url": "https://www.isinolsa.com/selcuk-universitesi-18-sozlesmeli-personel-alacak-12-hemsire/"
-  },
-  {
-   "id": "2026-12-10-cerrahpasa-56",
-   "date": "2026-12-10",
-   "official": false,
-   "source": "Milli Gazete",
-   "summary": "2026 KPSS P3 puanı en az 70 ve 35 yaşını doldurmamış olmak gerekiyor. Son başvuru 22 Aralık 2026.",
-   "tag": "Kadro",
-   "title": "İstanbul Üniversitesi-Cerrahpaşa 56 hemşire alıyor",
-   "url": "https://www.milligazete.com.tr/lisans-mezunlarina-kamuda-887-personel-alimi-hangi-kurumlar-kac-kisi-alacak-kpss-taban-puanlari-kac-basvurular-ne-zaman"
-  },
-  {
-   "id": "2026-12-11-trabzon-sayi",
-   "date": "2026-12-11",
-   "official": false,
-   "source": "Haber61",
-   "summary": "İl Sağlık Müdürü, dolaşan kadro sayılarının kesin olmadığını, alımların İŞKUR ve ÖSYM üzerinden yapılacağını söyledi.",
-   "tag": "Hastane",
-   "title": "Trabzon Şehir Hastanesi için kesinleşmiş kadro yok",
-   "url": "https://www.haber61.net/trabzon/trabzon-sehir-hastanesi-personel-aliminda-tartismalara-son-nokta-trabzon-il-saglik-muduru-acikladi/652204"
-  },
-  {
    "id": "2026-12-16-karar-brans",
    "date": "2026-12-16",
    "official": false,
@@ -59,6 +19,126 @@
    "tag": "Kadro",
    "title": "Bakanlık 12.966 hemşire alımını duyurdu",
    "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+  },
+  {
+   "id": "oto-6c3a8c4fb7",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 38 Bin Personel Alacak! En Çok Kontenjan Kimlere Verildi",
+   "summary": "",
+   "source": "vandahaber.com",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzd3QVEtaEV0TTZqVGZEQXlHcS1fVjIyWlJrampvYXh2bkNJZWFVcV9Ja2dBbjJsNDJzOEdsYzVpOXlBTko3WmVzWldGUUVJMjZTbVVscUlvREVBSGRBVC1aOEo1MnBhMWJxcFVqU2dabXFPQU1YQ0dWUHlxaWNvZkM1NmltTV9wQm1JSE4xd0tUUGtlbnhxblRnQ3NMeVM0VHlBUA?oc=5"
+  },
+  {
+   "id": "oto-ea2b8cdda1",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 38 Bin Personel Alımı: Kadro Dağılımı, Başvuru Süreci ve Merak Edilen Tüm Detaylar",
+   "summary": "",
+   "source": "Burdurweb",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNG9oOXpXRUtlMnJaSFRQeC13WG4xU19aNE1YNU5WemFuMGpZd0M1eEtBXzluc01FUjFrOTBBb1VNU294UnVBSFZSZ2lYekI5ZWxMQzU0MTU?oc=5"
+  },
+  {
+   "id": "oto-10ad23b660",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 38 Bin Personel Alımı Yapacak! Hemşire, Ebe ve Sağlık Teknikeri Kadroları Açıklanıyor",
+   "summary": "",
+   "source": "Beyaz Gündem Gazetesi",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTItX1VhazhYN1pncUxTTE53cDFyVUJsY0xJT29MX0tFdjBweXZxaGt5dWg5TVh1ejJ2bVQtTmVxN3VaUVBUdnBvbDFVMmhWcV9JZUhOWkFPZkpVWkVlNy0tU3lQZ2FxTGFuX3dHb2Y1UDZGN0lCWVRHU0ZNd1NNQ1daaWozdnBub0pudmJNVEYzM25EX19NelpmbXNBeVpfWUJ5OXZPZFRCYXkzRFBfdUdDZnNqd25kb3RsY0VJVHR4NGl4QXlj?oc=5"
+  },
+  {
+   "id": "oto-7a46df3b69",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 38 Bin Personeli Alımı İçin Kılavuz ve Kontenjan Bilgisi Belli Oldu",
+   "summary": "",
+   "source": "Mebpersonel.Com",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1dDOUpqZ1hraWpiR19XdDVjWERRdl9xczlKZUhVZ281ajBleGJCSXpzRzdGcmhIQ012dkp4TjRlSnNJUnRmRkxyRElzc1hEdGRjOHR1UkF4UHpXTzdZNjdaNnZTcWh6Q3g1UEhuNzFpcVRKR2dJcU5qalNNS0wwa3pJdEI0R25jbklvWW9TR0tBUFI5Z0lhWkFkNS1ubUktb0NONDJlQll1VTBKRFFTYWxnUQ?oc=5"
+  },
+  {
+   "id": "oto-7f5de5478f",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alacak",
+   "summary": "",
+   "source": "Karabük Postası",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LYkRTWkxKQnpVU1FlNFhteGRKbGJCbUp5cWtVWjB0UFpSVDZnbWNpOFA2Sjc5Q0NpcGQwZnBIclJTb01sQlNoYW96VVVDWVN3ek5VMG9UdURoakdFUmgwZldNdF9TZWRkZFdsUDBydjEtaVhVdklMbkNSTEZIUQ?oc=5"
+  },
+  {
+   "id": "oto-ab982fd257",
+   "date": "2026-12-16",
+   "title": "Sakarya Şehir Hastanesi'nde personel alımı heyecanı! Gözler 22 Aralık'ta",
+   "summary": "",
+   "source": "Akşam Haberleri",
+   "official": false,
+   "tag": "Hastane",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUZISEE4WmFPZ1FpSWx5UTUwT2J5OVhwRjFkd1hoaUVDSE9GV2ZFS0hNa1BLa1ppRnNTel9PU01xd3FMaFFvUVlNR2RhZDh6S1cwS3dlb2lBSHBRVWtYd1VNYWlSY3ByNUdBWkpzM2pQZTZjeHY2VW1qZzkwel9iNkpOUXlSY2pPb2k5cWZIWlNFemdtTzdlWHgtM20yY1ZpaUhHNnQ0bU5iQnFzZGY1Um5WRU9RSHRpVmfSAb8BQVVfeXFMTl8zcE5jcGpxS0NNWFl6MUZvQnI2YlIxUVJRVjZTT0RReG1xNXhKbThvWlRoQnVDcm1Ta3o0TW9DSWFTVVRGNmNILTFXWlVvTDNEZ2FiaDBpSHU2TEdmSVNIX3FxZXNtX3JvZEtadlJoZHhoYllEeWVOb2tqY1BkdVpsTzZrMjFodTA5LWEzcFFLOHVES29yMkJIZHhveVBLRHd2WlUtTkdKZ3ByTFk5bW5qOGgxVk14SjUyOG5jdUk?oc=5"
+  },
+  {
+   "id": "oto-b5dbeff27a",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı'ndan 38 bin kişilik istihdam: Kadro dağılımı belli oldu!",
+   "summary": "",
+   "source": "Yenigün Gazetesi",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUy1GNTZvU0hmUEVMMkVRYndHcE00eTg5YWNZUl9wZnRqN3ViYnhsMlZSTmtQR3l4ZGVnU0czTVhkT2dBblByZ2Fxdlg4cENWZV9xRlhPbkx6LU9tMjRWQ1hmMWdZOEdBSVBZbUtENjBCNkpoWFZRZFhGdk5hYzA4RG9sREZyZjNkX09rMWpJZ1drcWtSOXhmNjUzLXV3cEVmN2lfa2pBeko0Zk1nUnlLSzB3eWhnUGFLclE?oc=5"
+  },
+  {
+   "id": "oto-f132b1cbc0",
+   "date": "2026-12-16",
+   "title": "Sağlık Bakanlığı 38 Bin Personel Alacak! Gözler Atama Takvimine Çevrildi",
+   "summary": "",
+   "source": "Gümüşkoza Gazetesi",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekJZRjJsVU9pQXhWUWJJbXdBWkFYZEZuUklOU0Z0ZlkxTVYwZHQ3YkVLZEZiWmIxNHUtQ0x6cHN0bUljZ0JhMDUta2ZzOWMwMDlUM1pEMnVCVlgtc1RIQzNkc1JHSTNUMk1EajczTzR3V1h4b3ZXXzBWYnhMSFNTMDRxdVpFcTUwb0FiQ0d6RDdHS2V4TTRWQXZDbl9CdWIxRlZ5X241V2xoUmo4dVB6VXg4WU1FQdIBuwFBVV95cUxPck9pV2hUa1h3ODllZGR5UGJ6Tlk1dmdoSTdSWTFVX2RqejBwclA3UWJSNGVHbDh1c3NDTE5NbjVvNU5UMmF6NGtITjFJQ0JvbUhjLUFHOVNiY085UzdXdWdVdHRHU1p3cTNCQkpLUmJ0QTEwZGhrZkRfOHNmdkNYSmhVZ0hXblN0eHBWS3MyeEQydHpZNTFTNTl3eGtiU2NoTFBtVDdVcUxfcDd0OWlNZFZCN2RJbGRNS2V3?oc=5"
+  },
+  {
+   "id": "2026-12-11-trabzon-sayi",
+   "date": "2026-12-11",
+   "official": false,
+   "source": "Haber61",
+   "summary": "İl Sağlık Müdürü, dolaşan kadro sayılarının kesin olmadığını, alımların İŞKUR ve ÖSYM üzerinden yapılacağını söyledi.",
+   "tag": "Hastane",
+   "title": "Trabzon Şehir Hastanesi için kesinleşmiş kadro yok",
+   "url": "https://www.haber61.net/trabzon/trabzon-sehir-hastanesi-personel-aliminda-tartismalara-son-nokta-trabzon-il-saglik-muduru-acikladi/652204"
+  },
+  {
+   "id": "2026-12-10-cerrahpasa-56",
+   "date": "2026-12-10",
+   "official": false,
+   "source": "Milli Gazete",
+   "summary": "2026 KPSS P3 puanı en az 70 ve 35 yaşını doldurmamış olmak gerekiyor. Son başvuru 22 Aralık 2026.",
+   "tag": "Kadro",
+   "title": "İstanbul Üniversitesi-Cerrahpaşa 56 hemşire alıyor",
+   "url": "https://www.milligazete.com.tr/lisans-mezunlarina-kamuda-887-personel-alimi-hangi-kurumlar-kac-kisi-alacak-kpss-taban-puanlari-kac-basvurular-ne-zaman"
+  },
+  {
+   "id": "2026-12-04-selcuk-12",
+   "date": "2026-12-04",
+   "official": false,
+   "source": "İşin Olsa",
+   "summary": "2026 KPSS P3 puanı en az 60 ve 35 yaşını doldurmamış olmak gerekiyor. İşin Olsa'ya göre son başvuru 21 Aralık 2026 saat 13.00, Kariyer Kapısı üzerinden.",
+   "tag": "Kadro",
+   "title": "Selçuk Üniversitesi 12 lisans mezunu hemşire alıyor",
+   "url": "https://www.isinolsa.com/selcuk-universitesi-18-sozlesmeli-personel-alacak-12-hemsire/"
+  },
+  {
+   "id": "2026-11-06-46-hastane",
+   "date": "2026-11-06",
+   "official": false,
+   "source": "Memurlar.net",
+   "summary": "Bakan Memişoğlu, son bir yılda 34 hastanenin tamamlandığını söyledi.",
+   "tag": "Hastane",
+   "title": "2027'de 46 yeni hastane açılması planlanıyor",
+   "url": "https://www.memurlar.net/haber/1183302/bakan-memisoglu-2027-de-46-yeni-hastane-hizmete-acilacak.html"
   }
  ],
  "watch": [
@@ -195,7 +275,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-16T16:42:21Z",
+  "checkedAt": "2026-12-16T19:57:35Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

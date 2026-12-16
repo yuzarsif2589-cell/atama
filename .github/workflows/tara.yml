@@ -1,0 +1,27 @@
+name: Haber taraması
+on:
+  schedule:
+    - cron: '41 5,17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: tarama
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 haber.py
+      - run: |
+          git config user.name "haber-taramasi"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Haberler güncellendi"
+          git pull --rebase
+          git push
+      - name: Siteyi yenile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

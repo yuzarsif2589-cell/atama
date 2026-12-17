@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-26ef0801b6",
+   "date": "2026-12-17",
+   "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
+   "summary": "",
+   "source": "ilan.gov.tr",
+   "official": true,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQjA2ZmRDMFYwaUZvVFgycTdNbVhUQVdzQ3pDRWZRNmRlSFZwamJvVnB1bGFDdUxlS1RiNEFlYUFXc3FNRDZxOFNqMUpRcWFoSjFzTHBRRUpUbUhmZno4QXlnMUtnTFo3Sm43OXk3WVBvNTh1NFJTYy1PeEVNMXlmQU52Y0xSbUZ5OWk2UEg5NF94VmJsMGZfZlNqTWg4OFB4aVRaNExJTWloT0lJY3hBNG5vZy1aSkdORFF6RFljd2x6aHhNOE14SWRSdTc1QlNCcHVveWNseEFudWtCdlU0eU5FcVBFYllWM0ZKSVRJR3YzN1BTOXlXWkFqYl9qazZvdmc?oc=5",
+   "host": "www.ilan.gov.tr"
+  },
+  {
    "id": "2026-12-16-karar-brans",
    "date": "2026-12-16",
    "official": false,
@@ -217,7 +228,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-17T11:55:19Z",
+  "checkedAt": "2026-12-17T21:30:14Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

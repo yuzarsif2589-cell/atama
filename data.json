@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-708e4cc70d",
+   "date": "2026-12-19",
+   "title": "Sağlıkçılar atama sayılarını yetersiz buldu: 1 hemşire 345 hastaya bakıyor",
+   "summary": "",
+   "source": "Cumhuriyet",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTZnZ01oZkdJbUNKa0NqdnBsbmMxbjlrc3Rqc21IQXFyS0NiMkF5bTk2cGlrdGoxUklpejc2RGhyV1loZGNNNVg2NUlvckI2Q3Z6UXJ6QVpWUVFSOUVnMWVLZFpHTHZpT2Voa3JpQk9YeGRmTFA4cU9Fb3BMSWlKeVFKVDFoWDNrMllPMjFsZlpyWkRENjJwRWZKUUktSTY4N2dWckNuR3dGaE90bUx2UXZGT280LTlMUEZR?oc=5",
+   "host": "www.cumhuriyet.com.tr"
+  },
+  {
    "id": "oto-26ef0801b6",
    "date": "2026-12-17",
    "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -228,7 +239,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-18T21:18:56Z",
+  "checkedAt": "2026-12-19T11:00:12Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-4a76bfa32e",
+   "date": "2026-12-22",
+   "title": "Sağlık Bakanlığı 7 bin 209 temizlik görevlisi alımı: İŞKUR e-Şube başvuru ekranı, başvuru şartları ve il il kontenjan listesi",
+   "summary": "",
+   "source": "Yeni Şafak",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcXhyblJBVjN2UGtzYTA2Z18waGtGeWVZTlhkUktUVkVFYWFsTnVpVXZJczBfaGhSWUtVZ3VzamdCT0xaYzJWa2I5SGVKOXdNZmVhaEYwNnVYZHJOVjJSeGpSWHZuUVJPNUZKMkg5S3d3VmVoSjZDNTd6UmVDa1lybHdBQWFOVHpLR1FkNnRDUGhVcDZrLW92aGhmc1RzczZjeE9BbW9iN0VWVWlMcHBhOTBMZW44MUxITG9UajVJd3lBY3BPUEpHWjNEd0l6cFNzLVBPOC1zTGxfbWtrTjNZQ3BwOGx5MmFfSy0yR0NxVjNRVWVWV0FsU1V2VmNWbVBpV0dobUlZZE1CdUpqaGVQdG5Gdm9CdTVGM3c?oc=5",
+   "host": "www.yenisafak.com"
+  },
+  {
    "id": "oto-708e4cc70d",
    "date": "2026-12-19",
    "title": "Sağlıkçılar atama sayılarını yetersiz buldu: 1 hemşire 345 hastaya bakıyor",
@@ -239,7 +250,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-21T23:49:37Z",
+  "checkedAt": "2026-12-22T12:58:42Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

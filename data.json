@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-c7ddc60a7b",
+   "date": "2026-12-23",
+   "title": "#Sözleşmeli Hemşire Haberleri",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncmw5dkNpSkxha2JNYnhfU2FZYl94c3l3dmZLMUhucFBNSXpucGsxbkQ1OXowRjlfUGdqdmtPTzZVc0tGRFB3Z2dWenE5OXdHMkZLcHEyc29OMEowSTRjSWJRT2dXdTlKbzZlLXBfcmItc0FhRDVV?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
    "id": "oto-4a76bfa32e",
    "date": "2026-12-22",
    "title": "Sağlık Bakanlığı 7 bin 209 temizlik görevlisi alımı: İŞKUR e-Şube başvuru ekranı, başvuru şartları ve il il kontenjan listesi",
@@ -261,7 +272,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-23T12:41:49Z",
+  "checkedAt": "2026-12-23T22:13:07Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

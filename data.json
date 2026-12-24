@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-e40d49a228",
+   "date": "2026-12-25",
+   "title": "KPSS 2026/2 Tercih Robotu: Kadro ve Taban Puanları",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KMjAwU24tQ0pIcFZtQi1zNEVMRXROazFIbmpEV0NRaldjaTVzbjdTaXJDYWdMM0tMQkdhckNYSWxwWTQzT0pyRkFwUTNybHZnNmZkcVJ0VUxlZGpQMWI4?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
    "id": "oto-c7ddc60a7b",
    "date": "2026-12-23",
    "title": "#Sözleşmeli Hemşire Haberleri",
@@ -272,7 +283,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-24T12:48:45Z",
+  "checkedAt": "2026-12-24T22:12:08Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

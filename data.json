@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-473b6957b0",
+   "date": "2026-12-28",
+   "title": "Bakan Memişoğlu Ambulans ve UMKE Araçları Hizmete Alım Töreni’ne Katıldı",
+   "summary": "",
+   "source": "Sağlık Bakanlığı",
+   "official": true,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTm8yQUVXMUIzcXVBbEc2dFA5dWtqODNOR2c2Q25jZlc5QjU2aWZuRFkzMUpXNEJfOVYtNjNmbmNKNWh1UGg1bVl4UlcxY3ExYlpvYk5aTkw2NDBvUVEybXhFQzdLR0pxSkYyY1dlUEpjV05IZE9fQ2lzSU9GMTR4THBZYnVOR0FMc0EzYTFqUm9XdVhKOHRmWGRIdUxXR0x4ZUI5WHlEYk9KalhfS0NkNHZ3?oc=5",
+   "host": "www.saglik.gov.tr"
+  },
+  {
    "id": "oto-e40d49a228",
    "date": "2026-12-25",
    "title": "KPSS 2026/2 Tercih Robotu: Kadro ve Taban Puanları",
@@ -283,7 +294,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-27T21:36:09Z",
+  "checkedAt": "2026-12-28T14:52:04Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

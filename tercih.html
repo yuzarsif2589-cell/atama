@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Tüm branşlar tercih robotu</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Tercih robotu"><meta name="theme-color" content="#4b1591"><link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC0klEQVR4Xu3cwW0TURSF4TGihWRFA9SS1JI1JbBNakkvNMAqVbCwZCHIIJ08NPde+/v2wfhx/I9BT5we7p43eM8nx8Ie48A4yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHuc/5jxzt9e3p6Jc8yuP9y1Ev9RGntv/t0xVv4m89V9JxHDc1i991m0ivcdzsLHpOpNHfVizjrM85dBlHnxPpoMlptBhHk7NopcOZ1I+jwyn0VH4yxeMof//N1Z5P5Thq3/kUhadUOQ6aKxtH4QdinKqzKhsH/dWMo+qjMFfJidWMgxGMg10F4ygp5BU4/twKxsEUxkGnxwpTDLhD+n/9+PJt5Rf8+vP7yo/P4rGCxwo55UA5yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlYNfIO6SL90BXrLz0uPunyoHvHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SA38oLxyk3dlRvC27b00uN4rOCxQk45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjnYNfIO6YqV+6e3RjnwnYOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKQadyPN6/+AP5gOPPTTnoVA6mqCnH8YWcruTEasbBCGXjKPkoDFV1VmXjoL/KcVR9IGYpPKXKcWxb5TsfoXAZ21Y9Dvv4h9pltBiHfbyrfBldxmEff+iwjEbjsI+LJsvYtu30cPfc7avZ69tTt9/SMfrM4qzjOM5uaiLdZtF9HBdXvJKem7joWw7KFf8jGJ0ZB7uMA+MgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKgXKQUw6Ug9wvfKhhiBDUsCgAAAAASUVORK5CYII="><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC0klEQVR4Xu3cwW0TURSF4TGihWRFA9SS1JI1JbBNakkvNMAqVbCwZCHIIJ08NPde+/v2wfhx/I9BT5we7p43eM8nx8Ie48A4yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHuc/5jxzt9e3p6Jc8yuP9y1Ev9RGntv/t0xVv4m89V9JxHDc1i991m0ivcdzsLHpOpNHfVizjrM85dBlHnxPpoMlptBhHk7NopcOZ1I+jwyn0VH4yxeMof//N1Z5P5Thq3/kUhadUOQ6aKxtH4QdinKqzKhsH/dWMo+qjMFfJidWMgxGMg10F4ygp5BU4/twKxsEUxkGnxwpTDLhD+n/9+PJt5Rf8+vP7yo/P4rGCxwo55UA5yCkHykFOOVAOcsqBcpBTDpSDnHKgHOSUA+UgpxwoBznlYNfIO6SL90BXrLz0uPunyoHvHOSUA+UgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SA38oLxyk3dlRvC27b00uN4rOCxQk45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjnYNfIO6YqV+6e3RjnwnYOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKQadyPN6/+AP5gOPPTTnoVA6mqCnH8YWcruTEasbBCGXjKPkoDFV1VmXjoL/KcVR9IGYpPKXKcWxb5TsfoXAZ21Y9Dvv4h9pltBiHfbyrfBldxmEff+iwjEbjsI+LJsvYtu30cPfc7avZ69tTt9/SMfrM4qzjOM5uaiLdZtF9HBdXvJKem7joWw7KFf8jGJ0ZB7uMA+MgpxwoBznlQDnIKQfKQU45UA5yyoFykFMOlIOccqAc5JQD5SCnHCgHOeVAOcgpB8pBTjlQDnLKgXKQUw6Ug9wvfKhhiBDUsCgAAAAASUVORK5CYII=">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap">
+<style>
+/* Tek renk düzeni: mor zemin, pembe vurgu, beyaz kart. Koyu temada da aynı kalır. */
+:root{--mor:#4b1591;--mor2:#7a3bd3;--lila:#f3eafe;--zemin:#f7f0ff;--pembe:#d61b77;--pembe2:#ff7db9;--gul:#ffe3f0;--ink:#2a0f49;--soft:#6a5387;--line:#e9dcf8;--nav:70px;
+--bg:#fff;--panel:var(--lila);--teal:var(--mor);--fill:var(--mor2);--hot:#b3134f;--amb:#a8155f;--coral:var(--pembe);--nz:#e6dfee}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--mor);-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
+body{margin:0;min-height:100dvh;color-scheme:light;background:var(--zemin);color:var(--ink);font:500 16px/1.5 Nunito,ui-rounded,-apple-system,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--nav) + 24px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,h4,.num{font-weight:900;line-height:1.12;margin:0}.num{font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+h1{font-size:28px}h2{font-size:20px}h3{font-size:19px}h4{font-size:15px}
+p{margin:0;max-width:62ch}small,.s{font-size:14px;line-height:1.45;color:var(--soft)}b{font-weight:800}
+a{color:var(--mor)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--pembe2);outline-offset:2px}[hidden]{display:none!important}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.w{max-width:720px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+/* üst alan */
+.hero{background:var(--mor);color:#fff;padding-top:calc(14px + env(safe-area-inset-top,0px))}
+.hero p,.hero .s,.hero small{color:#e4d2fb}
+.tb{display:flex;align-items:center;gap:10px;min-height:44px}.tb h1{flex:1}
+.rk{display:flex;align-items:center;gap:6px;height:44px;border-radius:22px;background:#ffffff22;padding:0 14px;cursor:text}
+.rk input{width:72px;border:0;background:none;color:#fff;font-weight:800;font-size:18px;text-align:right;padding:0;outline:0}
+.rk:focus-within{background:#ffffff40}.rk .i{width:16px;opacity:.8}
+.huge{margin-top:16px}.huge .num{display:block;font-size:clamp(92px,29vw,136px);line-height:.86;letter-spacing:-.03em}
+.huge b{display:block;font-size:20px;margin-top:10px}.huge p{font-size:15px;line-height:1.45;margin-top:4px;max-width:44ch}
+#cv{display:block;width:100%;height:178px;margin-top:6px}
+#cv text{font-weight:800;font-size:14px;fill:#fff}#cv .t{font-size:13px;font-weight:700;fill:#d9c0f8}
+.rk input::placeholder{color:#e4d2fb;opacity:1}.brb{display:flex;align-items:center;gap:8px;width:100%;min-height:46px;border:0;border-radius:16px;background:#ffffff22;color:#fff;padding:0 14px;font-weight:800;font-size:16px;text-align:left;margin-bottom:12px}.brb .brn{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brb .i{width:20px}.brb .dn{transform:rotate(90deg);width:16px}.brb:active{opacity:.7}
+.bl{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:9px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left}.bl:first-child{border:0}.bl span{flex:1}.bl b{display:block;font-weight:800;line-height:1.25}.bl[aria-current=true] b{color:var(--pembe)}.bl .num{color:var(--mor);font-size:20px}.bl:active{opacity:.6}
+.lbl{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:5px}.uy{background:var(--gul);color:var(--amb);border-radius:14px;padding:11px 14px;font-size:14.5px;line-height:1.4;font-weight:600;margin-top:12px}
+/* içerik */
+.sheet{position:relative;padding-top:4px}.sheet>.w{padding-block:12px 8px}
+.card{background:#fff;border-radius:24px;padding:20px;margin-top:14px;box-shadow:0 10px 26px -14px #4b159140}.sheet .w>.card:first-child{margin-top:0}
+.card>h2+.s,.card>h3+.s{margin-top:4px}
+.pan{background:var(--lila);border-radius:18px;padding:16px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border:0;border-radius:16px;padding:0 18px;font-weight:800;text-decoration:none;transition:transform .12s}
+.b:active{transform:scale(.97)}.b.p{background:var(--mor);color:#fff}.b.c{background:var(--pembe);color:#fff}.b.g{background:var(--lila);color:var(--mor)}.b:disabled{opacity:.45}.full{width:100%}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.fd{display:block;width:100%;height:50px;border:0;border-radius:16px;background:var(--lila);padding:0 16px;font-size:16px;font-weight:600;appearance:none;-webkit-appearance:none}.fd::placeholder,textarea::placeholder{color:#8b76a6;opacity:1}
+select.fd{padding-right:36px;background:linear-gradient(45deg,transparent 50%,var(--mor) 50%) right 20px center/6px 6px no-repeat,linear-gradient(135deg,var(--mor) 50%,transparent 50%) right 14px center/6px 6px no-repeat,var(--lila)}
+.hero .fd{color:var(--ink);background-color:#fff}.hero select.fd{background-color:#e9d9fd}
+.filt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.filt .fd:first-child:nth-last-child(n+3){grid-column:1/-1}.filt #sort{grid-column:1/-1}
+/* renk basamakları: mor güçlü, pembe sınırda, soluk zor */
+.y{color:var(--mor)}.m{color:var(--pembe)}.n{color:var(--soft)}.x{color:var(--soft)}
+.pill{display:inline-block;font-weight:800;font-size:14px;line-height:1.2;white-space:nowrap;border-radius:12px;padding:5px 10px}
+.pill.y{background:var(--mor);color:#fff}.pill.m{background:var(--gul);color:var(--amb)}.pill.n{background:var(--lila);color:var(--soft)}.pill.x{background:none;padding-inline:0;font-weight:700}
+.st,.tm{display:inline-block;font-size:12.5px;font-weight:800;border-radius:9px;padding:3px 8px}.st{color:var(--mor);background:var(--lila)}.tm{color:var(--amb);background:var(--gul)}
+/* sayılar ve çubuklar */
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.kp div{padding:0 12px;border-left:2px solid var(--line)}.kp div:first-child{border:0;padding-left:0}.kp .num{font-size:25px;display:block;color:var(--mor)}.kp small{display:block;line-height:1.3;margin-top:3px;font-size:13px}
+.bar{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) auto;align-items:center;gap:10px;min-height:36px}
+.bar span{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar b{font-variant-numeric:tabular-nums;font-size:15px}
+.bar u{display:block;height:12px;border-radius:6px;background:var(--lila);position:relative;overflow:hidden}.bar u i{position:absolute;inset:0 auto 0 0;background:var(--mor2);border-radius:6px}
+.br{display:block;height:12px;border-radius:6px;background:var(--lila);position:relative}.br u{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--mor2)}.br s{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;border-radius:2px;background:var(--pembe)}
+.hr{border-top:1px solid var(--line)}.hr:first-child{border:0}.hr summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:14px 0;cursor:pointer;list-style:none}.hr summary::-webkit-details-marker{display:none}.hr .br{grid-column:1/-1}.hr[open] summary{padding-bottom:8px}.hr>small{display:block;padding-bottom:14px}
+/* listem kartı (Şansım) */
+.mn{display:flex;align-items:center;gap:16px}.mn .ring{--r:84px;--k:9px}.mn .ring .num{font-size:23px}
+.ring{--r:124px;--k:13px;flex:none;width:var(--r);height:var(--r);border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--ic,#fff) calc(100% - var(--k)),transparent calc(100% - var(--k) + 1px)),conic-gradient(var(--pembe) calc(var(--p,0)*1%),var(--gul) 0)}.ring .num{font-size:33px}
+/* kadro satırları */
+.lst{padding-block:4px}
+.ho{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;padding:14px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left;align-items:center}.ho:first-child{border:0}
+.ho b{font-weight:800;line-height:1.28}.ho>span:first-child>small{display:block;margin-top:1px}.ho .pr{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.ho .k{text-align:right}.ho .k .num{font-size:25px;display:block;line-height:1;color:var(--mor)}.ho .k small{font-size:13px}.ho:active{opacity:.6}
+#lifeL .ho .k .pill{display:table;margin:0 0 5px auto}#lifeL .ho .k small{white-space:nowrap}#lifeP select.fd{font-size:16px;padding-left:12px;padding-right:28px}
+#lsA .b{padding:0 6px;font-size:15px;white-space:nowrap}
+.ho .gl,.add .gl,.li .gl{display:none}.gl b{color:var(--ink)}
+.hz{font-size:13px;color:var(--soft);background:var(--lila);border-radius:10px;padding:5px 9px;line-height:1.2}.hz b{color:var(--mor)}.hzb p{max-width:none}.hzb .num{font-size:30px;color:var(--mor)}
+/* araçlar */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.tools button{display:grid;justify-items:center;align-content:center;gap:6px;min-height:84px;border:0;border-radius:20px;background:#fff;color:var(--mor);font-size:13.5px;font-weight:800;line-height:1.15;padding:8px 2px;box-shadow:0 10px 26px -14px #4b159140}.tools .i{width:26px;height:26px}
+.tools [aria-expanded=true]{background:var(--mor);color:#fff}
+/* tercih listesi */
+.lh{display:flex;align-items:center;gap:10px}.lh h2{flex:1}.lh h2 small{font-size:15px;font-weight:800;color:var(--pembe);margin-left:4px}.lh .b{min-height:44px;padding:0 14px;font-size:15px}
+.li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}.li:first-child{border:0}
+.li .no{font-weight:900;font-size:17px;color:var(--pembe);text-align:center;font-variant-numeric:tabular-nums}
+.li .t{border:0;background:none;text-align:left;padding:0;min-height:44px}.li .t b{display:block;font-weight:800;line-height:1.28}.li .t small{display:block}.li .tm{margin-top:4px}
+.li .pp{text-align:right}.li .kd,.li .dt,.li .ac{display:none!important}
+.duz .li{grid-template-columns:28px minmax(0,1fr)}.duz .li .ac{display:flex!important;gap:6px;grid-column:2}.duz .li .pp{display:none}.duz .li .kd{display:inline!important}.duz .li .dt{display:block!important}
+.ib{width:44px;height:44px;border:0;border-radius:14px;background:var(--lila);display:grid;place-items:center;color:var(--mor)}.ib:active{opacity:.6}.ib:disabled{opacity:.3}
+.add{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line)}.add:first-child{border:0}
+.add .t{flex:1;min-height:56px;padding:10px 0;border:0;background:none;text-align:left}.add .t:active{opacity:.6}.add b{font-weight:800;line-height:1.28}.add .t>b{display:block}.add .ib{flex:none}.add .ib.on{background:var(--mor);color:#fff}
+/* sonuç */
+.res{display:flex;align-items:center;gap:18px;margin-top:14px;padding-bottom:20px}.res .ring{--ic:var(--mor);background:radial-gradient(closest-side,var(--mor) calc(100% - var(--k)),transparent calc(100% - var(--k) + 1px)),conic-gradient(var(--pembe2) calc(var(--p,0)*1%),#6d36b6 0)}.res b{display:block;font-size:19px;line-height:1.25}.res p{margin-top:5px;font-size:15px;line-height:1.42}
+.son{background:var(--mor);color:#fff;border-radius:24px;padding:20px;margin-top:14px}.son small,.son .s{color:#e4d2fb}.son .sy{display:flex;align-items:center;gap:16px;margin-top:14px}.son .ring{--ic:var(--mor);--r:104px;--k:11px;background:radial-gradient(closest-side,var(--mor) calc(100% - var(--k)),transparent calc(100% - var(--k) + 1px)),conic-gradient(var(--pembe2) calc(var(--p,0)*1%),#6d36b6 0)}.son .ring .num{font-size:27px}
+.son .sy b{display:block;font-size:17px;line-height:1.3}.son h4{margin:20px 0 4px}.son .bar{grid-template-columns:minmax(0,11em) minmax(0,1fr) auto}.son .bar u{background:#6d36b6}.son .bar u i{background:var(--pembe2)}
+/* yapay zekâ */
+.ai textarea{height:auto;min-height:100px;padding:14px 16px;line-height:1.42;margin-top:14px;resize:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;border:0;border-radius:20px;background:var(--gul);color:var(--amb);padding:0 14px;font-weight:800;font-size:14.5px}.chip:active{opacity:.6}.chip .i{width:16px}
+.b.g2{background:var(--lila);color:var(--ink)}
+.me{margin:14px 0 0 auto;width:fit-content;max-width:86%;background:var(--mor);color:#fff;border-radius:18px 18px 6px 18px;padding:10px 14px;overflow-wrap:anywhere;white-space:pre-line}
+.it{margin-top:12px;overflow-wrap:anywhere}.it:not(p){background:var(--lila);border-radius:18px 18px 18px 6px;padding:12px 14px;max-width:94%}.it .s b{color:var(--mor)}.it.n{color:var(--hot);font-weight:700}
+.me,.it{scroll-margin:24px 0 calc(var(--nav) + 40px)}.ab{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ab .b{min-height:44px;background:#fff;padding:0 14px;font-size:15px}
+.lk{border:0;background:none;padding:0;min-height:44px;color:var(--soft);font-size:14px;text-decoration:underline}
+/* açılır bölümler */
+details.d>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;font-weight:800;cursor:pointer;list-style:none;border-top:1px solid var(--line)}
+.d>summary::-webkit-details-marker{display:none}.d>summary .i{width:18px;color:var(--pembe);transform:rotate(90deg);transition:transform .2s}.d[open]>summary .i{transform:rotate(-90deg)}
+.d>div{padding:10px 0 4px}.d p+p{margin-top:10px}
+details.card.d{padding-block:6px}details.card.d>summary{border:0;font-size:17px}
+/* alt menü */
+nav{position:fixed;inset:auto 0 0;z-index:5;background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -8px 28px -10px #4b159138;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav div{max-width:720px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:var(--nav)}
+nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:13px;font-weight:800;color:var(--soft);text-decoration:none}nav a .i{width:52px;height:28px;padding:3px 0;border-radius:14px}
+nav a[aria-current=page]{color:var(--mor)}nav a[aria-current=page] .i{background:var(--pembe);color:#fff}
+/* hastane sayfası */
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:720px;max-height:90dvh;border-radius:28px 28px 0 0;background:#fff;color:var(--ink);overflow:auto;padding-bottom:env(safe-area-inset-bottom,0px)}
+dialog::backdrop{background:#2a0f49b3}dialog[open]{animation:up .26s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(40px);opacity:.4}}
+.dh{position:sticky;top:0;z-index:1;background:#fff;display:flex;gap:12px;align-items:flex-start;padding:20px 16px 12px}.dh h2{flex:1;font-size:22px}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:4px}
+.cmp>div{background:var(--gul);border-radius:20px;padding:16px}.cmp>div:first-child dl div:first-child dd{font-size:40px;line-height:1.05}.cmp>div:last-child{background:var(--mor);color:#fff}.cmp>div:last-child small{color:#e4d2fb}
+.cmp dl{margin:8px 0 0;display:grid;gap:8px}.cmp dt{font-size:13px;opacity:.85}.cmp dd{margin:0;font-weight:900;font-size:21px;font-variant-numeric:tabular-nums}
+.ht{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}.ht th{font-size:13px;font-weight:700;color:var(--soft);text-align:right;padding:4px 0}.ht td{text-align:right;padding:9px 0;border-top:1px solid var(--line);font-weight:700}.ht th:first-child,.ht td:first-child{text-align:left}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.sc div{background:#fff;border-radius:14px;padding:10px}.sc b{display:block;font-size:24px;line-height:1.1;margin-top:2px;color:var(--mor)}
+.mb{display:block;height:7px;border-radius:4px;background:var(--gul);margin-top:6px;position:relative;overflow:hidden}.mb u{position:absolute;inset:0 auto 0 0;background:var(--pembe);border-radius:4px}
+.chipr{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.chipr span{font-size:13px;background:var(--lila);border-radius:9px;padding:2px 8px;color:var(--soft)}.chipr b{color:var(--mor)}
+/* harita */
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;padding:4px;border-radius:16px;background:var(--lila);margin-top:12px}.seg button{min-height:42px;border:0;border-radius:12px;background:none;font-weight:800;font-size:15px}.seg [aria-pressed=true]{background:var(--mor);color:#fff}
+.mapw{overflow-x:auto;margin:12px -20px 0;padding:0 20px;-webkit-overflow-scrolling:touch}#trm{display:block;width:100%;height:auto}.mapw.z #trm{min-width:980px}
+#trm path{stroke:#fff;stroke-width:1.3;stroke-linejoin:round;cursor:pointer;transition:fill .2s}#trm path:hover{opacity:.85}#trm path.sel{stroke:var(--pembe);stroke-width:4}
+#trm text{font-family:Nunito,system-ui,sans-serif;font-weight:800;fill:var(--ink);stroke:#fff;paint-order:stroke;text-anchor:middle;pointer-events:none}#trm .el{fill:none;stroke:var(--pembe);stroke-width:3}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px;color:var(--soft)}.lg span{display:inline-flex;align-items:center;gap:6px}.lg i{width:14px;height:14px;border-radius:5px;display:inline-block}
+/* bildirim */
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--nav) + 12px + env(safe-area-inset-bottom,0px));z-index:9;background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;display:flex;align-items:center;gap:12px;width:min(92vw,520px);box-shadow:0 10px 30px #2a0f4966}
+.toast span{flex:1;font-size:15px}.toast button{border:0;background:var(--pembe);color:#fff;border-radius:12px;min-height:40px;padding:0 14px;font-weight:800}
+textarea.cp{width:100%;height:120px;border:0;border-radius:16px;background:var(--lila);padding:12px;font:14px/1.5 ui-monospace,monospace;margin-top:12px}
+.view{animation:in .26s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:350px){.kp .num{font-size:21px}.kp div{padding-inline:8px}.res{gap:12px}.ring{--r:104px}.ring .num{font-size:28px}.tools button{font-size:12.5px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-chance" viewBox="0 0 24 24"><path d="M3 18c4.5 0 5-12 9-12s4.5 12 9 12M12 6v12"/></symbol>
+<symbol id="i-hosp" viewBox="0 0 24 24"><path d="M5 21V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v15M3 21h18M12 8v5M9.5 10.5h5M10 21v-4h4v4"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4.5 5l1.2-1v4M4 11h2.4L4 14h2.5M4 17h2.5l-1.3 1.5L6.5 20"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.2 6.3L21 12l-6.8 2.7L12 21l-2.2-6.3L3 12l6.8-2.7z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21zM12 12.200a2.700 2.700 0 1 0 0-5.400 2.700 2.700 0 0 0 0 5.400z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6.500V20l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.500C10 4.800 7 4.500 3.500 5v13.500c3.500-.5 6.500-.2 8.500 1.500 2-1.700 5-2 8.500-1.500V5C17 4.500 14 4.800 12 6.500zM12 6.500V20"/></symbol>
+</defs></svg>
+
+<main>
+<section id="v-sansim" class="view">
+ <div class="hero"><div class="w">
+  <button class="brb" data-br><svg class="i"><use href="#i-hosp"/></svg><span class="brn">Branş seç</span><svg class="i dn"><use href="#i-go"/></svg></button>
+  <div class="tb"><h1>Şansım</h1><label class="rk"><input class="rank" inputmode="numeric" autocomplete="off" aria-label="Branş sıran"><svg class="i"><use href="#i-pen"/></svg></label></div>
+  <div class="huge"><span class="num" id="big"></span><b>yerleşme ihtimalin</b><p id="bigt"></p></div>
+ </div><svg id="cv" role="img"></svg></div>
+ <div class="sheet"><div class="w">
+  <div class="card" id="sirC">
+   <h2>Sıranı yaz</h2><p class="s" id="sirA"></p>
+   <div class="row2" style="margin-top:14px"><div><label class="lbl" for="sirI">Branş sıran</label><input class="fd" id="sirI" inputmode="numeric" autocomplete="off" placeholder="Örn. 1.250"></div><div><label class="lbl" for="puI" id="puL">ya da puanın</label><input class="fd" id="puI" inputmode="decimal" autocomplete="off" placeholder="Örn. 85,12345"></div></div>
+   <p class="s" id="puN" style="margin-top:10px"></p>
+  </div>
+  <div class="card" id="mine"></div>
+  <div class="card kp"><div><span class="num" id="kT"></span><small id="kTT"></small></div><div><span class="num" id="kK"></span><small>kurum</small></div><div><span class="num" id="kOk"></span><small id="kOkT"></small></div></div>
+  <div class="card"><h2>Sırana göre kadro en çok nerede</h2><p class="s">Tek başına yazsan en az %40 ihtimalle yerleşeceğin kadrolar.</p><div id="ilOk" style="margin-top:10px"></div></div>
+  <div class="card"><h2>Önceki alımlarda senin yerin</h2><p class="s"><span id="hu"></span> Çubuk kadroların indiği yer, pembe çizgi sensin. Satıra dokun, ayrıntısı açılsın.</p><div id="hist" style="margin-top:6px"></div><p class="s" id="kot" style="margin-top:4px"></p></div>
+  <details class="card d"><summary>Hesap nasıl yapılıyor?<svg class="i"><use href="#i-go"/></svg></summary><div>
+   <p><b>Önündekiler.</b> Önündeki herkes yerleşmez: bir kısmı daha mezun değil, bir kısmı zaten çalışır, bir kısmı yalnız birkaç yer yazar. Branşının önceki alımlarında kadroların hangi sırada ne kadar dolduğu, ÖSYM'nin en küçük ve en büyük puanlarından çıkarıldı. <span id="dol"></span></p>
+   <p><b>Kurumlar.</b> <span id="mKur"></span> Her kurum için, kapandığında branştaki bütün kadroların ne kadarının dolmuş olduğu hesaplandı; bu oran puandan ve sıradan daha az oynar. Bu yılın tahmini kurumun kendi geçmişine, aynı il ve ilçedeki yerlere, kadro sayısına ve ilin payına bakar.</p>
+   <p><b>Yüzdeler.</b> <span id="mS"></span> senaryoda kurumların kapanış yeri ve önündekilerin tercih oranı birlikte oynatılır. Listen sırayla okunur: sıran yetiyorsa oraya yerleşirsin, aşağıdakilere bakılmaz.</p>
+   <p><b>Geçmişte sınandı.</b> <span id="mSin"></span></p>
+   <div id="sin" style="margin-top:8px"></div>
+   <p class="s" style="margin-top:12px">Hiçbir tahmin sıfır hatalı olamaz; %90 dediği yer de on alımda bir kapanır. Belirsizlik en çok geçmişi olmayan, az kadrolu ya da kadrosu bir anda çok büyüyen yerlerde.</p>
+   <p class="s" id="mKay"></p>
+  </div></details>
+ </div></div>
+</section>
+
+<section id="v-kadrolar" class="view" hidden>
+ <div class="hero" style="padding-bottom:20px"><div class="w">
+  <button class="brb" data-br><svg class="i"><use href="#i-hosp"/></svg><span class="brn">Branş seç</span><svg class="i dn"><use href="#i-go"/></svg></button>
+  <div class="tb"><h1>Kadrolar</h1><label class="rk"><input class="rank" inputmode="numeric" autocomplete="off" aria-label="Branş sıran"><svg class="i"><use href="#i-pen"/></svg></label></div>
+  <div class="filt" style="margin-top:14px"><input class="fd" id="q" type="search" placeholder="Kurum ya da ilçe ara" aria-label="Kurum ara"><select class="fd" id="il" aria-label="İl"></select><select class="fd" id="tur" aria-label="Kurum türü"></select><select class="fd" id="sort" aria-label="Sırala"><option value="k">Kadro çok → az</option><option value="p">İhtimalim yüksek → düşük</option><option value="r">Son sıra geç → erken</option><option value="d">Kadro artışı</option><option value="h">Hizmet puanı yüksek → düşük</option></select></div>
+  <p class="s" id="cnt" style="margin-top:12px"></p>
+ </div></div>
+ <div class="sheet"><div class="w">
+  <div class="card lst" id="hos"></div>
+  <button class="b g full" id="more" style="margin-top:14px;background:#fff">Daha fazla göster</button>
+  <details class="card d"><summary>İl il kadro sayıları<svg class="i"><use href="#i-go"/></svg></summary><div id="ilAll"></div></details>
+ </div></div>
+</section>
+
+<section id="v-robot" class="view" hidden>
+ <div class="hero"><div class="w">
+  <button class="brb" data-br><svg class="i"><use href="#i-hosp"/></svg><span class="brn">Branş seç</span><svg class="i dn"><use href="#i-go"/></svg></button>
+  <div class="tb"><h1>Tercih robotu</h1><label class="rk"><input class="rank" inputmode="numeric" autocomplete="off" aria-label="Branş sıran"><svg class="i"><use href="#i-pen"/></svg></label></div>
+  <div class="res" id="res"></div>
+ </div></div>
+ <div class="sheet"><div class="w">
+  <div class="card ai" id="aiP" hidden>
+   <h2>Yapay zekâya anlat</h2><p class="s">Nasıl bir yer istediğini yaz, 30 tercihini doldursun.</p>
+   <div id="aiL" role="log" aria-live="polite" aria-label="Yapay zekâ sohbeti"></div>
+   <textarea class="fd" id="aiT" rows="3" maxlength="1200" aria-label="Nasıl bir yer istiyorsun" placeholder="Örn. Deniz kenarı olsun, kirası uygun olsun, ihtimalim en az %30 olsun, büyük şehirler en sonda"></textarea>
+   <div class="chips" id="aiC"></div>
+   <button class="b c full" id="aiGo" style="margin-top:14px">30 tercihimi doldur</button>
+   <p class="s" id="aiN" style="margin-top:10px">İlk kullanımda Claude izin ister, istekler Claude kullanım hakkından düşer.</p>
+  </div>
+  <div class="tools" role="group" aria-label="Araçlar">
+   <button id="sugO" aria-expanded="false" aria-label="Öneriyle doldur"><svg class="i"><use href="#i-star"/></svg>Öneri</button>
+   <button id="elaO" aria-expanded="false" aria-label="Yaşadığın il ve yakını"><svg class="i"><use href="#i-pin"/></svg>Yakınım</button>
+   <button id="mapO" aria-expanded="false" aria-label="Türkiye haritası"><svg class="i"><use href="#i-map"/></svg>Harita</button>
+   <button id="lifeO" aria-expanded="false" aria-label="Kurum rehberi: uzaklık, kira, puanlar"><svg class="i"><use href="#i-book"/></svg>Rehber</button>
+  </div>
+  <div class="card" id="sugP" hidden>
+   <h2>Hazır öneri</h2><p class="s">İstediğin illeri seç, robot 30 tercihi zordan kolaya dizsin. İl seçmezsen hepsinden seçer. Şu anki listenin yerine geçer.</p>
+   <select class="fd" id="sugIl" style="margin-top:12px" aria-label="İl ekle"></select><div class="chips" id="sugCh"></div>
+   <button class="b c full" id="sugGo" style="margin-top:14px">30 tercihi doldur</button>
+  </div>
+  <div class="card" id="elaP" hidden></div>
+  <div class="card" id="mapP" hidden></div>
+  <div class="card" id="lifeP" hidden></div>
+  <div class="card" id="lstC">
+   <div class="lh"><h2>Listem <small id="say"></small></h2><button class="b g" id="duz" aria-pressed="false">Düzenle</button></div>
+   <p class="s" id="lr" style="margin-top:4px"></p>
+   <input class="fd" id="aq" type="search" placeholder="Kurum ara, listene ekle" aria-label="Eklenecek kurumu ara" style="margin-top:12px"><div id="ares"></div>
+   <div id="list" style="margin-top:8px"></div>
+   <div class="row2" id="lsA" style="margin-top:14px"><button class="b g" id="copy">Kodları kopyala</button><button class="b g" id="clr">Listeyi temizle</button></div>
+   <textarea class="cp" id="cp" readonly hidden aria-label="ÖSYM kodları"></textarea>
+  </div>
+  <div class="son" id="son" hidden></div>
+ </div></div>
+</section>
+</main>
+
+<nav aria-label="Bölümler"><div>
+ <a href="#sansim" data-v="sansim"><svg class="i"><use href="#i-chance"/></svg>Şansım</a>
+ <a href="#kadrolar" data-v="kadrolar"><svg class="i"><use href="#i-hosp"/></svg>Kadrolar</a>
+ <a href="#robot" data-v="robot"><svg class="i"><use href="#i-list"/></svg>Tercih robotu</a>
+</div></nav>
+
+<dialog id="dlg" aria-labelledby="dT"><div class="dh"><div style="flex:1"><h2 id="dT"></h2><p class="s" id="dS" style="margin-top:4px"></p></div><button class="ib" id="dX" aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div><div class="w" id="dB" style="padding-bottom:24px"></div></dialog>
+<dialog id="dlB" aria-labelledby="bT"><div class="dh"><div style="flex:1"><h2 id="bT">Branşını seç</h2><p class="s" style="margin-top:4px">KPSS-2026/3, Sağlık Bakanlığı. Son gün 7 Ocak 2027, 23.59.</p></div><button class="ib" id="bX" aria-label="Kapat"><svg class="i"><use href="#i-x"/></svg></button></div><div class="w" style="padding-bottom:24px"><div class="seg" id="bS" role="group" aria-label="Öğrenim düzeyi" style="margin-top:0"><button data-lv="O">Ön lisans</button><button data-lv="L">Lisans</button></div><input class="fd" id="bQ" type="search" placeholder="Branş ara" aria-label="Branş ara" style="margin-top:12px"><div id="bL" style="margin-top:8px"></div></div></dialog>
+<div class="toast" id="toast" hidden role="status"><span></span><button>Geri al</button></div>
+
+
+<script src="tercih-veri-1.js"></script>
+<script src="tercih-veri-2.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const n=x=>Math.round(x).toLocaleString('tr-TR'),bin=x=>{const b=x<30?1:x<300?5:x<1000?10:x<3000?50:100;return n(Math.max(1,Math.round(x/b)*b))};
+const pct=p=>p>=.995?'%99+':p<.01?'%1 altı':'%'+Math.round(p*100);
+const svg=k=>`<svg class="i"><use href="#i-${k}"/></svg>`;
+
+// ---- veri. Her branşın dosyası ayrıdır: veri/<ad>.json, branş seçilince yüklenir.
+// IDX: [dosya, branş, düzey (O ön lisans, L lisans), kadro, kurum, 2025/5 kadrosu]
+const IDX=[["hemsire","Hemşire","L",11263,380,5598],["ebe","Ebe","L",3239,1566,805],["buro-personeli","Büro personeli (sağlık yönetimi)","L",982,245,290],["fizyoterapist","Fizyoterapist","L",325,209,133],["diyetisyen","Diyetisyen","L",188,148,116],["klinik-psikolog","Klinik psikolog","L",150,134,60],["sosyal-calismaci","Sosyal çalışmacı","L",146,118,76],["cocuk-gelisimcisi","Çocuk gelişimcisi","L",143,128,102],["dil-ve-konusma-terapisti","Dil ve konuşma terapisti","L",61,52,45],["perfuzyonist","Perfüzyonist","L",52,27,27],["psikolog","Psikolog","L",50,46,63],["odyolog","Odyolog","L",41,37,17],["mimar","Mimar","L",36,31,40],["saglik-fizikcisi","Sağlık fizikçisi","L",24,21,12],["ergoterapist","Ergoterapist","L",21,16,18],["biyolog","Biyolog","L",20,14,15],["biyomedikal-muhendisi","Biyomedikal mühendisi","L",15,15,14],["elektrik-elektronik-muhendisi","Elektrik-elektronik mühendisi","L",48,30,16],["makine-muhendisi","Makine mühendisi","L",28,19,41],["insaat-muhendisi","İnşaat mühendisi","L",13,9,28],["jeoloji-muhendisi","Jeoloji mühendisi","L",8,4,0],["harita-muhendisi","Harita mühendisi","L",1,1,3],["endustri-muhendisi","Endüstri mühendisi","L",2,1,8],["peyzaj-mimari","Peyzaj mimarı","L",1,1,3],["tibbi-sekreter","Tıbbi sekreter","O",2533,309,1370],["ilk-ve-acil-yardim","İlk ve acil yardım (paramedik)","O",1791,880,1809],["rontgen","Röntgen (tıbbi görüntüleme)","O",1644,480,917],["laboratuvar","Laboratuvar","O",605,222,439],["agiz-ve-dis-sagligi","Ağız ve diş sağlığı","O",590,199,303],["anestezi","Anestezi","O",343,94,166],["diyaliz","Diyaliz","O",342,201,233],["eczane","Eczane","O",239,176,139],["cevre-sagligi","Çevre sağlığı","O",205,133,129],["fizik-tedavi","Fizik tedavi","O",192,116,120],["elektronorofizyoloji","Elektronörofizyoloji","O",168,115,135],["patolojik-anatomi","Patolojik anatomi","O",162,83,79],["odyometri","Odyometri","O",109,70,58],["ortopedi","Ortopedi (ortez-protez)","O",62,45,29],["evde-bakim","Evde bakım","O",56,44,28],["yasli-bakim","Yaşlı bakım","O",55,42,27],["nukleer-tip","Nükleer tıp","O",42,42,36],["ameliyathane","Ameliyathane","O",42,26,25],["optisyen","Optisyen","O",35,32,17],["is-ve-ugrasi-terapisi","İş ve uğraşı terapisi","O",21,18,10],["dis-protez","Diş protez","O",21,20,10],["radyoterapi","Radyoterapi","O",20,10,8],["podolog","Podolog","O",11,11,6],["adli-tip","Adli tıp","O",4,4,2],["tekniker-biyomedikal-cihaz","Tekniker: biyomedikal cihaz","O",80,64,52],["tekniker-mobilya-ve-dekorasyon","Tekniker: mobilya ve dekorasyon","O",8,8,6],["tekniker-insaat","Tekniker: inşaat","O",31,26,31],["tekniker-tesisat-ve-iklimlendirme","Tekniker: tesisat ve iklimlendirme","O",51,38,48],["tekniker-bilgisayar","Tekniker: bilgisayar","O",38,30,29],["tekniker-elektrik","Tekniker: elektrik","O",70,45,52],["tekniker-kaynak","Tekniker: kaynak","O",12,12,15]];
+// ORT: illerin konumu, kirası (90 m² 2+1, TL), öne çıkanları, [hızlı tren, raylı sistem]
+const ORT={"co":{"Gaziantep":[37.059,37.383],"Şanlıurfa":[37.167,38.794],"Hatay":[36.207,36.157],"Kilis":[36.716,37.115],"Siirt":[37.929,41.941],"Van":[38.495,43.383],"Şırnak":[37.514,42.454],"Diyarbakır":[37.914,40.217],"Batman":[37.887,41.132],"Mardin":[37.313,40.744],"Elazığ":[38.674,39.223],"Adana":[36.986,35.325],"Adıyaman":[37.764,38.276],"Afyonkarahisar":[38.757,30.543],"Aksaray":[38.373,34.025],"Amasya":[40.653,35.833],"Ankara":[39.921,32.854],"Antalya":[36.908,30.696],"Artvin":[41.182,41.822],"Balıkesir":[39.649,27.886],"Bingöl":[38.885,40.494],"Bitlis":[38.401,42.108],"Burdur":[37.72,30.291],"Bursa":[40.196,29.06],"Çanakkale":[40.156,26.413],"Çorum":[40.549,34.953],"Denizli":[37.774,29.087],"Giresun":[40.917,38.387],"Gümüşhane":[40.46,39.472],"İstanbul":[41.017,28.971],"Tekirdağ":[40.978,27.511],"Kocaeli":[40.765,29.94],"Bolu":[40.736,31.606],"Yalova":[40.655,29.277],"İzmir":[38.419,27.129],"Kastamonu":[41.378,33.775],"Kayseri":[38.732,35.485],"Konya":[37.871,32.485],"Malatya":[38.35,38.317],"Manisa":[38.612,27.426],"Mersin":[36.812,34.639],"Muğla":[37.218,28.366],"Muş":[38.732,41.485],"Nevşehir":[38.625,34.712],"Niğde":[37.966,34.679],"Samsun":[41.28,36.336],"Sivas":[39.748,37.016],"Tokat":[40.314,36.554],"Trabzon":[41.005,39.727],"Tunceli":[39.099,39.544],"Uşak":[38.674,29.406],"Yozgat":[39.82,34.804],"Zonguldak":[41.451,31.793],"Sinop":[42.027,35.163],"Çankırı":[40.6,33.615],"Hakkari":[37.574,43.741],"Osmaniye":[37.074,36.248],"Rize":[41.021,40.522],"Ordu":[40.978,37.89],"Ağrı":[39.715,43.04],"Iğdır":[39.924,44.045],"Kars":[40.598,43.085],"Erzurum":[39.909,41.277],"Ardahan":[41.109,42.702],"Kahramanmaraş":[37.585,36.926],"Erzincan":[39.739,39.49],"Bayburt":[40.256,40.223],"Kırşehir":[39.146,34.164],"Kırıkkale":[39.845,33.506],"Karaman":[37.181,33.215],"Isparta":[37.764,30.552],"Aydın":[37.845,27.84],"Kütahya":[39.424,29.983],"Eskişehir":[39.777,30.521],"Karabük":[41.205,32.628],"Bartın":[41.636,32.337],"Düzce":[40.839,31.164],"Sakarya":[40.781,30.403],"Kırklareli":[41.735,27.225],"Edirne":[41.677,26.556],"Bilecik":[40.142,29.979]},"kira":{"İstanbul":45572,"Muğla":36732,"İzmir":28431,"Antalya":27106,"Çanakkale":25574,"Aydın":24565,"Ankara":24418,"Kocaeli":24207,"Balıkesir":23331,"Tekirdağ":22614,"Edirne":22544,"Bartın":22324,"Kırklareli":22157,"Bolu":21578,"Yalova":21311,"Sakarya":21194,"Bursa":21175,"Eskişehir":21108,"Denizli":21063,"Manisa":20852,"Adana":20640,"Zonguldak":20619,"Sinop":19468,"Mersin":19458,"Rize":19180,"Samsun":19052,"Ordu":18855,"Diyarbakır":18825,"Karabük":18643,"Konya":18240,"Düzce":17908,"Isparta":17591,"Amasya":17520,"Bilecik":17437,"Gaziantep":17345,"Afyonkarahisar":17091,"Tokat":16973,"Gümüşhane":16926,"Trabzon":16926,"Van":16923,"Kastamonu":16783,"Erzincan":16591,"Artvin":16534,"Burdur":16399,"Nevşehir":16111,"Giresun":15999,"Kütahya":15984,"Çankırı":15756,"Çorum":15707,"Bayburt":15548,"Hatay":15468,"Niğde":15166,"Uşak":15152,"Şanlıurfa":15136,"Karaman":15102,"Sivas":14984,"Kırıkkale":14984,"Batman":14865,"Iğdır":14656,"Kahramanmaraş":14554,"Erzurum":14506,"Kayseri":14464,"Aksaray":14458,"Kilis":13966,"Elazığ":13762,"Bingöl":13546,"Tunceli":13546,"Kars":13522,"Ardahan":13522,"Adıyaman":13426,"Malatya":13330,"Siirt":13324,"Şırnak":13324,"Osmaniye":12970,"Kırşehir":12872,"Yozgat":12755,"Bitlis":11988,"Hakkari":11988,"Muş":11434,"Mardin":11076,"Ağrı":10654},"why":{"İstanbul":"dünya şehri, sosyal hayat, tarih, Boğaz","Ankara":"başkent, kültür ve alışveriş, öğrenci şehri","İzmir":"deniz, sahil kasabaları, rahat şehir hayatı","Bursa":"tarih, Uludağ, termal","Antalya":"deniz, turizm, sahiller","Adana":"büyük şehir, gastronomi","Konya":"Mevlana, düzenli büyük şehir","Gaziantep":"gastronomi, tarih, büyük şehir","Kocaeli":"sanayi şehri, deniz kıyısı, İstanbul'a yakın","Kayseri":"Erciyes kayak merkezi, Kapadokya'ya yakın","Şanlıurfa":"Göbeklitepe, Balıklıgöl, tarih","Diyarbakır":"Sur içi, surlar, tarih","Samsun":"deniz, sahil, büyük şehir","Eskişehir":"öğrenci şehri, Porsuk, canlı sosyal hayat","Kahramanmaraş":"büyük şehir, deprem sonrası yeniden yapılanma","Van":"Van Gölü, Akdamar, kahvaltı kültürü","Sakarya":"Sapanca Gölü, İstanbul'a yakın","Erzurum":"Palandöken kayak merkezi, tarih","Tekirdağ":"deniz, İstanbul'a yakın","Manisa":"İzmir'e yakın, Spil Dağı","Trabzon":"deniz, Uzungöl, Sümela","Aydın":"Kuşadası, Didim, Efes yakını","Balıkesir":"Ayvalık, Edremit körfezi","Sivas":"tarih, Divriği","Ordu":"deniz, Boztepe, sahil yolu","Kütahya":"çini, termal","Afyonkarahisar":"termal, kale","Isparta":"Eğirdir Gölü, lavanta","Edirne":"Selimiye, tarih, öğrenci şehri","Çorum":"Hattuşa, Hitit yerleşimleri","Tokat":"tarih, Ballıca Mağarası","Zonguldak":"deniz kıyısı, maden şehri","Düzce":"yaylalar, Akçakoca sahili","Aksaray":"Ihlara Vadisi, Kapadokya'ya yakın","Osmaniye":"Karatepe, orta büyüklükte şehir","Adıyaman":"Nemrut Dağı","Rize":"Ayder, Kaçkarlar, deniz","Yozgat":"sakin şehir, Çamlık Milli Parkı","Kırşehir":"sakin şehir, termal","Karabük":"Safranbolu","Kastamonu":"Ilgaz, Valla Kanyonu, tarih","Kırklareli":"İğneada, sakin","Yalova":"termal, İstanbul'a feribot","Ağrı":"Ağrı Dağı, İshak Paşa Sarayı","Muş":"sakin şehir, Muş Ovası","Siirt":"sakin şehir","Şırnak":"dağlık, sakin","Bitlis":"Ahlat, Nemrut Krater Gölü","Bingöl":"yaylalar, sakin şehir","Kars":"Ani Ören Yeri, Doğu Ekspresi, kar","Çankırı":"tuz mağarası, sakin","Sinop":"deniz, sakin sahil şehri","Bilecik":"küçük şehir, Söğüt","Burdur":"Salda Gölü","Giresun":"deniz, yaylalar","Hakkari":"Cilo dağları, doğa","Bayburt":"küçük, sakin şehir","Ardahan":"yaylalar, soğuk iklim","Artvin":"Karadeniz doğası, Macahel","Gümüşhane":"Karaca Mağarası, sakin","Amasya":"Yalıboyu evleri, kral mezarları","Bartın":"Amasra, deniz kıyısına yakın","Batman":"Hasankeyf, genç nüfuslu şehir","Bolu":"Abant, Yedigöller, doğa","Denizli":"Pamukkale, termal, büyük şehir","Elazığ":"Harput, Hazar Gölü, üniversite şehri","Erzincan":"Ergan kayak merkezi, Girlevik Şelalesi","Hatay":"gastronomi, tarih, deprem sonrası yeniden yapılanma","Iğdır":"Ağrı Dağı manzarası, sakin şehir","Karaman":"Konya'ya yakın, sakin şehir","Kırıkkale":"Ankara'ya yakın","Kilis":"Gaziantep'e yakın, tarih","Malatya":"kayısı, büyük şehir, deprem sonrası yeniden yapılanma","Mardin":"tarihi taş evler, Midyat","Mersin":"deniz, sahil, büyük şehir","Muğla":"Bodrum, Marmaris, Fethiye, deniz","Nevşehir":"Kapadokya","Niğde":"Aladağlar, sakin şehir","Tunceli":"Munzur Vadisi, doğa","Uşak":"Ulubey Kanyonu, sakin","Çanakkale":"deniz, Truva, öğrenci şehri"},"att":{"İstanbul":[1,1],"Ankara":[1,1],"İzmir":[0,1],"Bursa":[0,1],"Antalya":[0,1],"Adana":[0,1],"Konya":[1,1],"Gaziantep":[0,1],"Kocaeli":[1,1],"Kayseri":[0,1],"Şanlıurfa":[0,0],"Diyarbakır":[0,0],"Samsun":[0,1],"Eskişehir":[1,1],"Kahramanmaraş":[0,0],"Van":[0,0],"Sakarya":[1,0],"Erzurum":[0,0],"Tekirdağ":[0,0],"Manisa":[0,0],"Trabzon":[0,0],"Aydın":[0,0],"Balıkesir":[0,0],"Sivas":[1,0],"Ordu":[0,0],"Kütahya":[0,0],"Afyonkarahisar":[0,0],"Isparta":[0,0],"Edirne":[0,0],"Çorum":[0,0],"Tokat":[0,0],"Zonguldak":[0,0],"Düzce":[0,0],"Aksaray":[0,0],"Osmaniye":[0,0],"Adıyaman":[0,0],"Rize":[0,0],"Yozgat":[1,0],"Kırşehir":[0,0],"Karabük":[0,0],"Kastamonu":[0,0],"Kırklareli":[0,0],"Yalova":[0,0],"Ağrı":[0,0],"Muş":[0,0],"Siirt":[0,0],"Şırnak":[0,0],"Bitlis":[0,0],"Bingöl":[0,0],"Kars":[0,0],"Çankırı":[0,0],"Sinop":[0,0],"Bilecik":[1,0],"Burdur":[0,0],"Giresun":[0,0],"Hakkari":[0,0],"Bayburt":[0,0],"Ardahan":[0,0],"Artvin":[0,0],"Gümüşhane":[0,0],"Karaman":[1,0],"Kırıkkale":[1,0]},"tren":{"Edirne":"Edirne–Çerkezköy hızlı treni var","Kırklareli":"ilde hızlı tren durağı var (Lüleburgaz, Babaeski)","Tekirdağ":"ilde hızlı tren durağı var (Çerkezköy)"},"reg":["Gümüşhane","Bayburt","Bingöl","Ardahan","Şırnak","Hakkari"]};
+const SINT={"L":[["%2 altı",715,37],["%2–10",794,95],["%10–25",1085,236],["%25–45",1244,523],["%45–65",1476,905],["%65–85",2115,1682],["%85+",4941,4663]],"O":[["%2 altı",4587,4],["%2–10",2373,64],["%10–25",2288,304],["%25–45",2393,811],["%45–65",2541,1462],["%65–85",3530,2751],["%85+",10273,9854]]};
+// Branş dosyası: T kadro, S senaryo sayısı, q: kurum × senaryo, her bayt kurumun "kadro başına kaçıncı sırada" kapandığı (log ölçek, lo..hi), s0 alımın genel belirsizliği,
+// u: kadroların %0,2,4..100'ü dolduğunda kadro başına sıra, ps: 55'ten 100'e yarım puan arayla branş sırası, al: önceki alımlar [alım, kadro, son sıra, döngünün ilk alımı mı, sınav],
+// rows: [il, ad, kadro, ÖSYM kodu, ilçe, tür, hizmet puanı, 2004 ilçesi, ilçe sırası, merkeze km, konum yöntemi, ulaşım, şehir, kalabalık, günlük hasta alt, üst, dayanak, açıklama, havalimanı, km, not, 2025/5 kadrosu, geçmiş, [tahmini son sıra, 10'da 1, 10'da 9]]
+const SH=["2022/11","2023/5","2024/5","2025/4","2025/5"],LIM=30,TURAD={H:'Hastane',ASM:'Aile sağlığı merkezi','112':'112 istasyonu',TSM:'İlçe sağlık / TSM',ADSM:'Ağız ve diş sağlığı',ISM:'İl müdürlüğü, merkez',HSL:'Halk sağlığı laboratuvarı'};
+const NOTA={s:'Bu kadroda paramedik görevinin yanında ambulans sürücülüğü de yapılır.',a:'Ataman ilçe sağlık müdürlüğüne ya da toplum sağlığı merkezine yapılır, sonra bu aile hekimliği biriminde görevlendirilirsin.'};
+let D=null,K=[],BY=new Map(),IL=[],TOT=1,SON=1,NS=1,HEM=false,NO=new Map(),ILK=new Map();
+const kis=h=>h.ad.replace('Recep Tayyip Erdoğan Üniversitesi ','');
+const tr=(x,d=2)=>x.toFixed(d).replace('.',',');
+const lvAd=()=>D?.lv==='O'?'ön lisans':'lisans',brAd=()=>D?.ad||'';
+
+// kayıt: açık branş, yaşanan il ve her branş için sıra, liste, sohbet
+const bos=()=>({rank:0,list:[],iller:[],ai:[],taslak:'',ek:[]});
+let depo={b:null,ev:'Elazığ',per:{}},S=bos();
+const depoOku=o=>{if(o&&typeof o==='object'){if(IDX.some(x=>x[0]===o.b))depo.b=o.b;if(ORT.co[o.ev])depo.ev=o.ev;if(o.per&&typeof o.per==='object')for(const[k,v]of Object.entries(o.per))if(v&&typeof v==='object'&&IDX.some(x=>x[0]===k))depo.per[k]={...bos(),...v}}};
+try{depoOku(JSON.parse(localStorage.getItem('robot-brans')||'null'))}catch{}
+const hot=window.claude?.hot;
+const save=()=>{if(depo.b&&D)depo.per[depo.b]=S;try{localStorage.setItem('robot-brans',JSON.stringify(depo))}catch{}};
+hot?.snapshot?.(()=>({depo}));
+const temiz=o=>({rank:o.rank>0?+o.rank:0,list:(Array.isArray(o.list)?o.list:[]).filter(k=>BY.has(k)).slice(0,LIM),iller:(Array.isArray(o.iller)?o.iller:[]).filter(i=>IL.includes(i)),ek:(Array.isArray(o.ek)?o.ek:[]).filter(k=>BY.has(k)),ai:(Array.isArray(o.ai)?o.ai:[]).filter(t=>t&&(typeof t.u==='string'||typeof t.a==='string')).slice(-8),taslak:String(o.taslak||'').slice(0,1200)});
+
+// il merkezleri arası kuş uçuşu km
+const uzk=(a,b)=>{const[p,q]=[ORT.co[a],ORT.co[b]],r=Math.PI/180,h=Math.sin((q[0]-p[0])*r/2)**2+Math.cos(p[0]*r)*Math.cos(q[0]*r)*Math.sin((q[1]-p[1])*r/2)**2;return Math.round(12742*Math.asin(Math.sqrt(h))/5)*5};
+const elKm=il=>il===depo.ev?0:uzk(depo.ev,il);
+
+let sayac=0;
+async function yukle(b){const no=++sayac,x=IDX.find(x=>x[0]===b);if(!x)return;
+ document.querySelectorAll('.brn').forEach(e=>e.textContent=(x[2]==='O'?'Ön lisans · ':'Lisans · ')+x[1]);
+ $('big').textContent='…';$('bigt').textContent='Kadrolar yükleniyor.';
+ let d;try{d=JSON.parse(JSON.stringify(window.VERI[b]))}catch{if(no===sayac){$('big').textContent='–';$('bigt').textContent='Kadrolar yüklenemedi. İnternetini kontrol edip branşı yeniden seç.';toast('Kadrolar yüklenemedi, tekrar dene.')}return}
+ if(no!==sayac)return;
+ aiCtl?.abort();aiCtl=null;aiErr='';aiOnce=null;old=null;
+ D=d;HEM=b==='hemsire';NS=D.S;TOT=D.T;SON=TOT*Math.exp(D.hi);
+ const Q=Uint8Array.from(atob(D.q),c=>c.charCodeAt(0));D.q='';
+ K=D.rows.map(([il,ad,k,kod,ilce,tur,hz,hn,hs,km,m,ul,sh,bz,lo,hi,bs,w,an,ak,nt,ok,hist,[son,ra,rb]],i)=>({il,ad,k,kod,id:kod,ilce,tur,hz,hn,hs,km,m,ul,sh,bz,lo,hi,bs,w,an,ak,nt:NOTA[nt]||nt,ok,hist,son,ra,rb,kira:ORT.kira[il],x:Q.subarray(i*NS,(i+1)*NS),ara:fold(ad+' '+il+' '+(ilce||''))}));
+ BY=new Map(K.map(h=>[h.id,h]));IL=[...new Set(K.map(h=>h.il))].sort((a,b)=>a.localeCompare(b,'tr'));NO=new Map(K.map((h,i)=>[h.id,i+1]));ILK=new Map();K.forEach(h=>ILK.set(h.il,(ILK.get(h.il)||0)+h.k));
+ LC=Float64Array.from({length:256},(_,q)=>D.lo+(D.hi-D.lo)*q/255);
+ depo.b=b;S=temiz(depo.per[b]||bos());save();
+ lim=40;lifeLim=30;elaOpen.clear();if(!ORT.co[mapSel])mapSel=depo.ev;
+ $('il').innerHTML='<option value="">Bütün iller</option>'+IL.map(x=>`<option>${esc(x)}</option>`).join('');
+ const T=new Map();K.forEach(h=>T.set(h.tur,(T.get(h.tur)||0)+h.k));$('tur').hidden=T.size<2;$('tur').innerHTML='<option value="">Bütün kurumlar</option>'+[...T].sort((a,b)=>b[1]-a[1]).map(([t,k])=>`<option value="${t}">${TURAD[t]||t} (${n(k)})</option>`).join('');$('il').style.gridColumn=T.size<2?'1/-1':'';
+ {const a=[...ILK].sort((x,y)=>y[1]-x[1]),mx=a[0][1];$('ilAll').innerHTML=a.map(([il,k])=>`<div class="bar"><span>${esc(il)}</span><u><i style="width:${k/mx*100}%"></i></u><b>${n(k)}</b></div>`).join('')}
+ $('q').value='';$('aq').value='';$('aiT').value=S.taslak;['lifeIl'].forEach(i=>{if($(i))$(i).innerHTML='<option value="">Bütün iller</option>'+IL.map(x=>`<option>${esc(x)}</option>`).join('')});
+ $('sirI').value=S.rank?n(S.rank):'';$('puI').value='';$('puN').textContent='';
+ metin();calcAlone();drawAll();aiChips()}
+
+// branşa göre değişen açıklamalar
+function metin(){const P=D.lv==='O'?'P93':'P3',eh=D.al.map(x=>x[0]);
+ $('kTT').textContent=`${lvAd()} kadrosu`;$('kT').textContent=n(TOT);$('kK').textContent=n(K.length);
+ $('sirA').innerHTML=`ÖSYM AİS'te (ais.osym.gov.tr) KPSS başvurunun içindeki <b>Branş Bazında Sıralama</b> ekranında, KPSS${P} puan türüyle.`+(D.topla?` Bu kadroya birden çok bölüm başvurabiliyor: ${esc(D.bolum.join(', '))}. Her birinin sırasını hesaplatıp <b>toplamını</b> yaz.`:` Bölüm: ${esc(D.bolum[0])}.`)+(['klinik-psikolog','saglik-fizikcisi'].includes(depo.b)?' <b>Dikkat:</b> bu kadro lisans diplomasıyla yetinmiyor, kılavuzdaki alanda yüksek lisans ya da doktora şartı var.':'');
+ $('puL').textContent=`ya da KPSS${P} puanın`;$('puI').setAttribute('aria-label',`KPSS${P} puanın`);
+ $('mS').textContent=n(NS);
+ $('mKur').textContent=HEM?"2019/4'ten 2025/5'e kadar 12 alımdaki bütün hastanelerin kadrosu ve son puanı kullanıldı.":eh.length?`Branşın ${eh[0]}–${eh.at(-1)} arasındaki alımlarında her kurumun kadrosu ve son puanı kullanıldı.${D.lv==='O'?' Ön lisansta 2022–2024 alımlarının kurumlara göre sırası da hesaba katıldı.':''}`:'Bu branş önceki alımlarda yoktu; tahmin yalnız benzer branşlardan geliyor.';
+ $('mSin').textContent=HEM?"Aynı hesap 2022/11 ve 2025/4 için yalnız o günden önceki verilerle yapıldı ve gerçek sonuçla karşılaştırıldı. Kadro başına 1,49. sıradaki aday için bütün hastaneler:":`Kurumların birbirine göre kapanış yeri 2025/4 ve 2025/5 için yalnız önceki alımların verisiyle tahmin edildi, gerçek sonuçla karşılaştırıldı (${D.lv==='O'?'bütün ön lisans':'hemşire dışındaki lisans'} branşları). Alımın toplamda ne kadar derine ineceği ise önceden tam bilinemez: aynı sınamada 2025/4 lisansta beklenenden erken, ön lisansta geç bitti. Yüzdelerdeki pay bu yüzden geniş.`;
+ $('mKay').textContent=`Kaynaklar: ÖSYM KPSS-2026/3 Tablo ${D.lv==='O'?'2':'3'} (29 Aralık 2026); ÖSYM'nin önceki alımlardaki en küçük ve en büyük puan tabloları; puan–sıra eşleşmesi için adayların paylaştığı AİS sıraları (turlei.com.tr). Bunlar tahmindir; kesin sonucu ÖSYM açıklar.`}
+
+// ---- ihtimal
+// Önündekilerin ne kadarının yerleşeceği belirsizdir; bu pay bütün hastaneleri birlikte kaydırır (log ölçekte t dağılımı, 3 serbestlik derecesi, genişlik D.s0).
+// G[q]: senaryoda q kodunda kapanan yerin senin sırana açık kalma ihtimali. Listede ilk açık yer senin yerindir.
+const t3=t=>.5+(t/Math.sqrt(3)/(1+t*t/3)+Math.atan(t/Math.sqrt(3)))/Math.PI;
+let LC=new Float64Array(256);
+const acik=r=>LC.map(l=>t3((l-Math.log(r/TOT))/D.s0));
+let G=new Float64Array(256);
+// sıra yazılana kadar örnek olarak kadro sayısı kadar sıra gösterilir
+const rk=()=>S.rank||TOT;
+function chance(L){const pl=L.map(()=>0);let tot=0;
+ for(let s=0;s<NS;s++){let m=-1,g=0;for(let i=0;i<L.length;i++){const q=L[i].x[s];if(q>m){pl[i]+=G[q]-g;g=G[q];m=q}}tot+=g}
+ return{tot:tot/NS,pl:pl.map(x=>x/NS)}}
+const genel=()=>G[255];
+// sıra r'ye gelindiğinde dolmuş kadro payı; önündekilerin tercih oranı f kat olursa
+const dolu=(r,f=1)=>{const u=r/TOT*f,U=D.u;for(let i=1;i<U.length;i++)if(u<=U[i])return(i-1+(u-U[i-1])/(U[i]-U[i-1]))/(U.length-1);return 1};
+let AL=new Map();
+const calcAlone=()=>{G=acik(rk());AL=new Map(K.map(h=>[h.id,chance([h]).tot]))};
+const al=h=>AL.get(h.id)??0;
+// etiket, ekranda görünen yuvarlanmış yüzdeye göre verilir
+const tag=q=>{const p=Math.round(q*100)/100;return p>=.7?['y','Güçlü']:p>=.4?['y','Gerçekçi']:p>=.15?['m','Sınırda']:p>=.03?['n','Zor']:['x','Çok zor']};
+const mid=L=>L.findIndex(h=>h.son>=rk());
+
+// ---- sıra girişi
+const ranks=[...document.querySelectorAll('.rank')];
+const setRankUI=()=>ranks.forEach(r=>{if(document.activeElement!==r)r.value=S.rank?n(S.rank):'';r.placeholder='sıran'});
+ranks.forEach(r=>{
+ r.addEventListener('focus',()=>{r.value=S.rank||'';r.select()});
+ r.addEventListener('input',()=>{const v=+r.value.replace(/\D/g,'');sirYaz(v)});
+ r.addEventListener('blur',setRankUI);r.addEventListener('keydown',e=>{if(e.key==='Enter')r.blur()})});
+
+const sirYaz=v=>{if(!D||!(v>0&&v<400000))return;S.rank=v;save();if(document.activeElement!==$('sirI'))$('sirI').value=n(v);calcAlone();drawAll(true)};
+$('sirI').addEventListener('input',()=>{$('puI').value='';$('puN').textContent='';sirYaz(+$('sirI').value.replace(/\D/g,''))});
+$('sirI').addEventListener('blur',()=>{if(S.rank)$('sirI').value=n(S.rank)});
+// puandan sıraya: yarım puanlık tablodan log ara değer
+$('puI').addEventListener('input',()=>{if(!D)return;const p=parseFloat($('puI').value.replace(',','.'));if(!(p>=55&&p<=100)){$('puN').textContent=$('puI').value.length>1&&p>100?'Puan 100’ü geçemez.':'';return}
+ const x=Math.min((p-55)*2,D.ps.length-1.001),i=Math.floor(x),v=Math.max(1,Math.round(Math.exp(Math.log(D.ps[i])*(1-x+i)+Math.log(D.ps[i+1])*(x-i))));$('sirI').value=n(v);sirYaz(v);
+ $('puN').textContent=`${$('puI').value} puan yaklaşık ${bin(v)}. sıra. ${D.lv==='O'?'2026 ön lisansta paylaşılan sonuç az olduğu için bu kaba bir tahmin, AİS’teki sıranı yazman çok daha doğru.':'Adayların paylaştığı sonuçlardan hesaplandı; AİS’teki sıran daha doğrudur.'}`});
+
+// ---- Şansım
+const SINH=[["%2 altı",452,0,1],["%2–10",241,6,5],["%10–25",174,27,16],["%25–45",134,54,34],["%45–65",46,26,54],["%65–85",25,23,75],["%85+",29,29,92]];
+const tik=(a,b)=>{const h=(b-a)/3.2,p=10**Math.floor(Math.log10(h)),q=[1,2,2.5,5,10].map(k=>k*p).find(k=>k>=h)||10*p,s=Math.max(1,q),o=[];for(let v=Math.ceil((a+(b-a)*.06)/s)*s;v<b*.96;v+=s)o.push(v);return o};
+function paint(){if(!D)return;const s=$('cv'),W=s.clientWidth;if(!W)return;const HH=178,B=HH-30,X0=SON*.16,X1=SON*1.57,x=v=>(v-X0)/(X1-X0)*W,y=v=>B-104*SON/v*(1+(Math.log(SON/v)/D.s0)**2/3)**-2;
+ const area=(a,b)=>{if(b<=a)return'';let p=`M${x(a).toFixed(1)} ${B}`;const st=(b-a)/Math.max(2,Math.ceil((x(b)-x(a))/4));for(let v=a;v<=b+1;v+=st)p+=`L${x(v).toFixed(1)} ${y(v).toFixed(1)}`;return p+`L${x(b).toFixed(1)} ${B}Z`};
+ const r=Math.min(X1,Math.max(X0,rk())),px=Math.min(W-2,Math.max(2,x(r))),lab=(S.rank?'Sen ':'Örnek ')+n(rk()),lw=lab.length*8.4+24,lx=Math.min(W-12-lw,Math.max(12,px-lw/2)),pk=x(SON),right=pk>=px;
+ s.setAttribute('viewBox',`0 0 ${W} ${HH}`);s.setAttribute('aria-label',`Son kurumun beklenen kapanış sırası ${bin(SON)}, senin sıran ${n(rk())}`);
+ s.innerHTML=`<path d="M0 ${B}H${W}V${HH}H0Z" fill="#3b0f76"/><path d="${area(X0,r)}" fill="#a56be8"/><path d="${area(r,X1)}" fill="#ff7db9"/>${tik(X0,X1).map(k=>`<text class="t" x="${x(k)}" y="${HH-9}" text-anchor="middle">${n(k)}</text>`).join('')}<text x="${Math.min(W-14,Math.max(14,pk+(right?10:-10)))}" y="${y(SON)-10}" text-anchor="${right?(W-pk<150?'end':'start'):'end'}">son kurum ~${bin(SON)}</text><path d="M${px} 34V${B}" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="${lx}" y="2" width="${lw}" height="32" rx="16" fill="#fff"/><text x="${lx+lw/2}" y="23" text-anchor="middle" style="fill:#4b1591">${lab}</text>`}
+const cvo=new ResizeObserver(paint);cvo.observe($('cv'));
+// en geç kapanması beklenen iller (kadro ağırlıklı)
+function gecIl(){const m=new Map();K.forEach(h=>{const x=m.get(h.il)||[0,0];x[0]+=h.k*Math.log(h.son);x[1]+=h.k;m.set(h.il,x)});const a=[...m].filter(x=>x[1][1]>=TOT*.01).map(([i,x])=>[i,x[0]/x[1]]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);return a.length>1?a.slice(0,-1).join(', ')+' ve '+a.at(-1):a[0]||'kadrosu çok'}
+function drawSansim(){const p=genel(),d=SON-rk(),u=rk()/TOT;
+ $('big').textContent=pct(p);
+ $('bigt').textContent=S.rank?`Listende ${gecIl()} gibi geç kapanan yerler de olursa. Son kurumun ~${bin(SON)} civarında kapanması bekleniyor, sen ${bin(Math.abs(d))} sıra ${d>=0?'öndesin':'geridesin'}.`:`Bu, ${n(TOT)}. sıradaki örnek aday için. Aşağıya kendi sıranı yaz, bütün yüzdeler sana göre değişsin.`;
+ $('guv')?.remove();if(!D.guv)$('sirC').insertAdjacentHTML('beforeend','<p class="uy" id="guv">Bu branşta kadro ya da geçmiş alım çok az. Yüzdeler kaba bir fikir verir, tek başına güvenme.</p>');
+ paint();
+ const L=S.list.map(k=>BY.get(k)),c=chance(L);
+ if(L.length){const bi=c.pl.indexOf(Math.max(...c.pl)),h=L[bi];$('mine').innerHTML=`<div class="mn"><span class="ring" style="--p:${c.tot*100}"><span class="num">${pct(c.tot)}</span></span><div><h3>${L.length} tercihlik listenle</h3><p class="s" style="margin-top:4px">En olası yer ${esc(kis(h))}, ${bi+1}. tercih, ${pct(c.pl[bi])}.</p></div></div><a class="b p full" href="#robot" style="margin-top:16px">Listemi aç</a>`}
+ else $('mine').innerHTML=`<h3>Tercih listeni kur</h3><p class="s" style="margin-top:4px">Robot, listenin seni hangi tercihe yerleştireceğini yüzdelerle gösterir.</p><a class="b p full" href="#robot" style="margin-top:14px">Tercih robotuna git</a>`;
+ const ok=K.filter(h=>al(h)>=.4),ks=ok.reduce((a,b)=>a+b.k,0);$('kOk').textContent=n(ks);$('kOkT').textContent=`kadroda ihtimalin %40+ (${n(ok.length)} kurum)`;
+ const g=new Map();ok.forEach(h=>g.set(h.il,(g.get(h.il)||0)+h.k));const top=[...g].sort((a,b)=>b[1]-a[1]).slice(0,8),mx=top[0]?.[1]||1;
+ $('ilOk').innerHTML=top.length?top.map(([il,k])=>`<div class="bar"><span>${esc(il)}</span><u><i style="width:${k/mx*100}%"></i></u><b>${n(k)}</b></div>`).join(''):'<p class="s">Bu sırayla tek başına %40 ihtimal veren kurum yok. Listeyi geç kapanan yerlerle doldurmak önemli.</p>';
+ $('hu').textContent=`${n(rk())}. sıra, ${n(TOT)} kadroda kadro başına ${tr(u)}. sıra demek.`;
+ const pd=x=>'%'+Math.round(x*100);$('dol').textContent=`Sıra sana geldiğinde dolmuş olacak kadro yaklaşık ${pd(dolu(rk()))} (muhtemel aralık ${pd(dolu(rk(),Math.exp(-1.638*D.s0)))}–${Math.round(dolu(rk(),Math.exp(1.638*D.s0))*100)}).`;
+ const AA=D.al.filter(a=>D.op[a[0]]).reverse(),M=Math.max(3,...AA.map(a=>a[2]/a[1]*1.08)),ug=i=>Math.min(D.op[AA[0][0]].length-1,Math.max(0,Math.round(((D.ug[2]?i:Math.log(i))-D.ug[0])/D.ug[1])));
+ $('hist').innerHTML=AA.map(([a,k,l,ilk,sn])=>{const o=D.op[a],[c,kd,t]=o[Math.min(o.length-1,ug(u))],y=l/k>=u;return`<details class="hr"><summary><span><b>${a}</b> <small>${esc(sn)}${ilk?', ilk alım':''}</small></span><b class="${y?'y':'n'}">${y?'Yer kalmıştı':'Yer kalmamıştı'}</b><span class="br"><u style="width:${Math.min(100,l/k/M*100)}%"></u><s style="left:${Math.min(99,u/M*100)}%"></s></span></summary><small>${n(k)} kadro, son kurum kadro başına ${tr(l/k)}. sırada kapandı. ${y&&c?`Senin yerindeki aday ${bin(u*k)}. sıradaydı; ona açık ${n(c)} kurum (${n(kd)} kadro) vardı: ${t.map(([i,q])=>esc(i)+' '+n(q)).join(', ')}${c>1&&t.reduce((a,z)=>a+z[1],0)<kd?' ve diğerleri':''}.`:''}</small></details>`}).join('')||'<p class="s">Bu branşta önceki Sağlık Bakanlığı alımlarında kadro yoktu.</p>';
+ if(D.al.length){const sA=D.al.filter(([,k,l])=>l/k>=u).length,e=D.al.reduce((a,b)=>b[2]/b[1]<a[2]/a[1]?b:a),es=e[2]/e[1]*TOT;$('kot').textContent=`Son ${D.al.length} alımın hepsine bakınca senin yerindeki adaya yer kalan alım sayısı ${sA}. En erken biten ${e[0]} alımıydı; bu alım da öyle biterse son kurum ~${bin(es)} civarında kapanır, sen ${rk()<=es?'yine içeride kalırsın':'dışarıda kalırsın'}.`}else $('kot').textContent='';
+ $('sin').innerHTML=(HEM?SINH:SINT[D.lv]).map(([a,m,o])=>`<div class="bar" style="grid-template-columns:5.5em minmax(0,1fr) auto"><span>${a}</span><u><i style="width:${o/m*100}%"></i></u><b>${n(o)} / ${n(m)}</b></div>`).join('')+'<p class="s" style="margin-top:6px">Solda hesabın dediği ihtimal, sağda gerçekten açık kalan / bakılan.</p>'}
+
+// ---- Kadrolar
+let lim=40;
+const fold=s=>s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>'cgiosu'['çğıöşü'.indexOf(c)]);
+// il ve adda geçmiyorsa ilçe
+const yerT=h=>h.il+(h.ilce&&!fold(h.ad).includes(fold(h.ilce))?', '+h.ilce:'');
+const delta=h=>h.ok==null?'geçen alımda yoktu':h.k===h.ok?'geçen alımla aynı':`geçen alım ${n(h.ok)}`;
+const pctS=p=>p<.01?'<%1':pct(p);
+function rowH(h){const p=al(h),[c,w]=tag(p),on=S.list.includes(h.id);return`<button class="ho" data-h="${h.id}"><span><b>${esc(kis(h))}</b><small>${esc(yerT(h))} · son sıra ~${bin(h.son)}</small><span class="pr"><span class="pill ${c}">${w} · ${pct(p)}</span>${h.hz?`<span class="hz">Hizmet <b>${n(h.hz)}</b></span>`:''}${on?'<span class="st">Listende</span>':''}</span>${gl(h)}</span><span class="k"><span class="num">${n(h.k)}</span><small>${delta(h)}</small></span></button>`}
+function drawKadro(){const q=fold($('q').value.trim()),il=$('il').value,tu=$('tur').value,so=$('sort').value;
+ let L=K.filter(h=>(!il||h.il===il)&&(!tu||h.tur===tu)&&q.split(/\s+/).every(w=>h.ara.includes(w)));
+ const f={k:(a,b)=>b.k-a.k,p:(a,b)=>al(b)-al(a)||b.k-a.k,r:(a,b)=>b.son-a.son||b.k-a.k,d:(a,b)=>(b.k-(b.ok??0))-(a.k-(a.ok??0)),h:(a,b)=>b.hz-a.hz||al(b)-al(a)}[so];L.sort(f);
+ const s=L.reduce((a,b)=>a+b.k,0);$('cnt').textContent=`${n(L.length)} kurum, ${n(s)} kadro`;
+ $('hos').innerHTML=L.slice(0,lim).map(rowH).join('')||'<p style="padding:20px 0">Bu aramaya uyan kurum yok.</p>';$('more').hidden=L.length<=lim}
+['q','il','tur','sort'].forEach(i=>$(i).addEventListener('input',()=>{lim=40;drawKadro()}));
+$('more').addEventListener('click',()=>{lim+=40;drawKadro()});
+
+// ---- ortak satır: hastane adına dokununca ayrıntı ve rehber açılır, yandaki düğme listeye ekler
+const gl=h=>{const f=lf(h);return''};
+const addRow=(h,sub)=>{const on=S.list.includes(h.id);return`<div class="add"><button class="t" data-h="${h.id}"><b>${esc(kis(h))}</b><small>${sub}</small>${gl(h)}</button><button class="ib ${on?'on':''}" data-add="${h.id}" aria-label="${esc(h.ad)} ${on?'listeden çıkar':'listeye ekle'}" ${!on&&S.list.length>=LIM?'disabled':''}>${svg(on?'ok':'plus')}</button></div>`};
+const addClick=(box,id)=>{toggle(id);box.querySelector(`[data-add="${id}"]`)?.focus({preventScroll:true})};
+
+// ---- ayrıntı
+const payT=il=>{const a=D.pay[il]||[0,0],b=isum(il)/TOT*100,f=x=>x?'%'+tr(x,1):'kadro yok';return`${il} kadro payı: bu alımda %${tr(b,1)}, 2025/5'te ${f(a[1])}, 2025/4'te ${f(a[0])}.`};
+function openH(id){const h=BY.get(id);if(!h)return;const p=al(h),[c,w]=tag(p),on=S.list.includes(id),pd=x=>'%'+Math.round(x*100);
+ $('dT').textContent=h.ad;$('dS').textContent=`${yerT(h)} · ÖSYM kodu ${h.kod}`;
+ const H=[...h.hist].reverse(),me=dolu(rk());
+ const gec=H.length?`<table class="ht"><thead><tr><th>Alım</th><th>Kadro</th><th>Son puan</th><th>Dolu kadro</th></tr></thead><tbody>${H.map(([a,k,q,x])=>`<tr><td>${SH[a]}</td><td>${n(k)}</td><td>${tr(q)}</td><td>%${x}</td></tr>`).join('')}</tbody></table><p class="s" style="margin-top:8px">Dolu kadro: kurum kapandığında o alımda branşın bütün kadrolarının ne kadarı dolmuştu. Sıra sana geldiğinde yaklaşık ${pd(me)} dolmuş olacak; bundan geç kapanan yere yerleşebilirsin.</p>`:'<p class="s" style="margin-top:6px">Bu kurum son beş alımda bu branşa kadro açmadı. Tahmin, ildeki ve ülkedeki benzer kurumlardan; belirsizliği yüksek.</p>';
+ $('dB').innerHTML=`<div class="cmp"><div><small>Tek başına yazsan</small><dl><div><dt>Yerleşme ihtimalin</dt><dd>${pct(p)}</dd></div><div><dt>Değerlendirme</dt><dd style="font-size:18px">${w}</dd></div></dl></div><div><small>Bu alım, KPSS-2026/3</small><dl><div><dt>Kadro</dt><dd>${n(h.k)}</dd></div><div><dt>Tahmini son sıra</dt><dd>~${bin(h.son)}</dd></div><div><dt>Senin sıran</dt><dd>${S.rank?n(S.rank):'yazılmadı'}</dd></div></dl></div></div>
+ ${h.nt?`<p class="pan" style="margin-top:14px;padding:12px 14px"><b>Kılavuz notu.</b> ${esc(h.nt)}</p>`:''}
+ <p style="margin-top:16px">Son sıra 10'da 8 ihtimalle ~${bin(h.ra)} ile ~${bin(h.rb)} arasında olur. ${esc(payT(h.il))} Payı büyüyen ildeki kurumlar daha geç kapanır.${h.k<=5?' Kadrosu çok az, son sırası her yıl çok oynar.':''}</p>
+ ${hzBlock(h)}
+ <h3 style="margin-top:18px">Geçmiş alımlar</h3>${gec}
+ ${lifeBlock(h)}
+ <button class="b ${on?'g':'p'} full" id="dA" style="margin-top:18px">${on?'Listeden çıkar':S.list.length>=LIM?'Listen dolu (30)':'Listeye ekle'}</button>`;
+ $('dA').disabled=!on&&S.list.length>=LIM;$('dA').onclick=()=>{toggle(id);$('dlg').close()};
+ const d=$('dlg');if(!d.open){d.showModal();document.documentElement.classList.add('lock')}}
+$('dX').addEventListener('click',()=>$('dlg').close());
+$('dlg').addEventListener('close',()=>document.documentElement.classList.remove('lock'));
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)openH(b.dataset.h)});
+
+// ---- liste
+let old=null,tt=0;
+function toast(t,undo){const e=$('toast');e.firstElementChild.textContent=t;e.lastElementChild.hidden=!undo;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,6000)}
+$('toast').lastElementChild.addEventListener('click',()=>{if(old){S.list=old;old=null;save();drawAll()}$('toast').hidden=true});
+function toggle(id){const i=S.list.indexOf(id);if(i>=0)S.list.splice(i,1);else if(S.list.length<LIM)S.list.push(id);else return toast('30 tercihin doldu. Eklemek için birini çıkar.');save();drawAll()}
+// listenin sonundaki sonuç: atanma ihtimali, en olası yer, ilk 5 yer ve iller
+function drawSon(L,c){const e=$('son');e.hidden=!L.length;if(!L.length)return;const r=sonuc(L,c),mx=r.Y[0].p||1,ilk=r.Y.filter(x=>x.p>=.01).slice(0,5),kal=c.tot-ilk.reduce((a,x)=>a+x.p,0);
+ e.innerHTML=`<h2>Bu listeyle sonucun</h2><div class="sy"><span class="ring" style="--p:${c.tot*100}"><span class="num">${pct(c.tot)}</span></span><span><b>atanma ihtimalin</b><small>${L.length}/30 tercih dolu${L.length<LIM?', boş yer var':''} · açıkta kalma ${pct(1-c.tot)}</small></span></div><p style="margin-top:14px">${esc(nereye(r))}</p>${ilk.length?`<h4>En olası yerler</h4>${ilk.map(x=>`<div class="bar"><span>${x.i+1}. ${esc(kis(x.h))}</span><u><i style="width:${x.p/mx*100}%"></i></u><b>${pct(x.p)}</b></div>`).join('')}${kal>=.01?`<p class="s" style="margin-top:4px">Kalan tercihlerin toplamı ${pct(kal)}.</p>`:''}`:''}<p class="s" style="margin-top:10px">İllere göre: ${r.I.filter(x=>x[1]>=.01).slice(0,5).map(([i,p])=>esc(i)+' '+pct(p)).join(', ')||'hepsi %1 altı'}. Bunlar tahmindir, kesin sonucu ÖSYM açıklar.</p>`}
+function drawRobot(){if(!D)return;const L=S.list.map(k=>BY.get(k)),c=chance(L),mi=mid(L);
+ if(!L.length)$('res').innerHTML=`<span class="ring" style="--p:0"><span class="num">—</span></span><div><b>Listen boş</b><p>Aşağıdaki Öneri düğmesiyle doldur ya da kurum arayıp ekle.</p></div>`;
+ else{const bi=c.pl.indexOf(Math.max(...c.pl)),h=L[bi];
+  $('res').innerHTML=`<span class="ring" style="--p:${c.tot*100}"><span class="num">${pct(c.tot)}</span></span><div><b>Bu listeyle atanma ihtimalin</b><p>${mi>=0||c.tot>=.3?`En olası yer ${esc(kis(h))}, ${bi+1}. tercih, ${pct(c.pl[bi])}.`:rk()>SON?'Bütün kurumlar senin sırandan önce kapanıyor görünüyor.':'Listendeki yerlere sıran zor yetiyor, daha geç kapanan yerler ekle.'}</p></div>`}
+ $('say').textContent=L.length?`${L.length}/30`:'';$('duz').hidden=$('lsA').hidden=!L.length;
+ $('lr').textContent=L.length?'Yüzde, o tercihe yerleşme ihtimalin. Dokun, ayrıntısı açılsın.':'';
+ $('list').innerHTML=L.map((h,i)=>{const p=c.pl[i],a=al(h);return`<div class="li"><span class="no">${i+1}</span><button class="t" data-h="${h.id}"><b>${esc(kis(h))}</b><small>${esc(yerT(h))} · ${n(h.k)} kadro${h.hz?` · hizmet ${n(h.hz)}`:''}<span class="kd"> · kod ${esc(h.kod)}</span></small><small class="dt">Bu tercihe yerleşme ${pct(p)} · tek başına ${pct(a)} · son sıra ~${bin(h.son)}</small>${S.ek.includes(h.id)?'<span class="tm">Tamamlama</span>':''}${gl(h)}</button><span class="pp"><b class="pill ${p>=.15?'y':p>=.03?'m':'x'}">${pct(p)}</b></span><span class="ac"><button class="ib" data-mv="${i}" data-d="-1" aria-label="${esc(h.ad)} yukarı" ${i?'':'disabled'}>${svg('up')}</button><button class="ib" data-mv="${i}" data-d="1" aria-label="${esc(h.ad)} aşağı" ${i<L.length-1?'':'disabled'}>${svg('down')}</button><button class="ib" data-rm="${i}" aria-label="${esc(h.ad)} sil">${svg('x')}</button></span></div>`}).join('')||'<p class="s" style="padding:14px 0 4px">Listen boş. Öneri düğmesine dokun ya da kurum ara.</p>';
+ drawSon(L,c);drawAi();drawAdd();drawEla();drawMap();drawLife()}
+// Düzenle: satırlarda sıralama ve silme düğmeleri, ÖSYM kodu ve son sıra görünür
+$('duz').addEventListener('click',()=>{const a=$('list').classList.toggle('duz');$('duz').textContent=a?'Bitti':'Düzenle';$('duz').setAttribute('aria-pressed',a)});
+$('list').addEventListener('click',e=>{const m=e.target.closest('[data-mv]'),r=e.target.closest('[data-rm]');
+ if(m){const i=+m.dataset.mv,j=i+ +m.dataset.d;[S.list[i],S.list[j]]=[S.list[j],S.list[i]];save();drawAll();const nb=document.querySelector(`[data-mv="${j}"][data-d="${m.dataset.d}"]`)||document.querySelector(`[data-mv="${j}"]`);nb?.focus()}
+ if(r){old=[...S.list];const h=BY.get(S.list[+r.dataset.rm]);S.list.splice(+r.dataset.rm,1);save();drawAll();toast(h.ad+' çıkarıldı.',true)}});
+$('clr').addEventListener('click',()=>{old=[...S.list];S.list=[];save();drawAll();toast('Liste temizlendi.',true)});
+function drawAdd(){const q=fold($('aq').value.trim());if(!q){$('ares').innerHTML='';return}
+ const L=K.filter(h=>q.split(/\s+/).every(w=>h.ara.includes(w))).sort((a,b)=>b.k-a.k||al(b)-al(a)).slice(0,12);
+ $('ares').innerHTML=L.map(h=>{const p=al(h),[c]=tag(p);return addRow(h,`${esc(yerT(h))} · ${n(h.k)} kadro · <span class="${c}">${pct(p)}</span>`)}).join('')||'<p class="s" style="padding:14px 0">Bulunamadı.</p>'}
+$('aq').addEventListener('input',drawAdd);
+$('ares').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(b)addClick($('ares'),b.dataset.add)});
+
+// ---- yaşadığın il ve yakını: il merkezleri arası kuş uçuşu km
+let elaKm=250;
+const isum=il=>ILK.get(il)||0,TUMIL=Object.keys(ORT.co).sort((a,b)=>a.localeCompare(b,'tr'));
+const yakin=()=>TUMIL.map(il=>[il,elKm(il)]).sort((a,b)=>a[1]-b[1]).filter(x=>x[1]<=elaKm);
+const elaIl=()=>yakin().filter(([il])=>isum(il)>0);
+function drawEla(){if($('elaP').hidden)return;const L=elaIl(),none=yakin().filter(([il])=>!isum(il)).map(x=>x[0]),tot=L.reduce((a,[il])=>a+isum(il),0);
+ $('elaP').innerHTML=`<h3>${esc(depo.ev)} ve yakını</h3><p class="s" style="margin-top:4px">${isum(depo.ev)?`${esc(depo.ev)} ilinde bu branşa ${n(isum(depo.ev))} kadro var.`:`${esc(depo.ev)} ilinde bu alımda bu branşa kadro yok.`} İller, il merkezleri arasındaki kuş uçuşu uzaklığa göre. Kuruma dokununca ayrıntısı açılır, + listeye ekler.</p>
+ <div class="row2" style="margin-top:12px"><select class="fd" id="elaEv" aria-label="Yaşadığın il">${TUMIL.map(i=>`<option ${i===depo.ev?'selected':''}>${esc(i)}</option>`).join('')}</select><select class="fd" id="elaKm" aria-label="En fazla uzaklık">${[0,100,150,200,250,300,400].map(k=>`<option value="${k}" ${k===elaKm?'selected':''}>${k?k+" km'ye kadar":'Yalnız bu il'}</option>`).join('')}</select></div>
+ <p style="margin-top:14px"><b class="num" style="font-size:26px">${n(tot)}</b> <span class="s">kadro, ${L.length} il</span></p>`+
+ L.map(([il,d])=>{const H=K.filter(h=>h.il===il).sort((a,b)=>al(b)-al(a)||b.k-a.k),bp=al(H[0]),[bc]=tag(bp),inL=H.filter(h=>S.list.includes(h.id)).length;
+  return`<details class="d" data-il="${esc(il)}" ${elaOpen.has(il)?'open':''}><summary><span><b>${esc(il)}</b> <small>· ${d?d+' km':'yaşadığın il'} · en iyi <span class="${bc}">${pct(bp)}</span>${inL?` · ${inL} listende`:''}</small></span><span style="display:flex;align-items:center;gap:8px"><b class="num" style="font-size:20px">${n(isum(il))}</b><svg class="i"><use href="#i-go"/></svg></span></summary><div style="padding-top:0">`+(elaOpen.has(il)?ilList(H):'')+'</div></details>'}).join('')+
+ (none.length?`<p class="s" style="margin-top:14px">Bu mesafede kadro açmayan iller: ${esc(none.join(', '))}.</p>`:'')+
+ `<button class="b c full" id="elaS" style="margin-top:18px" ${L.length?'':'disabled'}>Bu illerle öneri listesi kur</button>`}
+// bir ilin kurumları; uzun illerde ilk 60 satır
+const ilList=H=>H.slice(0,60).map(h=>{const p=al(h),[c,w]=tag(p);return addRow(h,`${n(h.k)} kadro · <span class="${c}">${w} ${pct(p)}</span> · son sıra ~${bin(h.son)}`)}).join('')+(H.length>60?`<p class="s" style="padding:12px 0">İlk 60 kurum gösteriliyor, kalanı Kadrolar sekmesinde.</p>`:'');
+const elaOpen=new Set();
+$('elaO').addEventListener('click',()=>{const o=$('elaP').hidden;$('elaP').hidden=!o;$('elaO').setAttribute('aria-expanded',o);drawEla()});
+$('elaP').addEventListener('toggle',e=>{const d=e.target.closest?.('details[data-il]');if(!d)return;const il=d.dataset.il;if(d.open){elaOpen.add(il);if(!d.lastElementChild.innerHTML)d.lastElementChild.innerHTML=ilList(K.filter(h=>h.il===il).sort((a,b)=>al(b)-al(a)||b.k-a.k))}else elaOpen.delete(il)},true);
+$('elaP').addEventListener('change',e=>{if(e.target.id==='elaKm'){elaKm=+e.target.value;drawEla()}if(e.target.id==='elaEv'){depo.ev=e.target.value;mapSel=depo.ev;save();aiChips();drawEla();drawMap()}});
+$('elaP').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(b)return addClick($('elaP'),b.dataset.add);
+ if(e.target.closest('#elaS')){S.iller=elaIl().map(x=>x[0]);save();drawSug();$('elaP').hidden=true;$('elaO').setAttribute('aria-expanded','false');$('sugP').hidden=false;$('sugO').setAttribute('aria-expanded','true');$('sugP').scrollIntoView({behavior:'smooth',block:'center'})}});
+
+// ---- Türkiye haritası
+const MAP={"w":1000,"h":422,"p":{"Adana":"M556 281L556 287L558 292L555 299L547 300L541 304L533 319L533 326L534 329L531 334L539 331L541 332L542 335L541 341L536 346L535 349L536 351L531 356L528 358L522 358L518 361L518 363L516 362L517 364L520 361L521 360L521 362L521 361L521 362L525 362L521 365L519 369L517 372L509 370L505 374L504 371L505 369L501 366L501 367L500 364L496 363L496 364L504 372L487 362L483 361L484 359L489 358L491 353L490 345L487 340L483 337L476 317L476 311L480 307L478 297L480 295L488 296L491 294L498 287L498 281L500 279L511 281L519 279L523 272L540 263L548 248L555 244L559 244L561 246L565 254L561 259Z","Adıyaman":"M678 269L688 269L696 268L701 263L704 264L706 263L709 264L707 272L699 276L695 281L693 292L687 296L687 300L676 304L668 310L661 310L652 315L647 314L643 309L633 306L624 308L613 301L613 296L622 287L630 287L631 285L635 283L642 285L653 281L651 270L664 262L672 260L677 262L673 267Z","Afyonkarahisar":"M297 197L298 200L302 203L315 202L315 212L309 227L310 230L314 233L292 247L289 246L285 241L283 241L268 256L253 263L240 275L236 282L237 286L231 291L224 290L218 292L217 288L209 285L209 276L222 269L227 264L228 261L222 248L213 245L214 242L221 228L232 220L240 203L246 200L250 195L253 196L254 200L260 203L266 200L268 197L272 194L278 198L286 194L291 189L294 190Z","Ağrı":"M925 146L925 155L928 157L932 153L937 153L943 155L956 162L965 162L972 163L982 162L982 166L979 171L980 175L979 181L972 184L968 181L964 183L964 182L960 181L959 184L942 184L938 188L935 189L930 186L927 182L920 181L914 186L908 188L913 193L912 199L891 206L890 198L887 192L879 183L876 177L879 170L879 159L877 157L867 154L865 151L867 149L873 150L882 145L885 147L889 147L910 141L924 144Z","Aksaray":"M446 219L449 222L446 230L449 234L453 244L455 246L454 256L455 259L455 265L452 267L449 272L445 271L441 275L423 279L408 280L404 279L395 261L403 238L407 233L418 228L426 228L431 223L432 220L429 212L431 208L439 215L444 216Z","Amasya":"M524 82L537 83L542 85L549 81L550 76L559 77L559 80L563 83L561 86L564 94L562 99L556 106L550 111L545 111L537 108L531 108L524 119L517 123L514 129L506 128L504 126L505 117L510 110L511 103L509 100L500 97L495 96L491 93L488 85L489 84L492 68L512 73Z","Ankara":"M392 114L394 118L397 119L400 119L402 115L404 115L421 123L417 128L413 138L415 147L401 158L398 177L395 183L398 186L402 187L403 190L402 193L404 198L410 191L414 197L432 206L429 212L432 221L431 223L426 228L418 228L407 233L402 222L402 206L392 190L389 194L386 194L384 198L381 200L374 198L367 206L359 205L355 209L346 204L337 206L335 206L324 197L330 193L331 183L330 175L323 159L323 157L325 154L323 150L320 149L315 142L311 140L287 138L275 140L272 132L276 126L281 123L280 116L281 113L292 118L308 121L315 118L325 118L338 113L350 113L355 106L353 98L357 94L365 94L380 101Z","Antalya":"M302 320L316 321L322 323L343 343L346 353L353 355L355 359L354 365L357 372L365 380L364 384L364 391L361 402L358 404L356 403L346 394L339 382L332 374L330 374L329 373L319 369L317 367L313 367L308 362L298 359L296 356L279 352L266 353L263 350L259 353L256 356L255 366L257 370L251 383L254 387L251 389L252 391L247 396L247 391L245 392L241 389L237 389L234 390L234 392L232 393L229 392L225 395L222 394L220 397L217 397L215 400L212 399L210 401L209 400L207 398L208 397L204 397L207 396L197 396L198 395L195 395L196 392L194 392L192 394L187 390L190 388L191 380L204 369L206 358L210 348L213 347L216 343L218 335L222 330L243 322L245 323L247 326L249 328L268 328L272 318L275 318L278 320L291 314L295 314L298 318Z","Ardahan":"M892 35L896 35L894 40L894 41L897 42L899 40L906 49L915 54L911 57L914 57L916 62L919 62L918 68L916 72L913 74L900 79L896 93L884 98L881 98L872 85L869 75L873 68L881 62L883 59L877 45L879 45L879 42L882 40L884 35L889 34Z","Artvin":"M831 40L834 42L837 41L837 42L843 45L850 39L855 41L862 40L863 41L873 43L877 45L883 59L881 62L873 68L869 75L857 77L853 79L847 98L843 100L837 97L834 97L822 104L819 102L818 98L821 91L820 89L810 89L806 87L822 68L816 64L811 54L814 51L821 48L829 39Z","Aydın":"M164 273L167 277L162 286L166 291L168 296L160 302L154 302L152 303L151 306L153 311L146 309L137 303L133 305L130 311L116 312L106 309L96 304L93 309L91 315L89 316L88 318L87 317L87 320L85 319L83 320L80 319L82 315L82 311L81 310L79 311L80 308L79 310L80 306L78 307L78 303L79 306L81 303L70 298L71 296L75 297L82 294L84 290L82 286L83 283L93 281L97 277L110 277L118 276L119 274L135 274L152 268L158 268L159 270Z","Balıkesir":"M50 182L52 182L50 184L54 186L50 187ZM102 107L104 108L103 110L104 111L100 110ZM109 106L111 107L115 107L123 109L122 112L116 115L119 118L133 115L129 120L129 136L133 139L138 150L149 157L157 158L163 167L171 168L172 169L168 184L163 189L156 193L156 197L153 196L130 206L128 204L125 197L122 194L116 193L116 190L117 186L116 184L105 185L97 181L91 183L79 180L67 191L58 197L56 195L55 191L49 190L50 188L51 187L52 188L50 189L52 190L52 188L54 186L60 182L59 179L62 179L62 176L66 176L67 171L66 169L63 169L61 171L52 171L53 162L56 160L62 161L69 156L74 154L78 154L83 157L92 153L95 145L93 142L96 133L94 128L100 123L100 120L109 121L116 116L113 115L111 116L109 111L105 110L105 108ZM97 105L98 106L95 110L95 108ZM103 96L108 99L101 103L97 101L97 98Z","Bartın":"M366 18L374 34L379 37L373 40L372 39L367 43L363 50L353 57L349 58L346 54L332 37L332 36L338 33L345 26L348 26L350 24L352 25L356 20L361 19Z","Batman":"M831 239L833 242L834 247L835 262L832 273L825 274L825 277L821 281L827 285L838 285L837 291L839 293L844 291L846 293L836 297L830 304L823 305L810 305L803 294L806 289L803 287L802 285L806 281L811 268L812 249L814 246L822 244L822 240Z","Bayburt":"M774 106L777 121L781 125L789 126L789 128L788 131L773 140L754 137L742 141L737 146L732 143L732 140L738 131L740 119L747 117L753 107L759 108Z","Bilecik":"M233 117L242 114L250 115L259 119L264 130L256 131L253 141L250 145L245 146L239 151L233 150L229 152L226 157L226 160L228 162L224 163L212 159L209 148L214 148L215 144L212 141L210 137L212 129L217 122L216 114L218 110L223 106L225 110Z","Bingöl":"M797 174L802 177L807 178L811 185L809 189L811 197L814 201L814 206L808 215L814 227L795 236L775 234L771 243L763 244L763 239L760 235L760 232L763 227L766 227L768 221L766 218L765 217L763 212L763 206L769 198L768 195L766 193L748 202L751 190L753 187L758 189L768 183L765 180L775 175L776 172L783 174L793 170Z","Bitlis":"M911 213L915 217L914 222L907 227L899 240L888 247L891 257L890 262L894 264L893 267L896 271L891 275L872 266L863 261L857 262L854 267L851 265L848 266L835 262L835 252L833 242L831 239L827 239L832 235L845 236L849 234L855 229L852 221L859 220L859 217L868 213L892 212L891 206L906 202L905 209Z","Bolu":"M326 73L345 74L345 78L357 83L359 87L358 92L353 98L355 106L351 113L338 113L325 118L315 118L308 121L292 118L281 113L280 116L281 123L276 126L272 132L264 130L259 121L260 115L257 111L261 107L274 105L276 103L276 96L280 97L288 96L292 98L297 97L301 94L301 87L303 83L310 82L314 80L318 75L317 71Z","Burdur":"M254 295L260 296L263 297L266 307L274 316L274 318L272 319L268 328L249 328L247 326L245 322L241 322L229 327L220 332L217 342L212 348L210 348L207 343L202 341L195 346L195 333L204 315L204 313L202 312L201 303L219 291L226 290L228 294L230 295L243 286Z","Bursa":"M222 104L223 106L219 108L216 113L216 118L217 122L212 129L210 137L212 141L215 144L215 147L206 149L198 146L195 147L188 162L186 171L179 172L174 170L169 167L164 167L157 158L149 157L138 150L133 139L128 134L129 120L133 115L148 115L147 117L149 115L156 117L163 115L173 117L177 117L178 113L182 113L179 109L175 108L176 104L188 104L193 102L198 104L203 104L215 100L222 103Z","Çanakkale":"M20 152L22 155L21 156L15 152ZM15 125L16 127L16 131L18 130L17 133L4 135L0 133L0 131L6 127ZM85 109L87 114L86 114L86 116L95 121L100 120L100 123L94 128L96 133L93 142L95 145L92 153L83 157L78 154L74 154L69 156L62 161L55 160L52 164L52 171L41 173L37 176L31 176L30 177L24 178L21 176L26 164L25 158L26 154L25 152L27 142L28 141L32 141L35 139L37 135L39 133L39 128L45 127L47 123L49 122L57 114L71 115L74 112L78 111L80 112ZM72 91L71 102L69 104L54 111L54 113L51 114L48 120L40 127L36 128L37 132L29 138L26 138L32 127L32 124L29 120L41 112L50 107L54 107L56 104L58 105L61 102L60 98L57 95L58 91L62 91L69 87L71 88Z","Çankırı":"M424 77L426 80L437 84L438 88L437 96L443 112L440 119L433 124L420 123L404 115L402 115L400 119L397 119L394 118L392 112L381 101L365 94L357 94L359 88L358 85L361 81L367 77L384 73L387 68L392 69L404 77L426 68L428 71L424 74Z","Çorum":"M478 61L479 61L481 57L484 61L486 69L492 68L489 84L488 85L492 95L505 98L509 100L511 103L510 110L505 117L504 126L496 127L496 135L490 139L483 138L476 142L455 142L452 145L438 148L438 144L445 139L440 133L439 126L433 124L440 119L443 114L437 96L438 88L437 84L449 79L449 76L446 72L450 63L457 54Z","Denizli":"M219 247L222 248L228 260L227 264L222 269L209 276L209 285L217 288L218 292L201 303L202 312L204 313L204 315L195 330L194 338L191 340L191 346L188 351L184 350L178 343L176 333L170 329L163 326L161 319L154 316L154 311L151 304L153 302L160 302L168 296L166 291L162 286L167 276L159 270L163 266L164 261L170 258L186 262L196 258L204 263L210 247L213 245Z","Diyarbakır":"M821 236L820 239L823 243L813 247L811 253L811 268L806 281L802 285L803 287L806 289L805 291L803 293L790 295L779 290L776 293L775 299L770 299L762 305L753 303L749 305L742 305L741 293L739 290L735 287L730 286L717 276L709 276L705 274L708 270L708 264L706 263L704 264L701 263L703 257L702 253L710 251L716 253L725 251L734 251L738 247L741 242L751 244L771 244L775 234L795 236L814 227L819 232Z","Düzce":"M296 65L301 70L317 71L318 75L317 78L310 82L303 83L301 87L301 94L297 97L292 98L288 96L280 97L276 96L278 93L273 89L272 86L273 81L279 77L280 74L277 69L290 68Z","Edirne":"M68 9L69 13L67 25L65 29L70 32L70 37L63 48L66 61L64 65L58 67L56 70L58 74L56 81L55 87L58 91L57 95L59 97L49 99L45 102L42 100L39 101L24 102L21 99L19 92L24 91L26 87L29 85L28 84L29 81L30 81L31 79L33 81L33 79L36 77L34 75L36 72L34 70L34 66L35 57L39 57L45 51L48 52L51 50L49 33L37 26L35 23L37 18L46 18L48 15L47 12L50 9L57 10L58 9L61 9L68 7Z","Elazığ":"M766 201L763 205L763 212L768 222L766 227L763 227L760 233L763 238L763 244L741 242L738 247L734 251L725 251L716 253L710 251L694 255L686 248L679 248L666 244L662 237L668 226L676 225L676 217L674 210L675 208L679 208L683 206L684 209L684 215L686 217L698 216L721 225L738 219L742 212L741 205L744 203L749 202L767 193L769 198Z","Erzincan":"M762 148L774 148L776 152L775 155L777 158L784 162L780 170L780 173L776 172L755 171L747 174L742 172L736 174L730 179L728 179L726 176L721 176L712 175L704 177L686 187L685 190L692 192L691 193L684 196L681 201L683 206L679 208L676 203L662 199L664 194L664 181L662 172L663 163L667 156L671 155L672 153L671 152L663 152L663 148L667 143L681 144L683 143L684 138L692 137L702 140L716 149L720 150L735 147L742 141L754 137L763 139L761 145Z","Erzurum":"M869 75L872 85L882 100L880 112L879 114L860 122L859 124L863 130L871 133L878 139L882 145L873 150L867 149L865 151L867 154L878 158L879 170L877 176L869 178L863 181L862 183L864 187L856 194L844 198L838 197L834 194L827 186L820 183L811 185L807 178L802 177L795 171L793 171L783 174L780 173L780 170L784 162L777 158L775 155L776 152L774 148L762 148L761 146L763 139L773 140L787 131L789 128L789 126L779 123L777 121L774 105L791 97L806 87L810 89L820 89L821 91L818 98L819 102L822 104L834 97L844 100L847 98L853 79L857 77Z","Eskişehir":"M277 140L287 138L311 140L315 142L320 149L323 150L325 154L323 157L323 159L330 175L331 187L330 193L323 197L322 201L319 203L313 202L303 203L298 200L294 190L291 189L286 194L278 198L272 194L268 197L266 200L258 203L254 199L253 196L250 195L248 189L243 184L243 176L233 167L236 162L228 162L226 159L226 156L230 151L233 150L239 151L245 146L251 144L253 141L256 131L264 130L271 132L274 135L274 139Z","Gaziantep":"M639 308L643 310L646 313L643 313L640 316L636 322L635 326L637 339L644 348L644 354L639 357L625 361L618 366L614 357L604 352L602 345L599 342L592 342L590 343L587 349L580 353L580 356L574 353L572 353L562 346L567 335L577 324L586 318L588 319L590 327L592 328L601 320L622 316L624 314L624 308L632 306Z","Giresun":"M704 69L702 77L702 85L703 89L697 90L693 94L688 104L688 110L695 113L699 117L691 124L691 131L693 135L692 137L684 138L673 134L667 135L657 128L652 106L644 91L650 77L658 78L662 80L664 79L671 80L676 76L681 78L686 73L689 73L692 71L698 72Z","Gümüşhane":"M705 90L712 97L730 104L733 103L738 93L739 95L739 100L742 100L746 104L748 102L747 99L748 97L753 103L750 113L747 117L740 119L738 133L732 140L733 144L736 146L728 149L719 150L702 140L692 137L693 135L691 131L691 124L699 117L695 113L688 110L688 103L692 95L697 90L703 89Z","Hakkari":"M969 294L968 300L969 301L974 299L979 299L986 291L988 292L990 295L987 299L990 302L990 304L988 313L995 317L999 322L1000 324L997 328L998 333L990 330L983 336L975 339L976 341L973 345L971 344L967 336L969 332L972 331L971 327L969 324L964 322L958 321L951 327L939 327L930 325L927 320L927 308L930 294L945 294L951 296L955 294L960 295L967 291Z","Hatay":"M542 341L552 342L557 346L562 346L575 355L572 359L572 363L570 367L570 372L568 376L570 383L572 384L571 388L574 388L576 393L571 395L565 394L564 396L560 395L559 410L556 410L555 413L550 413L548 422L545 419L540 418L540 414L536 415L535 414L538 409L528 390L534 380L538 378L541 374L549 370L550 357L547 352L540 347L536 350L536 352L535 350L537 345Z","Iğdır":"M941 129L942 130L939 131L939 134L952 140L971 138L982 144L986 148L988 153L993 155L993 157L999 163L999 166L991 159L989 156L982 162L970 163L965 162L956 162L943 155L937 153L932 153L929 157L925 155L925 146L923 144L920 135L924 134L924 130L926 129L934 129L939 127Z","Isparta":"M302 285L302 290L296 313L278 320L274 318L273 314L266 307L263 297L252 295L248 291L245 287L243 287L230 295L226 292L235 288L237 285L236 282L240 275L253 263L268 256L284 241L291 247L292 251L310 268L310 271L303 274L301 278Z","İstanbul":"M187 58L205 63L206 62L219 65L220 68L208 74L200 72L197 76L196 80L191 84L188 84L176 76L174 74L179 66L178 65L179 62L183 59ZM132 38L136 41L155 51L172 57L180 58L180 60L176 64L178 66L176 71L173 73L171 70L171 71L173 74L165 77L162 75L154 77L153 73L150 75L143 71L134 69L128 70L125 64L126 60L130 58L132 50L134 41L131 39Z","İzmir":"M54 239L56 240L56 245L54 243ZM94 197L96 201L96 207L89 213L78 216L77 221L76 223L82 226L84 237L87 236L94 238L99 243L108 246L114 253L122 249L128 249L133 253L144 256L151 268L135 274L119 274L118 276L110 277L97 277L93 281L84 283L83 277L77 277L69 271L64 271L63 274L60 265L59 264L58 265L59 262L57 261L51 262L50 266L49 266L50 268L48 269L47 266L47 268L45 267L44 263L44 264L41 261L39 261L40 262L38 261L38 258L37 260L35 260L32 258L30 258L30 256L32 256L32 254L33 254L32 250L33 252L34 250L34 253L37 255L38 252L38 254L43 250L41 247L43 249L44 247L40 244L38 246L39 242L37 240L36 233L39 230L45 232L47 238L50 240L51 244L48 244L49 245L48 247L49 247L53 255L54 254L53 250L54 246L56 247L57 251L60 252L71 248L74 249L77 246L79 246L78 244L75 245L71 244L67 247L64 242L61 240L64 241L62 238L60 239L62 238L61 236L57 234L58 233L55 232L57 231L56 230L56 226L58 226L60 224L61 226L62 225L64 226L65 224L66 224L64 220L67 219L67 221L68 222L68 219L73 217L72 216L72 212L71 214L68 212L62 214L59 212L59 206L64 203L61 199L57 197L67 191L79 180L91 183L94 189Z","Kahramanmaraş":"M593 236L594 237L606 236L606 238L601 243L602 245L615 245L628 252L632 255L632 261L624 281L619 291L613 297L614 302L624 308L624 314L620 317L601 320L592 328L589 327L586 318L577 324L570 316L559 319L552 318L550 308L558 293L556 283L562 258L570 249L576 236L587 233Z","Karabük":"M381 39L385 46L378 55L378 60L387 68L384 73L367 77L358 85L356 83L345 78L345 74L335 73L336 66L341 61L346 58L353 57L362 51L365 49L367 43L372 39L373 40L379 37Z","Karaman":"M426 317L431 324L440 327L445 331L440 334L434 334L422 341L416 340L410 343L403 343L389 353L381 356L385 364L394 371L394 375L386 378L372 381L365 380L359 376L357 372L354 365L355 359L362 357L370 353L373 349L363 346L360 342L364 336L367 329L371 327L377 328L375 324L378 318L386 317L388 313L390 312L393 312L398 317L401 318L408 306L416 302L421 302Z","Kars":"M936 75L940 79L940 85L943 92L943 96L938 104L938 106L933 109L937 113L935 119L940 124L940 126L934 129L926 129L924 130L924 134L920 134L920 137L923 144L910 141L889 147L885 147L882 145L878 139L871 133L863 130L859 124L860 122L879 114L882 102L881 98L884 98L896 93L900 79L916 72L918 69L919 62L923 61L927 62L929 65L928 68L929 72Z","Kastamonu":"M400 6L418 8L437 8L447 10L449 25L461 26L466 29L464 34L459 38L460 54L457 54L455 56L446 72L449 76L449 79L437 84L429 81L424 77L424 74L428 71L426 68L406 77L403 77L394 70L387 68L382 63L379 61L378 56L385 46L380 38L374 34L366 18L378 16Z","Kayseri":"M536 195L543 200L555 200L559 198L563 200L571 197L580 197L586 200L588 205L577 236L566 254L564 253L560 245L555 244L547 249L540 263L523 272L519 279L510 281L501 278L503 273L503 264L502 261L499 258L493 258L490 257L487 247L483 247L482 245L483 239L488 238L491 234L491 225L485 222L487 208L491 206L500 208L512 202L512 196L522 195L529 188L533 190Z","Kilis":"M614 357L618 366L617 367L599 365L596 368L593 366L594 361L588 357L581 356L580 355L587 349L590 343L598 342L601 344L604 352Z","Kırıkkale":"M431 124L439 126L440 133L445 139L438 145L438 154L430 161L427 171L422 179L418 179L413 183L410 191L404 198L402 193L403 190L402 187L398 186L395 183L398 177L400 160L405 154L414 149L415 144L413 138L415 131L420 124L423 122Z","Kırklareli":"M83 0L87 1L91 8L96 10L98 14L99 11L106 9L112 11L113 11L112 8L114 7L117 9L123 8L125 15L122 14L120 16L124 25L127 29L127 31L130 35L115 41L108 41L105 43L103 51L97 59L94 59L89 53L83 51L65 52L63 50L64 47L70 36L70 32L65 29L67 25L68 20L69 5L73 1L81 3Z","Kırşehir":"M447 159L457 159L459 163L463 167L462 171L469 176L467 186L469 187L473 184L474 185L471 190L471 194L467 197L468 202L464 203L465 206L462 209L459 216L453 216L451 221L449 222L444 216L439 215L434 211L431 208L432 206L414 197L410 191L413 183L418 179L422 179L427 171L430 161L433 158L438 154Z","Kocaeli":"M240 60L244 61L246 63L241 73L245 78L246 83L241 86L242 91L238 99L227 102L221 102L214 100L204 104L196 104L197 96L201 92L200 93L203 95L216 92L223 93L223 91L215 92L212 90L206 89L192 91L191 87L187 87L189 85L188 85L196 80L197 76L200 72L208 74L220 69L219 65L234 65L238 63L238 62Z","Konya":"M395 194L402 206L402 222L407 233L402 240L398 252L395 259L395 262L402 275L404 279L408 280L424 278L439 275L443 275L452 285L458 296L458 299L455 311L460 316L462 320L445 331L440 327L431 324L426 317L421 302L416 302L407 307L401 317L398 317L393 312L389 312L386 317L380 317L377 319L375 324L377 328L371 327L366 329L366 333L360 343L363 346L373 349L370 353L362 357L355 359L352 354L346 353L343 343L322 323L316 321L302 320L298 318L295 314L302 290L300 278L303 274L310 271L311 268L292 251L291 248L314 233L310 230L309 227L315 212L315 202L318 203L322 202L323 197L324 197L336 206L346 204L355 209L359 205L367 206L374 198L381 200L384 198L386 194L389 194L392 190Z","Kütahya":"M203 149L209 148L212 159L224 163L236 162L233 167L243 176L243 184L248 189L249 196L246 200L240 203L231 221L222 227L221 228L219 218L210 216L190 223L186 226L176 227L176 218L172 208L168 203L158 200L156 197L156 193L163 189L168 184L172 169L179 172L186 171L188 162L195 148L198 146Z","Malatya":"M666 201L671 201L676 203L679 208L675 208L674 210L676 217L676 225L668 227L662 236L663 241L666 244L679 248L687 249L694 255L702 253L703 256L702 262L700 266L696 268L688 269L678 269L673 267L677 262L672 260L668 261L651 270L653 281L642 285L634 284L630 287L620 288L628 273L632 260L632 255L615 245L602 245L601 243L606 238L607 235L621 223L622 219L620 211L622 208L632 208L640 204L653 204L660 199Z","Manisa":"M105 185L116 184L117 186L116 190L116 193L122 194L125 197L128 204L130 205L154 196L159 201L166 203L170 205L173 211L176 220L176 227L168 233L166 237L166 249L165 252L170 258L164 261L163 266L159 269L151 268L144 256L133 253L128 249L122 249L114 253L108 246L99 243L94 238L87 236L84 237L82 226L76 223L78 216L89 213L96 207L94 189L91 183L97 181Z","Mardin":"M790 295L803 293L810 305L823 305L830 304L836 297L846 293L850 300L849 303L850 307L847 309L840 311L839 313L839 323L844 322L845 324L846 329L845 333L829 337L811 338L809 337L797 334L792 336L789 335L776 341L771 342L761 348L757 346L755 341L754 334L745 315L742 305L749 305L753 303L762 305L770 299L775 299L776 293L779 290Z","Mersin":"M483 334L484 338L487 340L490 345L491 354L489 358L484 359L482 361L479 357L475 355L469 356L464 358L457 365L449 371L444 379L441 380L439 382L439 389L437 390L435 389L433 394L432 390L428 389L425 391L425 394L419 398L419 401L416 397L414 398L412 401L407 399L403 401L401 399L398 401L390 401L387 405L385 403L380 403L372 409L366 407L360 403L363 395L365 380L374 381L386 378L394 375L394 371L385 364L381 356L389 353L400 344L403 343L410 343L415 340L421 341L426 339L434 334L442 333L451 328L460 322L461 319L466 319L472 316L476 316Z","Muğla":"M147 310L154 311L154 317L161 319L163 326L170 329L176 333L178 343L184 350L188 350L191 345L192 340L194 338L195 346L202 341L207 343L209 347L209 351L206 358L204 369L191 380L189 389L188 390L179 384L181 381L179 378L181 377L180 373L174 373L176 372L175 371L176 368L178 369L178 366L179 367L179 368L180 368L179 365L170 359L169 362L167 363L166 365L167 367L169 367L166 370L165 368L166 367L164 366L163 366L163 364L160 362L157 363L156 361L154 363L155 357L152 355L150 354L150 357L147 356L148 355L146 355L146 351L142 353L144 354L143 357L138 355L138 356L137 357L136 355L138 354L135 353L134 356L138 361L135 361L134 364L130 364L127 370L125 370L123 372L122 371L121 373L120 369L125 369L127 366L126 366L125 367L126 365L124 363L123 365L120 364L125 361L127 361L127 363L129 361L126 360L128 358L129 359L128 356L124 359L124 357L118 360L108 359L105 361L105 366L100 364L96 364L95 366L89 364L89 362L92 362L92 360L101 359L103 355L106 357L113 355L124 357L125 355L122 354L123 354L122 353L125 351L123 349L124 349L123 348L127 347L131 349L130 346L133 346L133 343L135 343L136 342L139 341L139 339L127 340L127 342L126 341L119 342L118 341L110 343L105 342L103 344L100 343L99 344L97 343L95 344L92 340L89 343L90 341L87 342L85 346L83 345L81 339L85 335L83 335L83 334L84 333L86 335L86 332L88 334L89 332L90 335L92 334L94 337L100 334L98 334L99 332L97 330L99 329L101 330L100 331L102 330L100 328L102 324L99 324L98 326L96 327L97 324L93 326L96 322L95 320L93 322L90 321L90 319L92 317L91 314L95 305L97 304L106 309L116 312L130 311L133 305L137 303Z","Muş":"M890 197L892 212L869 213L859 217L859 220L852 221L855 229L845 236L833 235L830 236L827 239L821 240L820 239L820 233L815 228L808 215L814 206L814 201L811 197L809 189L810 186L813 184L820 183L823 184L828 187L835 195L843 198L856 194L864 187L862 183L864 180L876 176L879 183L887 191Z","Nevşehir":"M479 184L483 186L482 193L487 199L489 206L487 208L485 222L491 225L491 234L488 238L483 240L483 249L481 251L476 252L470 248L463 250L459 249L453 244L449 234L446 229L449 222L451 221L451 217L453 216L459 216L462 209L465 206L464 203L468 202L467 197L471 194L471 190L474 185L473 184L469 187L467 186L469 176L476 180L476 182Z","Niğde":"M462 250L470 248L478 252L482 250L483 247L486 247L490 257L493 258L500 259L503 265L503 273L498 281L497 288L489 296L481 295L478 296L477 299L480 307L476 311L476 316L471 316L466 319L461 319L459 315L455 312L455 309L458 299L458 296L449 281L441 275L445 271L449 272L452 267L455 264L455 259L454 256L455 246Z","Ordu":"M600 64L607 64L607 66L612 67L619 73L623 71L627 65L628 67L632 66L632 70L633 72L636 73L637 75L650 77L644 91L650 100L652 107L645 114L638 115L635 118L630 119L628 118L623 104L616 104L608 99L607 97L601 94L595 95L590 94L588 92L584 91L575 87L575 85L586 79L591 71L599 67L599 64Z","Osmaniye":"M556 319L565 318L570 316L577 324L567 336L562 346L557 346L552 342L541 341L542 334L539 331L531 334L534 329L533 326L533 319L540 305L547 300L555 299L550 309L552 318Z","Rize":"M811 54L816 64L821 66L821 70L818 72L806 87L802 90L791 97L773 105L773 99L775 92L770 78L765 75L768 72L776 72L785 68L790 63L800 61L808 55Z","Sakarya":"M245 62L260 66L266 68L277 69L280 73L279 77L273 81L272 85L273 89L278 93L276 96L275 103L270 106L261 107L257 112L260 115L259 119L246 114L233 116L225 110L222 104L222 103L228 102L239 99L242 91L241 86L246 83L245 78L241 73L243 67L246 65Z","Samsun":"M573 49L584 51L591 55L593 57L593 62L599 64L599 67L591 71L586 79L575 85L576 82L573 81L563 83L559 80L559 77L551 75L550 76L548 82L542 85L537 83L523 82L512 73L492 68L486 69L484 61L481 57L484 54L493 49L499 57L504 57L507 56L511 50L509 43L513 31L521 31L537 25L542 28L545 32L546 43L552 50L558 53L557 54L559 57L566 57Z","Şanlıurfa":"M710 276L719 277L730 286L735 287L740 292L742 307L754 334L755 341L757 346L761 348L740 359L708 365L697 363L682 362L673 354L664 350L654 349L644 354L644 347L637 339L635 330L636 322L640 316L644 313L652 315L661 310L668 310L676 304L686 300L687 296L693 292L694 283L699 277L705 274Z","Siirt":"M873 267L890 275L896 271L902 272L906 280L904 288L892 287L888 284L884 284L878 287L869 296L860 297L851 296L845 291L839 293L837 291L838 285L827 285L821 281L825 277L825 274L832 273L835 262L848 266L851 265L854 267L857 262L863 261Z","Sinop":"M484 1L488 1L491 5L497 4L498 6L494 6L492 9L492 12L494 17L501 26L513 31L509 43L511 50L508 56L504 57L499 57L493 49L484 54L479 61L460 54L459 38L464 34L466 29L461 26L449 25L447 10L451 11L460 9L467 11L476 10L482 5Z","Şırnak":"M892 287L904 288L907 291L921 294L930 294L927 308L927 319L930 325L924 321L921 322L913 318L906 319L903 321L894 317L890 320L891 321L889 322L883 333L871 335L870 330L871 327L868 324L864 324L864 321L855 330L845 333L846 329L845 322L841 323L839 320L839 311L850 307L849 303L850 300L846 294L853 297L868 296L874 292L878 287L883 284L888 284Z","Sivas":"M655 119L656 128L660 131L667 135L673 134L684 138L683 143L681 144L667 143L663 151L664 153L671 152L672 153L671 155L667 156L663 163L662 172L664 181L664 196L662 199L658 200L653 204L640 204L632 208L622 208L620 211L622 219L621 223L608 235L594 237L587 233L577 236L588 205L585 199L580 197L571 197L563 200L559 198L555 200L542 200L537 196L533 190L529 188L543 175L547 163L546 162L546 158L543 156L542 151L537 148L538 145L545 145L551 143L562 145L571 142L575 139L576 135L576 132L580 126L590 129L595 126L600 129L614 131L616 125L621 123L622 114L625 111L628 118L632 119L638 115L645 114L652 107Z","Tekirdağ":"M130 35L131 36L132 37L131 39L134 41L130 58L126 60L125 64L128 70L123 72L120 77L115 77L109 73L96 76L93 85L88 90L86 94L79 99L71 102L72 91L71 88L68 88L63 91L58 91L56 87L56 81L58 74L56 72L56 69L58 67L64 65L66 61L64 51L67 52L83 51L89 53L94 59L97 59L103 51L105 43L108 41L115 41Z","Tokat":"M576 82L576 87L588 92L590 94L595 95L601 94L607 97L608 99L616 104L623 104L625 111L622 114L621 123L616 125L614 131L600 129L595 126L590 129L580 126L576 132L576 135L574 140L562 145L551 143L545 145L538 145L536 136L520 135L514 129L517 123L524 119L531 108L537 108L541 110L547 111L556 106L563 97L564 93L561 86L563 83L571 81Z","Trabzon":"M718 67L721 68L725 72L729 74L736 74L741 77L750 77L754 80L760 79L765 75L767 75L772 82L775 92L773 99L773 105L760 108L753 107L753 103L750 98L748 97L747 98L748 102L745 104L742 100L739 100L739 95L738 93L734 102L731 104L712 96L703 88L702 77L705 69L710 71Z","Tunceli":"M762 172L776 172L775 175L765 180L768 183L758 189L753 187L749 195L749 201L748 202L744 203L741 205L742 212L736 221L729 222L721 225L698 216L688 217L684 215L684 209L681 201L684 196L690 194L692 192L685 190L687 186L694 183L701 177L713 175L721 176L727 176L728 179L730 179L736 174L740 172L747 174L755 171Z","Uşak":"M221 223L220 232L213 245L209 247L204 263L196 258L186 262L179 261L170 258L165 252L166 250L166 240L168 233L175 227L186 226L190 223L209 216L219 218Z","Van":"M922 182L927 182L930 186L935 189L938 188L942 184L955 185L958 183L962 189L962 195L968 199L969 202L966 201L964 202L967 204L968 207L966 209L968 216L973 220L971 228L972 230L971 232L974 234L973 250L977 251L980 250L983 254L978 259L978 266L975 267L976 269L973 271L969 283L971 285L978 285L978 288L981 289L981 291L986 291L979 299L974 299L969 301L968 300L969 295L967 291L960 295L955 294L951 296L945 294L921 294L907 291L904 288L906 280L903 274L902 272L896 271L893 267L894 264L890 262L891 257L888 247L899 240L907 227L915 220L915 217L905 209L906 202L912 199L913 197L913 192L909 189L908 188L914 186L919 181Z","Yalova":"M195 94L197 95L196 104L193 102L188 104L176 104L175 108L176 109L173 111L163 107L163 104L170 101L174 98L189 97Z","Yozgat":"M505 127L507 128L514 129L520 135L536 136L538 145L537 148L542 151L543 156L546 158L546 162L547 163L543 175L531 186L525 193L522 195L512 196L512 202L500 208L489 206L487 199L482 193L483 186L476 182L476 180L463 172L463 167L459 163L457 159L453 158L447 159L438 154L438 148L449 146L455 142L477 142L482 138L490 139L496 135L496 127Z","Zonguldak":"M332 36L349 58L346 58L337 64L335 73L301 70L296 65L300 60L299 53L311 49L325 39Z"},"c":{"Adana":[518,312],"Adıyaman":[661,289],"Afyonkarahisar":[260,234],"Ağrı":[918,170],"Aksaray":[427,251],"Amasya":[525,95],"Ankara":[363,155],"Antalya":[274,356],"Ardahan":[892,66],"Artvin":[843,67],"Aydın":[123,292],"Balıkesir":[115,164],"Bartın":[355,37],"Batman":[821,276],"Bayburt":[760,125],"Bilecik":[232,134],"Bingöl":[785,205],"Bitlis":[873,239],"Bolu":[313,101],"Burdur":[231,314],"Bursa":[175,134],"Çanakkale":[60,142],"Çankırı":[405,95],"Çorum":[469,103],"Denizli":[188,293],"Diyarbakır":[766,266],"Düzce":[292,81],"Edirne":[49,58],"Elazığ":[718,230],"Erzincan":[712,164],"Erzurum":[829,138],"Eskişehir":[282,168],"Gaziantep":[609,337],"Giresun":[674,103],"Gümüşhane":[717,119],"Hakkari":[962,313],"Hatay":[553,380],"Iğdır":[955,148],"Isparta":[276,281],"İstanbul":[151,61],"İzmir":[86,243],"Kahramanmaraş":[591,281],"Karabük":[363,63],"Karaman":[393,340],"Kars":[908,110],"Kastamonu":[418,41],"Kayseri":[532,230],"Kilis":[599,356],"Kırıkkale":[419,156],"Kırklareli":[93,28],"Kırşehir":[444,187],"Kocaeli":[221,84],"Konya":[364,273],"Kütahya":[205,190],"Malatya":[650,241],"Manisa":[130,224],"Mardin":[795,318],"Mersin":[426,363],"Muğla":[146,341],"Muş":[846,208],"Nevşehir":[471,221],"Niğde":[473,279],"Ordu":[619,88],"Osmaniye":[552,325],"Rize":[793,79],"Sakarya":[254,92],"Samsun":[540,60],"Şanlıurfa":[701,326],"Siirt":[862,279],"Sinop":[481,32],"Şırnak":[884,309],"Sivas":[608,170],"Tekirdağ":[93,67],"Tokat":[571,117],"Trabzon":[738,88],"Tunceli":[722,196],"Uşak":[193,240],"Van":[938,244],"Yalova":[180,102],"Yozgat":[500,164],"Zonguldak":[322,57]}};let mapMode='k',mapSel=depo.ev,mapBuilt=false;
+const BINR=['#e9d8fc','#cba6f3','#a56be8','#7a3bd3','#4b1591'];
+// renk basamakları branşın büyüklüğüne göre
+const binler=()=>{const m=Math.max(...ILK.values()),b=m>=400?[1,10,50,150,400]:m>=100?[1,5,20,50,100]:m>=30?[1,3,8,15,30]:m>=10?[1,2,4,6,10]:[1,2,3,4,5];return b.map((v,i)=>[v,BINR[i],i===4?v+'+':b[i+1]-1===v?''+v:v+'–'+(b[i+1]-1)])};let BIN=[];
+const PB=[[.7,'#4b1591','%70+'],[.4,'#8f4fe0','%40–69'],[.15,'#e0449a','%15–39'],[.03,'#ff9fca','%3–14'],[0,'#ffe0ee','%3 altı']];
+const colK=k=>{let c=BIN[0][1];BIN.forEach(([v,x])=>{if(k>=v)c=x});return c};
+let bpC=new Map();
+const bestP=il=>bpC.get(il)??0;
+const colP=p=>PB.find(([v])=>p>=v)[1];
+const ILS=Object.keys(MAP.p).sort((a,b)=>a.localeCompare(b,'tr'));
+function drawMap(){if($('mapP').hidden)return;
+ if(!mapBuilt){$('mapP').innerHTML=`<h3>Türkiye haritası</h3><p class="s" style="margin-top:4px">Branşının KPSS-2026/3 kadroları il il. Bir ile dokun, kurumları altta açılsın; kuruma dokununca ayrıntısı açılır, + listeye ekler. Gri illerde bu branşa kadro yok.</p>
+ <div class="seg" id="mapM" role="group" aria-label="Harita rengi"><button data-m="k">Kadro sayısı</button><button data-m="p">Benim ihtimalim</button></div>
+ <div style="display:flex;justify-content:flex-end;margin-top:8px"><button class="b g" id="mapZ" style="min-height:40px" aria-pressed="false">Büyüt</button></div><div class="mapw" id="mapW"><svg id="trm" viewBox="0 0 ${MAP.w} ${MAP.h}" role="img" aria-label="Türkiye il haritası">${ILS.map(il=>`<path data-il="${esc(il)}" d="${MAP.p[il]}"><title>${esc(il)}</title></path>`).join('')}<g id="trl"></g></svg></div>
+ <div class="lg" id="mapLg"></div><p class="s" id="mapNote" style="margin-top:6px"></p>
+ <select class="fd" id="mapIl" style="margin-top:14px" aria-label="İl seç"></select><div id="mapI" style="margin-top:6px"></div>`;mapBuilt=true;mro.observe($('mapW'))}
+ BIN=binler();bpC=new Map();K.forEach(h=>{const p=al(h);if(p>(bpC.get(h.il)||0))bpC.set(h.il,p)});
+ press($('mapM'),b=>b.dataset.m===mapMode);
+ const g=$('trl'),svgE=$('trm');let sel=null;
+ svgE.querySelectorAll('path').forEach(p=>{const il=p.dataset.il,k=isum(il);p.setAttribute('fill',!k?'var(--nz)':mapMode==='k'?colK(k):colP(bestP(il)));p.classList.toggle('sel',il===mapSel);if(il===mapSel)sel=p});
+ if(sel)svgE.insertBefore(sel,g);
+ const sc=(svgE.clientWidth||700)/MAP.w,fs=Math.max(14,11.5/sc),few=sc<.6,ev=depo.ev,ec=MAP.c[ev];
+ // çakışan etiketleri atla: önce yaşanan il ve seçili il, sonra kadrosu büyük olan
+ const box=(x,y,t)=>{const w=t.length*fs*.58+fs*.3;return[x-w/2,y-fs*.75,x+w/2,y+fs*.35]},hit=(a,c)=>a[0]<c[2]&&c[0]<a[2]&&a[1]<c[3]&&c[1]<a[3];
+ const put=[box(ec[0],ec[1]-fs*.9,ev),[ec[0]-fs*.6,ec[1]-fs*.6,ec[0]+fs*.6,ec[1]+fs*.6]],T=[];
+ ILS.filter(il=>isum(il)>0).sort((a,c)=>(c===mapSel)-(a===mapSel)||isum(c)-isum(a)).forEach(il=>{if(few&&isum(il)<TOT*.006&&il!==mapSel)return;const[x,y0]=MAP.c[il],y=y0+fs*.35,t=mapMode==='k'?n(isum(il)):pctS(bestP(il)),bx=box(x,y,t);if(put.some(p=>hit(p,bx)))return;put.push(bx);T.push(`<text x="${x}" y="${y}" style="font-size:${fs}px;stroke-width:${fs*.28}px">${t}</text>`)});
+ g.innerHTML=T.join('')+`<circle class="el" cx="${ec[0]}" cy="${ec[1]}" r="${fs*.6}" style="stroke-width:${fs*.22}px"/><text x="${ec[0]}" y="${ec[1]-fs*.9}" style="font-size:${fs}px;stroke-width:${fs*.28}px">${esc(ev)}</text>`;
+ $('mapNote').textContent=few?'Telefonda yer darlığından bazı sayılar gizli. İle dokun ya da Büyüt.':'';
+ $('mapLg').innerHTML=(mapMode==='k'?BIN:PB).map(([,c,t])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')+`<span><i style="background:var(--nz)"></i>kadro yok</span><span><i style="border:3px solid var(--coral);border-radius:50%"></i>${esc(ev)}</span>`;
+ $('mapIl').innerHTML=ILS.map(il=>`<option value="${esc(il)}" ${il===mapSel?'selected':''}>${esc(il)} · ${isum(il)?n(isum(il))+' kadro':'kadro yok'}</option>`).join('');
+ const H=K.filter(h=>h.il===mapSel).sort((a,b)=>b.k-a.k),d=elKm(mapSel);
+ $('mapI').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:10px"><h3>${esc(mapSel)}</h3><b class="num" style="font-size:26px">${n(isum(mapSel))}</b></div><small>${H.length?`${H.length} kurum · en iyi ihtimal ${pct(bestP(mapSel))}`:'Bu ilde bu branşa kadro yok'}${d?` · ${esc(depo.ev)} iline ~${d} km`:''}</small>`+ilList(H)}
+const press=(box,f)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',f(b)));
+$('mapO').addEventListener('click',()=>{const o=$('mapP').hidden;$('mapP').hidden=!o;$('mapO').setAttribute('aria-expanded',o);drawMap()});
+$('mapP').addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a)return addClick($('mapP'),a.dataset.add);
+ const m=e.target.closest('[data-m]');if(m){mapMode=m.dataset.m;return drawMap()}
+ const p=e.target.closest('path[data-il]');if(p){mapSel=p.dataset.il;drawMap();$('mapI').scrollIntoView({behavior:'smooth',block:'nearest'})}});
+$('mapP').addEventListener('change',e=>{if(e.target.id==='mapIl'){mapSel=e.target.value;drawMap()}});
+document.addEventListener('click',e=>{if(e.target.id!=='mapZ')return;const z=$('mapW').classList.toggle('z');e.target.textContent=z?'Sığdır':'Büyüt';e.target.setAttribute('aria-pressed',z);drawMap();if(z){const w=$('mapW'),[x]=MAP.c[mapSel],sc=$('trm').clientWidth/MAP.w;w.scrollLeft=x*sc-w.clientWidth/2}});
+const mro=new ResizeObserver(()=>{if(mapBuilt&&!$('mapP').hidden)drawMap()});
+
+// ---- Hastane rehberi: merkeze uzaklık, kira, ulaşım / şehir hayatı / kalabalık
+// konum yöntemi m: h hastane binası, p ilçe merkezi, c il merkezi varsayımı, x ilçesi kılavuzda yazmıyor. dayanak bs: y yayımlanan sayı, r 2017 verisinden güncelleme, t benzer kurumlar
+const lf=h=>h;
+const bzW=x=>x>=9?'çok yoğun':x>=7?'yoğun':x>=4?'orta':'sakin';
+const kmT=f=>f.m==='x'?'ilçesi kılavuzda yazmıyor':f.m==='c'?'il merkezi (tam konum bulunamadı)':f.km<1?'merkezde':`merkeze ~${f.km} km`+(f.m==='p'?' (ilçe merkezi)':'');
+const tl=x=>'~'+n(Math.round(x/500)*500)+' TL';
+const BIG3=['İstanbul','Ankara','İzmir'];
+const uzak=(h,f)=>f.km>(BIG3.includes(h.il)?30:25);
+function ulWhy(h,f){if(h.ilce==='Marmara'&&h.il==='Balıkesir')return'kurum Marmara Adası\'nda, ulaşım feribotla';
+ const[y,r]=ORT.att[h.il]||[0,0],w=[`en yakın havalimanı ${f.an}, ~${f.ak} km`];if(ORT.tren[h.il])w.push(ORT.tren[h.il]);else if(y)w.push('ilde hızlı tren var');if(r&&!uzak(h,f))w.push('şehir içi raylı sistem var');if(f.m!=='x')w.push(uzak(h,f)?'ilçede, il merkezine uzak':'il merkezine yakın');return w.join(', ')}
+const cok=f=>{const a=f.lo===f.hi?'~'+n(f.lo):n(f.lo)+'–'+n(f.hi);return f.bs==='y'?`günde ${a} hasta (yayımlanan sayı, ${f.w})`:f.bs==='r'?`günde tahminen ${a} hasta (Bakanlığın 2017 hastane verisinden güncellendi)`:`günde tahminen ${a} hasta (benzer kurumlara göre: ${f.w})`};
+const box=(lab,v,sub)=>`<div><small>${lab}</small><b class="num">${v}<span style="font-size:13px;font-weight:600;color:var(--soft)">/10</span></b><span class="mb"><u style="width:${v*10}%"></u></span>${sub?`<small>${sub}</small>`:''}</div>`;
+const HZN='Tayin isterken adaylar toplam hizmet puanına göre sıralanır; puanı yüksek yerde çalışan daha hızlı biriktirir.';
+function hzBlock(h){if(!h.hz)return'<p class="s" style="margin-top:14px">Hizmet puanı hesaplanamadı: kılavuzda bu yerin ilçesi yazmıyor.</p>';
+ const p=h.hz,c=h.hn,r=h.hs,belde=!Number.isInteger(r)||h.ad.startsWith('Haydarlı'),bs=c==='Büyükşehir ilçesi',il=p-1000-Math.round(r),ad=c==='Merkez'||c==='Büyükşehir'?h.il+' merkez':c;
+ return`<div class="pan hzb" style="margin-top:16px"><small>Hizmet puanı</small><p><b class="num">${n(p)}</b> puan, çalıştığın her yıl için</p><p class="s" style="margin-top:6px">1.000 taban + ${bs?'0 (büyükşehir ilçesi)':`${tr(r,belde?1:0)} (${esc(ad)}${belde?' ve belde eki':' sırası'})`} + ${n(il)} (${esc(h.il)} ek puanı). ${HZN}</p></div>`}
+function lifeBlock(h){const f=h,d=D.dur[h.id];
+ return`<div class="pan" style="margin-top:16px"><h3>Kurum rehberi</h3><p class="s" style="margin-top:4px">${esc(kmT(f))} · 2+1 kira ${tl(f.kira)}/ay${h.il==='İstanbul'?' (semte göre çok değişir)':ORT.reg.includes(h.il)?' (bölgesel tahmin)':''}</p>${d?`<p style="margin-top:10px"><b>Açılış durumu:</b> ${esc(d)}</p>`:''}<div class="sc">${box('Ulaşım',f.ul)}${box('Şehir hayatı',f.sh)}${f.bz?box('Kalabalık',f.bz,bzW(f.bz)):''}</div><p class="s" style="margin-top:10px"><b>Ulaşım:</b> ${esc(ulWhy(h,f))}. <b>Şehir:</b> ${esc(ORT.why[h.il]||'')}${uzak(h,f)?'; il merkezinin dışında':''}.${f.bz?` <b>Kalabalık:</b> ${esc(cok(f))}.`:''}</p></div>`}
+// konumu bulunamayanlar il merkezindeki büyük hastaneler; sıralamada ~3 km sayılır
+const kmS=h=>h.m==='c'?3:h.km??15;
+let lifeLim=30;
+function drawLife(){if($('lifeP').hidden)return;
+ if(!$('lifeIl')){$('lifeP').innerHTML=`<h3>Kurum rehberi</h3><p class="s" style="margin-top:4px">Merkeze uzaklık, kira, 10 üzerinden ulaşım, şehir hayatı, kalabalık ve yıllık hizmet puanı. Sağdaki yüzde senin yerleşme ihtimalin. Kuruma dokun, ayrıntısı açılsın.</p>
+ <div class="filt" style="margin-top:12px"><select class="fd" id="lifeIl" aria-label="İl"><option value="">Bütün iller</option>${IL.map(x=>`<option>${esc(x)}</option>`).join('')}</select><select class="fd" id="lifeSort" aria-label="Sırala"><option value="ul">Ulaşımı en iyi</option><option value="sh">Şehir hayatı en iyi</option><option value="sk">En sakin</option><option value="yo">En kalabalık</option><option value="kira">Kirası en düşük</option><option value="km">Merkeze en yakın</option><option value="hz">Hizmet puanı en yüksek</option><option value="p">İhtimalim en yüksek</option></select><select class="fd" id="lifeMin" aria-label="İhtimal"><option value="0">Bütün ihtimaller</option><option value=".15">İhtimalim %15+</option><option value=".4">İhtimalim %40+</option></select></div>
+ <p class="s" id="lifeC" style="margin-top:10px"></p><div id="lifeL"></div><button class="b g full" id="lifeM" style="margin-top:14px">Daha fazla göster</button>
+ <details class="d"><summary>Puanlar nasıl hesaplandı?<svg class="i"><use href="#i-go"/></svg></summary><div>
+ <p><b>Merkeze uzaklık:</b> il merkezine kuş uçuşu. Hemşire alan hastanelerin çoğunda hastane binasından, diğer kurumlarda ilçe merkezinden ölçüldü; ilçesi belli olmayan yerler il merkezinde sayıldı. İstanbul'da merkez Eminönü.</p>
+ <p><b>Kira:</b> 90 m² 2+1 daire için il düzeyinde medyan; TCMB 2026 3. çeyrek verisinden derleme (15 Aralık 2026). Gümüşhane, Bayburt, Bingöl, Ardahan, Şırnak ve Hakkari'de bölgesel tahmin. İlçelerde genelde daha düşük, büyük şehirlerde semte göre çok değişir. Endeksa'nın Kasım 2026 ilan ortalaması büyük illerde daha yüksek (İstanbul ~47 bin, Ankara ~34 bin TL).</p>
+ <p><b>Ulaşım:</b> en yakın havalimanının uzaklığı, hızlı tren, şehir içi raylı sistem, şehrin büyüklüğü ve kurumun merkeze uzaklığı.</p>
+ <p><b>Şehir hayatı:</b> Claude'un değerlendirmesi, ölçülmüş veri değil; şehrin büyüklüğü, sosyal hayat, tarih, doğa ve deniz. Kurum ilçedeyse düşer, Çeşme, Edremit, Sapanca gibi turistik ilçelerde artar.</p>
+ <p><b>Hizmet puanı:</b> Sağlık Bakanlığı Atama ve Yer Değiştirme Yönetmeliği madde 9'daki formül: 1.000 + ilçenin gelişmişlik sırası + ilin Ek-1 puanı. İlçe sırası Devlet Planlama Teşkilatı'nın 2004 tablosundan (872 ilçe). O tarihten sonra kurulan ilçelerde ayrıldığı ilçenin sırası kullanıldı. Bakanlığın hastane hastane yayımladığı bir liste bulunamadı; kesin puan EKİP Portal'da görünür.</p>
+ <p><b>Kalabalık:</b> hafta içi bir günde poliklinik ve acile gelen hasta; 10 en yoğun. Yalnız hemşire kadrosu da açan hastanelerde var. Az sayıda hastanede yayımlanan sayı, çoğunda Bakanlığın 2017 verisinden güncelleme, kalanında benzer kurumlara göre kaba tahmin. Diğer kurumlarda veri olmadığı için boş.</p></div></details>`}
+ const il=$('lifeIl').value,so=$('lifeSort').value,mn=+$('lifeMin').value;
+ let L=K.filter(h=>(!il||h.il===il)&&al(h)>=mn&&(!['sk','yo'].includes(so)||h.bz)&&(so!=='hz'||h.hz));
+ const f={ul:(a,b)=>lf(b).ul-lf(a).ul,sh:(a,b)=>lf(b).sh-lf(a).sh,sk:(a,b)=>lf(a).bz-lf(b).bz||lf(a).hi-lf(b).hi,yo:(a,b)=>lf(b).bz-lf(a).bz||lf(b).hi-lf(a).hi,kira:(a,b)=>lf(a).kira-lf(b).kira,km:(a,b)=>kmS(a)-kmS(b),hz:(a,b)=>b.hz-a.hz,p:(a,b)=>al(b)-al(a)}[so];
+ L.sort((a,b)=>f(a,b)||al(b)-al(a)||b.k-a.k);
+ $('lifeC').textContent=`${n(L.length)} kurum`;
+ $('lifeL').innerHTML=L.slice(0,lifeLim).map(h=>{const x=lf(h),p=al(h),[c]=tag(p),on=S.list.includes(h.id);return`<button class="ho" data-h="${h.id}"><span><b>${esc(kis(h))}</b><small>${esc(h.il)} · ${esc(kmT(x))} · kira ${tl(x.kira)}</small><span class="chipr"><span>Ulaşım <b>${x.ul}</b></span><span>Şehir <b>${x.sh}</b></span>${x.bz?`<span>Kalabalık <b>${x.bz}</b></span>`:''}${h.hz?`<span>Hizmet <b>${n(h.hz)}</b></span>`:''}</span></span><span class="k"><span class="pill ${c}">${pctS(p)}</span><small>${n(h.k)} kadro</small></span></button>`}).join('')||'<p class="s" style="padding:14px 0">Bu seçime uyan kurum yok.</p>';
+ $('lifeM').hidden=L.length<=lifeLim}
+$('lifeO').addEventListener('click',()=>{const o=$('lifeP').hidden;$('lifeP').hidden=!o;$('lifeO').setAttribute('aria-expanded',o);drawLife()});
+$('lifeP').addEventListener('change',e=>{if(['lifeIl','lifeSort','lifeMin'].includes(e.target.id)){lifeLim=30;drawLife()}});
+$('lifeP').addEventListener('click',e=>{if(e.target.id==='lifeM'){lifeLim+=30;drawLife()}});
+
+// ---- öneri
+$('sugO').addEventListener('click',()=>{const o=$('sugP').hidden;$('sugP').hidden=!o;$('sugO').setAttribute('aria-expanded',o)});
+const drawSug=()=>{$('sugIl').innerHTML='<option value="">İl ekle…</option>'+IL.filter(i=>!S.iller.includes(i)).map(i=>`<option>${esc(i)}</option>`).join('');$('sugCh').innerHTML=S.iller.map(i=>`<button class="chip" data-ci="${esc(i)}" aria-label="${esc(i)} çıkar">${esc(i)}${svg('x')}</button>`).join('')};
+$('sugIl').addEventListener('change',e=>{if(e.target.value){S.iller.push(e.target.value);save();drawSug()}});
+$('sugCh').addEventListener('click',e=>{const b=e.target.closest('[data-ci]');if(b){S.iller=S.iller.filter(i=>i!==b.dataset.ci);save();drawSug()}});
+$('sugGo').addEventListener('click',()=>{const pool=K.filter(h=>!S.iller.length||S.iller.includes(h.il)).map(h=>({h,p:al(h)}));
+ const pick=(lo,hi,m)=>pool.filter(x=>x.p>=lo&&x.p<hi).sort((a,b)=>b.h.k-a.h.k).slice(0,m).map(x=>x.h);
+ let L=[...pick(.08,.4,8),...pick(.4,.7,12)];L=[...L,...pick(.7,2,LIM-L.length)];
+ if(L.length<LIM)L=[...L,...pool.filter(x=>!L.includes(x.h)&&x.p>=.02).sort((a,b)=>b.p-a.p).slice(0,LIM-L.length).map(x=>x.h)];
+ L.sort((a,b)=>a.son-b.son);old=[...S.list];S.list=L.map(h=>h.id);S.ek=[];save();$('sugP').hidden=true;$('sugO').setAttribute('aria-expanded','false');drawAll();
+ const c=chance(L);toast(L.length?`${L.length} tercih eklendi, yerleşme ihtimali ${pct(c.tot)}.`:'Seçtiğin illerde sırana uygun kurum bulunamadı.',!!old.length);scrollTo({top:0,behavior:'smooth'})});
+
+// ---- yapay zekâ
+// İstek ve kurum tablosu Claude'a gider; Claude yalnız tablo numaralarından bir liste ve kullanıcının kesin koşullarını döndürür.
+// Yüzdeleri hiçbir zaman Claude hesaplamaz: koşul denetimini ve ihtimali bu sayfa yapar.
+// kesin koşulların denetlendiği alanlar
+const ALAN={ihtimal:h=>Math.round(al(h)*100),kadro:h=>h.k,merkez:h=>kmS(h),kira:h=>lf(h).kira/1000,ulasim:h=>lf(h).ul,sehir:h=>lf(h).sh,kalabalik:h=>h.bz??(h.tur==='H'?5:3),ev:h=>elKm(h.il),havalimani:h=>lf(h).ak,hizmet:h=>h.hz??1500};
+// Kurumu çok olan branşta tablo kısaltılır: önce listedekiler ve mesajda adı geçen il ve ilçeler, sonra o illere yakın ve ihtimali uygun yerler
+const AIMAX=420;
+function aiSec(q){if(K.length<=AIMAX)return K;const t=' '+fold([...S.ai.map(x=>x.u||''),q].join(' ')).replace(/[^a-z0-9]+/g,' ')+' ',gec=w=>t.includes(' '+fold(w)),
+ ilA=IL.filter(gec),ilc=new Set(K.filter(h=>h.ilce&&h.ilce.length>3&&gec(h.ilce)).map(h=>h.il+h.ilce)),yk=/yakin|memleket|evim/.test(t)&&!ilA.length?[depo.ev]:ilA,X=new Set(K.filter(h=>S.list.includes(h.id)||ilc.has(h.il+h.ilce)));
+ const sira=(a,b)=>(al(b)>=.03)-(al(a)>=.03)||b.k-a.k;
+ ilA.forEach(il=>K.filter(h=>h.il===il).sort(sira).slice(0,Math.max(40,Math.floor(300/ilA.length))).forEach(h=>X.size<AIMAX-60&&X.add(h)));
+ const iller=[...IL].sort((a,b)=>yk.length?Math.min(...yk.map(y=>uzk(y,a)))-Math.min(...yk.map(y=>uzk(y,b))):0),H=new Map(iller.map(il=>[il,K.filter(h=>h.il===il&&!X.has(h)).sort(sira)]));
+ for(let r=0;X.size<AIMAX&&r<200;r++){let ek=false;for(const[i,il]of iller.entries()){const a=H.get(il),m=yk.length&&i<12?3:1;for(let j=0;j<m;j++){const h=a.shift();if(h&&X.size<AIMAX){X.add(h);ek=true}}}if(!ek)break}
+ return K.filter(h=>X.has(h))}
+const aiTablo=T=>IL.filter(il=>T.some(h=>h.il===il)).map(il=>{const H=T.filter(h=>h.il===il).sort((a,b)=>al(b)-al(a)||b.k-a.k);
+ return`# ${il} | ${depo.ev} iline ${elKm(il)} km | kira ${tr((ORT.kira[il]||0)/1000,1)} bin TL | ${ORT.why[il]||''}\n`+H.map(h=>{const q=al(h);return[NO.get(h.id),h.ad+(yerT(h)!==h.il?` (${h.ilce})`:''),h.k,q<.01?'<1':Math.round(q*100),bin(h.son).replace(/\./g,''),h.m==='x'?'?':kmS(h),h.ul,h.sh,h.bz??'-',h.ak,h.hz??'-'].join('|')}).join('\n')}).join('\n')+(d=>d?'\n\nYENİ AÇILIŞLAR\n'+d:'')(Object.entries(D.dur).filter(([k])=>BY.has(k)).map(([k,t])=>`${NO.get(k)}: ${t}`).join('\n'))+(T.length<K.length?`\n\nTablo kısaltıldı: ${K.length} kurumdan isteğe en yakın ${T.length} tanesi var. Kullanıcı tabloda olmayan bir yeri sorarsa bunu söyle ve il adını yazarak tekrar sormasını iste.`:'');
+const AIK=()=>`Sen "Tüm branşlar tercih robotu" uygulamasının yardımcısısın. Kullanıcı KPSS-2026/3 ile Sağlık Bakanlığı'na atanmak isteyen, ${lvAd()} mezunu bir aday; branşı: ${brAd()}. Nasıl bir yer istediğini günlük Türkçeyle yazar; sen aşağıdaki tablodan seçip tercih listesini doldurursun.
+
+NASIL ÇALIŞIR
+- ÖSYM listeyi yukarıdan aşağı okur ve adayı sırasının yettiği ilk yere yerleştirir. Bu yüzden çok istenen zor yerler üste, ihtimali yüksek yerler alta yazılır. İhtimali yüksek bir yer üstteyse altındakilerin pek anlamı kalmaz.
+- Liste her zaman 30 tercihle dolu olmalı. Yalnız kullanıcı açıkça daha az tercih isterse o sayıda yaz.
+
+KURALLAR
+1. Yalnız tablodaki numaraları kullan. Aynı yeri iki kez yazma.
+2. Kadro açılan iller: ${IL.join(', ')}. Bunların dışındaki illerde bu branşa kadro yok; kullanıcı böyle bir yer isterse söyle ve istediğine en yakın olanları yaz. Kesin istekleri (il, sayı sınırı, sıra) harfiyen uygula.
+3. Sayı vermeden söylenenleri (sakin, ucuz, deniz kenarı, sosyal hayat, memlekete yakın) tablodaki sütunlara ve kendi coğrafya bilgine göre yorumla. Deniz kenarı denince kurumun ilçesi de deniz kenarında olmalı. ASM aile sağlığı merkezi, TSM toplum sağlığı merkezi, 112 istasyonu acil ambulans istasyonu, ADSM ağız ve diş sağlığı merkezidir.
+4. İsteğe uyan yerleri "liste"ye yaz. Uyan yer 30'dan çoksa en iyi uyanları seç; isteğe uyan ve ihtimali yüksek olan yerleri dışarıda bırakma, yoksa kullanıcı açıkta kalabilir. İhtimali <1 olan yerleri ancak kullanıcı orayı özellikle isterse yaz.
+5. Uyanlar 30'u doldurmuyorsa eksik kalanı "tamamla"ya yaz: önce isteğe en yakın olanlar, sonra ihtimali yüksek yerler. "liste" ile "tamamla" birlikte tam 30 etsin. Kullanıcının istemediğini söylediği yeri buraya da yazma.
+6. Kullanıcı var olan listeyi değiştirmek istiyorsa (çıkar, ekle, başa al) şu anki listeden başla, gerisini bozma; çıkanların yerine yenilerini koyup yine 30'a tamamla. Önceki mesajlarda söylediği koşullar, aksini söylemedikçe geçerlidir.
+7. Kullanıcı yalnız soru sorduysa listeyi değiştirme: "liste" null olsun, cevabı "mesaj"a yaz.
+8. Belirsizlik varsa en makul yorumu seç, mesajda söyle ve listeyi yine de doldur. Soru sorup bekletme.
+9. Mesajdaki her sayı tablodan gelsin. Listenin toplam ihtimalini, nereye atanacağını ve kaç yerin uyduğunu yazma; bunları uygulama hesaplayıp mesajının altına yazar. İhtimaller tahmindir; kesin atama sözü verme.
+
+YANIT
+Yalnız şu biçimde tek bir JSON nesnesi yaz:
+{"mesaj":"...","liste":[12,45],"tamamla":[78],"adet":30,"kosullar":[["ihtimal",">=",30]],"disla":["Ankara"],"sona":["İstanbul"]}
+- mesaj: 2-4 kısa cümle, sade Türkçe, "sen" diye hitap et. Listeyi neye göre kurduğunu ve karşılayamadığın isteği söyle. Tablo numarası, madde işareti ve emoji yazma.
+- liste: isteğe uyan yerler, tercih sırasıyla tablo numaraları; yalnız soru sorulduysa null.
+- tamamla: 30'a tamamlamak için eklediğin yerler, tercih sırasıyla. Gerek yoksa [].
+- adet: listede olması gereken tercih sayısı, normalde 30.
+- kosullar: yalnız kullanıcının açıkça söylediği sayı sınırları. Alanlar: ihtimal (%), kadro, merkez (il merkezine km), kira (bin TL), ulasim, sehir, kalabalik (puan), ev (kullanıcının yaşadığı ile km), havalimani (km), hizmet (yıllık hizmet puanı). İşlem ">=" ya da "<=". Yoksa [].
+- disla: kullanıcının hiç istemediği iller. sona: en sona yazılmasını istediği iller. Yoksa [].
+Uygulama "liste"yi kosullar, disla ve sona alanlarına göre, "tamamla"yı disla ve sona alanlarına göre son kez denetler, eksik kalırsa kendisi tamamlar.
+
+TABLO (ihtimaller kullanıcının sırasına göre hesaplandı)
+İl satırı: # il | kullanıcının yaşadığı ${depo.ev} iline kuş uçuşu uzaklık | ortalama 2+1 kira | şehrin öne çıkanları
+Kurum satırı: numara|ad|kadro|tek başına yazsa yerleşme ihtimali %|tahmini son sıra|il merkezine km|ulaşım puanı|şehir hayatı puanı|kalabalık puanı (10 = çok yoğun)|en yakın havalimanı km|yıllık hizmet puanı (1000-2700; yüksek olan yerde tayin için puan daha hızlı birikir). "-" ya da "?" bilinmiyor demek
+`;
+
+const AIH={yok:'Yapay zekâ bu ekranda açılamadı. Uygulamayı Claude hesabına giriş yapmış olarak aç, sonra tekrar dene.',not_granted:"Claude'a izin verilmediği için çalışmadı. Sayfayı yenile, tekrar dene ve sorduğunda izin ver.",rate_limited:'Çok sık istek gönderildi. Biraz bekleyip tekrar dene.',hak:'Claude kullanım hakkın şimdilik doldu. Yenilenince tekrar dene; o zamana kadar “Öneriyle doldur” çalışır.',session_expired:'Claude oturumun kapanmış. Yeniden giriş yapıp tekrar dene.',refused:'Bu isteğe yanıt veremedi. Başka türlü yazıp dene.',invalid_json:'Yanıt yarım kaldı, listen değişmedi. Tekrar dene.',empty_completion:'Yanıt gelmedi, listen değişmedi. Tekrar dene.'};
+['sampling_disabled','capability_disabled','capability_removed','not_declared'].forEach(c=>AIH[c]='Yapay zekâ bu hesapta ya da bu ekranda kapalı. “Öneriyle doldur” ile devam edebilirsin.');
+let aiS=null,aiCtl=null,aiErr='',aiAkis='',aiOnce=null,aiSon='';
+const aiUse=()=>aiS??=Promise.resolve(window.claude?.use?.('sample')).catch(()=>null).then(f=>f||(aiS=null));
+const aiKisa=l=>JSON.stringify(l);
+// son 8 kayıt; başta sorusuz kalmış cevap durmasın
+const aiKes=A=>{A=A.slice(-8);while(A.length&&A[0].u==null)A.shift();return A};
+const aiKaydir=()=>[...$('aiL').querySelectorAll('.me,.it')].at(-1)?.scrollIntoView({behavior:'smooth',block:'nearest'});
+function drawAi(){if(!D)return;const A=S.ai,b=!!aiCtl,L=S.list.map(k=>BY.get(k)),dolu30=L.length>=LIM,tot=L.length?chance(L).tot:0;
+ $('aiL').innerHTML=A.map((t,i)=>{if(t.u!=null)return`<p class="me">${esc(t.u)}</p>`;const z=i===A.length-1&&!b&&t.l&&aiKisa(S.list)===aiKisa(t.l);
+  return`<div class="it"><p>${esc(t.a)}</p>${t.m?`<p class="s" style="margin-top:6px"><b>${esc(t.m)}</b></p>`:''}${z?`<div class="ab"><button class="b g" data-ai="gor">Listeyi gör</button>${aiOnce?'<button class="b g" data-ai="geri">Geri al</button>':''}${tot<.9&&!dolu30?'<button class="b g" data-ai="guven">Sona güvenli yer ekle</button>':''}</div>`:''}</div>`}).join('')
+  +(b?`<div class="it"><p>${aiAkis?esc(aiAkis):'Kurumları karşılaştırıyor…'}</p>${aiAkis?'':'<p class="s">Bir dakikayı bulabilir. İzin sorarsa onayla.</p>'}</div>`:'')+(aiErr?`<p class="it n" role="alert">${esc(aiErr)}</p>`:'')
+  +(A.length&&!b?'<button class="lk" data-ai="sil">Sohbeti sil</button>':'');
+ $('aiC').hidden=A.length>0||b;$('aiGo').textContent=b?'Durdur':A.length?'Gönder':'30 tercihimi doldur';$('aiGo').classList.toggle('c',!b);$('aiGo').classList.toggle('g2',b)}
+const aiChips=()=>{$('aiC').innerHTML=[depo.ev+' ve yakını','Deniz kenarı','Uygun kira','Büyük şehir','Küçük, sakin yer','İhtimal en az %50','İstanbul en sonda'].map(t=>`<button class="chip">${esc(t)}</button>`).join('')};
+$('aiC').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const t=$('aiT'),v=t.value.trim();if(!v.includes(b.textContent))t.value=v?v.replace(/[.,]+$/,'')+', '+(/^İst| ve yakını$/.test(b.textContent)?b.textContent:b.textContent.charAt(0).toLocaleLowerCase('tr')+b.textContent.slice(1)):b.textContent;S.taslak=t.value;save()});
+$('aiT').addEventListener('input',()=>{S.taslak=$('aiT').value;save()});
+$('aiT').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();aiSor()}});
+$('aiGo').addEventListener('click',()=>aiSor());
+$('aiL').addEventListener('click',e=>{const k=e.target.closest('[data-ai]')?.dataset.ai;if(!k)return;
+ if(k==='gor')$('lstC').scrollIntoView({behavior:'smooth',block:'start'});
+ if(k==='sil'){S.ai=[];aiErr='';aiOnce=null;save();drawAi()}
+ if(k==='geri'&&aiOnce){S.list=aiOnce.l;S.ek=aiOnce.e;aiOnce=null;save();drawAll();toast('Önceki listen geri geldi.')}
+ if(k==='guven')aiGuven()});
+// kullanıcı isterse: listenin sonuna, dışlamadığı illerden ihtimali en yüksek yerler (toplam %95'e ya da 30 tercihe kadar)
+function aiGuven(){const t=S.ai.at(-1),L=S.list.map(k=>BY.get(k)),ek=[];old=[...S.list];
+ for(const h of K.filter(h=>!S.list.includes(h.id)&&!(t?.d||[]).includes(h.il)).sort((a,b)=>al(b)-al(a))){if(L.length>=LIM||chance(L).tot>=.95||al(h)<.5)break;L.push(h);ek.push(h)}
+ if(!ek.length)return toast('Eklenecek daha güvenli yer kalmadı.');
+ const yer=[...ek].sort((a,b)=>a.son-b.son);S.list=[...old,...yer.map(h=>h.id)];aiOnce={l:[...old],e:[...S.ek]};S.ek=[...S.ek,...yer.map(h=>h.id)];S.ai=[...S.ai,{a:`Listenin sonuna ihtimali yüksek ${ek.length===1?'bir yer':ek.length+' yer'} ekledim: ${yer.map(h=>h.ad).join(', ')}.`,m:aiOzet(),l:[...S.list],d:t?.d||[],s:t?.s||[],k:t?.k||[]}];S.ai=aiKes(S.ai);save();drawAll()}
+// listenin sonucu: toplam ihtimal, en olası yer ve en olası il
+function sonuc(L,c=chance(L)){const Y=c.pl.map((p,i)=>({p,i,h:L[i]})).sort((a,b)=>b.p-a.p),m=new Map();Y.forEach(({p,h})=>m.set(h.il,(m.get(h.il)||0)+p));return{tot:c.tot,Y,I:[...m].sort((a,b)=>b[1]-a[1])}}
+// tek bir yer açıkça öne çıkıyorsa onu, çıkmıyorsa ili de söyler
+function nereye(r){const{p,i,h}=r.Y[0],[il,q]=r.I[0],y=`${kis(h)}${h.ad.includes(h.il)?'':` (${h.il})`}, ${i+1}. tercihin, ${pct(p)}`;return r.tot<.01?'Sıran bu listedeki yerlere neredeyse hiç yetmiyor, daha geç kapanan yerler ekle.':p>=.5?`Büyük ihtimalle atanacağın yer: ${y}.`:p>=.25?`Atanman en olası yer: ${y}.`:`Tek bir yer öne çıkmıyor. En olası il ${il} (${pct(q)}), en olası yer ${y}.`}
+function aiOzet(){const r=sonuc(S.list.map(k=>BY.get(k)));return`${S.list.length}/30 tercih dolu. Atanma ihtimalin ${pct(r.tot)}. ${nereye(r)}`}
+const dizi=x=>(Array.isArray(x)?x:[]).filter(v=>typeof v==='string').map(v=>IL.find(i=>fold(i)===fold(v.trim()))).filter(Boolean);
+function aiUygula(r){if(!r||typeof r!=='object')throw{code:'invalid_json'};const msg=String(r.mesaj??'').trim();
+ if(!Array.isArray(r.liste)){if(!msg)throw{code:'empty_completion'};S.ai.push({a:msg});return}
+ const kos=(Array.isArray(r.kosullar)?r.kosullar:[]).filter(k=>Array.isArray(k)&&ALAN[k[0]]&&['>=','<='].includes(k[1])&&k[2]!==null&&k[2]!==''&&Number.isFinite(+k[2])),son=dizi(r.sona),dis=dizi(r.disla).filter(i=>!son.includes(i));
+ const adet=Number.isInteger(+r.adet)&&+r.adet>=1&&+r.adet<=LIM?+r.adet:LIM,al1=x=>[...new Set((Array.isArray(x)?x:[]).map(Number))].map(x=>K[x-1]).filter(h=>h&&!dis.includes(h.il)),uyar=h=>kos.every(([f,o,v])=>o==='>='?ALAN[f](h)>=+v:ALAN[f](h)<=+v);
+ // A: isteğe uyanlar. B: listeyi 30'a tamamlayanlar; Claude eksik bırakırsa ihtimali en yüksek yerler
+ let A=al1(r.liste).filter(uyar);if(A.length>adet){const at=new Set([...A].sort((a,b)=>al(a)-al(b)).slice(0,A.length-adet));A=A.filter(h=>!at.has(h))}
+ let B=al1(r.tamamla).filter(h=>!A.includes(h)).slice(0,adet-A.length);const eksik=adet-A.length-B.length;
+ if(eksik>0)B=[...B,...K.filter(h=>!A.includes(h)&&!B.includes(h)&&!dis.includes(h.il)).sort((a,b)=>uyar(b)-uyar(a)||al(b)-al(a)).slice(0,eksik).sort((a,b)=>a.son-b.son)];
+ const uyan=h=>A.includes(h),L=[...A,...B],D=[...L.filter(h=>!son.includes(h.il)),...L.filter(h=>son.includes(h.il))];
+ if(!D.length){S.ai.push({a:(msg?msg+' ':'')+'Uyan yer bulamadığım için listene dokunmadım.'});return}
+ aiOnce={l:[...S.list],e:[...S.ek]};S.list=D.map(h=>h.id);S.ek=D.filter(h=>!uyan(h)).map(h=>h.id);
+ const ekM=!S.ek.length?'':A.length?` İsteğine uyan ${A.length} yer var; kalan ${S.ek.length} tercihi listeyi doldurmak için ekledim, listede “Tamamlama” yazıyor. İstemediğini sil.`:` İsteğine tam uyan yer yok; en yakın ${S.ek.length} yeri yazdım.`;
+ S.ai.push({a:(msg||'Listeni doldurdum.')+ekM,m:aiOzet(),l:[...S.list],d:dis,s:son,k:kos,n:msg})}
+async function aiSor(){if(aiCtl){aiCtl.abort();return}
+ const q=$('aiT').value.trim();if(!q||!D){$('aiT').focus();return}
+ if(!S.rank){toast('Önce branş sıranı yaz.');ranks[2].focus();return}
+ const ctl=aiCtl=new AbortController(),gec=S.ai.slice(-6);aiErr='';aiAkis='';S.ai=aiKes([...S.ai,{u:q}]);$('aiT').value='';S.taslak='';$('aiT').blur();drawAi();aiKaydir();
+ try{const sor=await aiUse();if(ctl.signal.aborted)throw{code:'cancelled'};if(!sor)throw{code:'yok'};
+  const T=[{role:'user',content:AIK()+aiTablo(aiSec(q))},...gec.map(t=>t.u!=null?{role:'user',content:t.u}:{role:'assistant',content:JSON.stringify({mesaj:t.n??t.a,liste:t.l?t.l.map(k=>NO.get(k)):null,...(t.l?{kosullar:t.k||[],disla:t.d||[],sona:t.s||[]}:{})})}),
+   {role:'user',content:`Branş sıram: ${n(rk())}${S.rank?'':' (örnek, kullanıcı henüz yazmadı)'}\nŞu anki listem: ${S.list.length?S.list.map(k=>NO.get(k)).join(', '):'boş'}${(e=>e.length?`\nBunlardan yalnız tamamlamak için eklenenler: ${e.map(k=>NO.get(k)).join(', ')}`:'')(S.ek.filter(k=>S.list.includes(k)))}\n\nİsteğim: ${q}`}];
+  const o={cache:false,signal:ctl.signal,onText:({text})=>{const m=/"mesaj"\s*:\s*"((?:[^"\\]|\\.)*)/.exec(text);if(m&&aiCtl===ctl){aiAkis=m[1].replace(/\\n/g,' ').replace(/\\(.)/g,'$1');drawAi()}}};
+  const r=sor.json?await sor.json(T,o):await sor(T,o).then(({text})=>{try{return JSON.parse(text.slice(text.indexOf('{'),text.lastIndexOf('}')+1))}catch{throw{code:'invalid_json'}}});
+  if(ctl.signal.aborted)throw{code:'cancelled'};aiUygula(r)}
+ catch(e){const c=e?.code;if(c!=='cancelled')aiErr=AIH[c==='rate_limited'&&e.reason==='usage_limit'?'hak':c]||'Bağlantı koptu, listen değişmedi. Tekrar dene.';
+  if(S.ai.at(-1)?.u===q)S.ai=S.ai.slice(0,-1);if(!$('aiT').value){$('aiT').value=q;S.taslak=q}}
+ finally{aiCtl=null;aiAkis='';save();drawAll(true);aiKaydir()}}
+
+// ---- kodları kopyala
+$('copy').addEventListener('click',async()=>{const L=S.list.map(k=>BY.get(k));if(!L.length)return toast('Önce listene kurum ekle.');
+ const t=L.map((h,i)=>`${i+1}. ${h.kod} ${h.ad} (${h.il})`).join('\n');
+ try{await navigator.clipboard.writeText(t);toast('Kodlar kopyalandı. ÖSYM ekranında tek tek gir.')}catch{$('cp').value=t;$('cp').hidden=false;$('cp').select();toast('Kopyalanamadı, aşağıdaki kutudan seçip kopyala.')}});
+
+// ---- sekmeler
+const V=['sansim','kadrolar','robot'];
+function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):'sansim';V.forEach(x=>$('v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(v==='sansim')paint()}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+
+function drawAll(quick){if(!D)return;setRankUI();drawSansim();drawKadro();drawRobot();if(!quick)drawSug()}
+
+// ---- branş seçimi
+let bLv='O';
+const drawBr=()=>{press($('bS'),b=>b.dataset.lv===bLv);const q=fold($('bQ').value.trim()),A=IDX.filter(x=>q?fold(x[1]).includes(q):x[2]===bLv).sort((a,b)=>b[3]-a[3]);
+ $('bL').innerHTML=A.map(([b,ad,lv,k,m,o])=>`<button class="bl" data-b="${b}" aria-current="${b===depo.b}"><span><b>${esc(ad)}</b><small>${q?(lv==='O'?'Ön lisans · ':'Lisans · '):''}${n(m)} kurum · geçen alım ${o?n(o)+' kadro':'yoktu'}</small></span><b class="num">${n(k)}</b></button>`).join('')||'<p class="s" style="padding:14px 0">Bu adla branş yok.</p>'};
+const brAc=()=>{bLv=(IDX.find(x=>x[0]===depo.b)||[0,0,'O'])[2];$('bQ').value='';drawBr();$('dlB').showModal();document.documentElement.classList.add('lock')};
+document.querySelectorAll('[data-br]').forEach(b=>b.addEventListener('click',brAc));
+$('bS').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(b){bLv=b.dataset.lv;$('bQ').value='';drawBr()}});
+$('bQ').addEventListener('input',drawBr);
+$('bL').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(b){$('dlB').close();if(b.dataset.b!==depo.b||!D){save();yukle(b.dataset.b);scrollTo(0,0)}}});
+$('bX').addEventListener('click',()=>$('dlB').close());
+$('dlB').addEventListener('close',()=>{document.documentElement.classList.remove('lock');if(!D&&!sayac)yukle('tibbi-sekreter')});
+$('dlB').addEventListener('click',e=>{if(e.target===$('dlB'))$('dlB').close()});
+
+const start=d=>{if(d?.depo)depoOku(d.depo);aiChips();route();if(depo.b)yukle(depo.b);else brAc()};
+hot?.ready?hot.ready(start):start(null);
+aiUse();
+}
+</script>
+</body>
+</html>

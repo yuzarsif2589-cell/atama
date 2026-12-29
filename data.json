@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "id": "oto-bb5233a38c",
+   "date": "2026-12-30",
+   "title": "Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alacak",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdlVLNDFHTXlxUG50MG5aSHQweXp6aU0tN2pQNmVRaVlzRkZpZkFHZGxoVWpZbmVtSlFzOWx5QkU0aTdkdjZpNWQzd0dKYjFpWGlkZmdQa2JNSTFlTWZUaXBfNE9meFdLZ3dybmtmSURxVFgxcmM0Z2pmaHFBUV9Wc0xNdDlPaEtkalQxWF9pXzdSTWR3OGfSAZsBQVVfeXFMT3JGVzBjdVlXUzIweVV0eE1uNVFpSXF3RW1QV1dRQVBZSEktMWllRmZQbUxyZzZNS0FCbnhOalU0RzJnNnJoYlcwSWNSUl9lbHJOMFlFZ0NDV3hnLWUxdk00SWRkYWpOdTJZVlFuVTRGX0pFbUNSMEJiVld3Y0NVekhGR09xZGtNOVpvRG4wUk5IeTZMREFkUUI2QUk?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
    "id": "oto-13cf431d81",
    "date": "2026-12-29",
    "title": "Sağlık Bakanlığı alımında en fazla kadro ayrılan iller",
@@ -382,7 +393,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-29T13:58:53Z",
+  "checkedAt": "2026-12-29T22:51:06Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

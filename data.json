@@ -1,6 +1,94 @@
 {
  "news": [
   {
+   "id": "oto-13cf431d81",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı alımında en fazla kadro ayrılan iller",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR2d1cGtScThYNEt6cVZpdXdKMnB4ejl1WWdBVW41SHlBRHBZUUh4ekh2X1ZqYy1VeVI0b1VnbHBCZjJJS2dEam9pa3RDcWNhTjhlSTMyRl9heXE0RnZhc19HR0g0NnJ1Y3VCWExtUGhEcW1jZUNRaDdhVTZaOHpCclNfZXZUM2E1V2dzUHNaZEFYOVFDbFJsclQzNmJYMXPSAaQBQVVfeXFMTk51bHRGUFRNeF9JVVZocERfeUw5SFM5MWh6YUp4RGh4b2VoT2ZFU2VYa2tjN05adXRHUmd0S3B5aEJucENVM2JvS1hYQjQwV2FzN2pMWHlyZ0kyWHFtU1FGdEdTdlRRQTRNUnViUmczUGZrdExWeFlZaHpqZ00yODhuRnZCVF9aVGc4cWh6eVRwRG01Q3BUZGdhNnB6YnBwVm45UzM?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
+   "id": "oto-d07d5ac83d",
+   "date": "2026-12-29",
+   "title": "Kılavuz yayımlandı: Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alacak",
+   "summary": "",
+   "source": "Haber 7",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWNyZzJXTWFKTDlEaFdDOVZjRHh1U2JwQ1RhV1QtVEZHdVJlLUdvOFVlbW5jVGl5RDVkLWI5RW5LVURubndwc2Q3WnlxVXRsOGhwdXlYc1JEM1RWS3dRbjVBYmtSQXlicjF6YjV0Yjg4QXNGdm5ZY211b2I2ZUZpY3oyUXVFMnlPNDdkRkJXQWJhcXFma2wzR1cyNDA3MXd6ME01Z1FGa3JOUXRONWo4Mnp2dkJsODjSAb8BQVVfeXFMT01STlNveXVRY2U2eWpUSjgtRHRsRm5rT1RUN0pxZEhrTHpZUzQzY3ZDeXlDY3ZER2ZEakVadGRBd3ZNUWpxR3FlbmhPX3pfMkRJRENPZE1ocFFQbk5FN3JScHlyRHpCeTFYRTVkOWQxRE90XzU2RDBSRHBnWl9GSXNCSTlrdW5MdFM2bTRGTTZGdTZpWWNIempvY3VNOVE0aXhYNGlKR05wWDVFVzkyX1RrMFVPT3RjXzRNUGlDT3M?oc=5",
+   "host": "www.haber7.com"
+  },
+  {
+   "id": "oto-07f79e8ee6",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı personel alımı tercih ekranı KPSS-2026/3 tercih kılavuzu alımı yapan kurum, kadro pozisyonlar ve aranan nitelikler",
+   "summary": "",
+   "source": "Yeni Şafak",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRkZXNW5aNlRWeWhCa0ViejM5TW1JekdIeHZUNkNjdkVJd18ycFU4SENHS2hZdGw1NmNVRnJsbUh1NEhNRDhSWmRmaGw4ZzE0eUVCLXVSMFA3OUUxb2pJb2cySGZBQ2laaHdEN2tqVlJ0RDhmeC1yb1k1TlZYekdMRE0tcTc0RmFHd1JEQ29NYjBOYXJHdURReTVveURWUkJiYXJDeHhhTWFMeEt1ekYxVG5Yb1pJY081a1R6bU1JQm9VcjRKLURSd09nakg2Q2w1dHAyVUdQY0lKSWtMaG52VWVqY2F0QS0yMFRManZqZk5MdGZXMmhqYm1vYTJ2Smc5eGpTeDZsaw?oc=5",
+   "host": "www.yenisafak.com"
+  },
+  {
+   "id": "oto-2866f88cc1",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
+   "summary": "",
+   "source": "TRT Haber",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjdWZUhmUEYweHYzUm4yMUJzdy1GS1E4Y25lbXlBTkVFQWVZTFZPQVJtUEo4TEN0bDA1MnVCeEdhNXQyV3V2c2l3RGZHeWtMSnAwTmVnSnZqM0cwdzNDblA0SnNNY2JZaVpPeWFoVUl1REtERWJVNXhFRlBtOVh0aS04TmlsNTB4VGk0MlFkamd6YTNqMnJ6WGFHOXVOdnd2Z3Fqdlk4MGJrdUpudkZpRVE2cDVaTV9YR3RtYnFlQQ?oc=5",
+   "host": "www.trthaber.com"
+  },
+  {
+   "id": "oto-ebd824aca6",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı lisans alımında 16 bin 857 pozisyon: İşte kadrolar",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnMwZG9ZSmh3WktQN29WaG1YUHBBTkV1QU9TaXBmVFNaNG1jY2Y5Wl9DTUtxV3QyOFd6T2tlRlFKdzg2MkpHSVUtdE1jUTVYYlpCTUdSbDYxdFEtZDF2T19DdWhvNXVzZzZuak81ODhfVGd2NThQZDI5ci1XX2ZUdzhNcFZ2cXBxSF9mRzhLdkt6SG0zQm9DcHd2dk41VVZocWMwZ01WNXV6REd0a0J30gG0AUFVX3lxTE1CcDJsa1h0bHFHWUhsdW5hUl9tTFpaUjU5Q2R4aTJzUFBISTFIN3hyYkJCTTZzSmkxc3dMd3V6eXYwNXpJM3BCamIwNk1hNHhtdHRXY3Q4X2RuZ1M4ZWdrT2hYanB3X3YtcVI2eVFic3NkakZZNTc1VjR5NzhfdWtnSGdfZmlhM05xdE81T3UxVndERHNOVV8wVGNmMDVZY2RDTG1WS213WXk3bzktc29Lekk1Rw?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
+   "id": "oto-1857c52c0b",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı 9.582 ön lisans personel alacak: Branş dağılımı",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFE3VDVNbG1NcVFQQ1l1X0dCbnV0dDhBREFvNk04LU5aRHo2MGRoVW5PZnN5bnFVTHlpZDI4SlBYQXJ6cnhCV0Ffa3o1bHRZVmFyOFRPclFCV3NMYUp3MkRLTGU5WFVXMVVva01raEFZX1otaE96NkpnOUprQXlpY3NEay1jcVhweWR2RHdKam9ZZGhjVHpVZWFQaDRuZHRsWVFqNzhDUTNOMUXSAbABQVVfeXFMTXMtSFd3dXlublY0LXNtTjdxRnJzLTN2cmY0NHlXelJoQk92Q082aktuZlpRbHdPX2NJelU1QUVEUnRfNlE3Z25INlZOLVVtN1JRaGNWa2NMczl1VjBEdktFbVVuT0kwNTdTQXhuQ3gwVXRYUU9HZE1uelZ3LTBlU2Q1SmNfcXNTWlRZUjVDUXFpdzFBWGV0bjRxY0ZUOVhBVW1PdVRFcXBHc0xDVVc0OWY?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
+   "id": "oto-c91014db06",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı lise mezunu 2.622 personel alacak: İşte kadro dağılımı",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQks0dVNXcVdmUndvLTBQc0t3QkJvV3F1ZmZqRkZva1kzQ3BjV3ZCWlQ5Q19TdmJUMlp3Z0VTRUJnWF9UMkhoS0pnWDJSanY4aTdrOGxHcmJrdHROY0dGWllMdG8tNTRoQ2d6TV9xbHdibzd1S2lNRjhZdkdhd3pjMHlRMEZfLXRIT2ZYTHNQYmYtVG1ybGJkb3gzVkUtRlJtWVJtWHZjNzZlUkJWa2tFWndfV2_SAboBQVVfeXFMT2FTNXpWaTQ0S01qUjM3OWpqZGZVOFpMZm1oa2QyVk43bDVUWGhmNGpMZENNMmlhdFFlcndqUWREMGJTYS05TkZuMk8weHFhLWtIQ3Q2SDA2UHlCeWhjVzJQbms2b0NzQ3VSV0JLN1kwRWxWaHlwV2U3T2tyeGtFZHJEaXpkZ0hvZjFrLTJPT18xeUtmdlFFV3d2NTE4OXpFODdCZDR6aDA0LXlHeVNtOWpheWthV2lhLWRR?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
+   "id": "oto-14b2616995",
+   "date": "2026-12-29",
+   "title": "Sağlık Bakanlığı personel alımında gözler ÖSYM kılavuzunda",
+   "summary": "",
+   "source": "Memurlar.Net",
+   "official": false,
+   "tag": "Tarih",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUEwQ0lmMTR2Q0JVUmJGSW4xMTVQS0lNX0I4Skp5LUdKckJUR0ZlOU9fOFl1VW9KMkRKSlZLVlJyckVZM0M5d1RxN1BIY3JrZ0xpYUtmdjB5bGV1NmJUM0NPNzlUX01KWTFjaHZhNDYyWG1uWlRNQkx3MERNWUhJaXdVeFdwSFZlUnFlajVYTllDVVk1VGtIakZJWUFwODhoTkhIV9IBqgFBVV95cUxObXY0OUdHdkdpaDRiTEp1M1pQcm80amZEWE55T0FBb0N5a3ZBS2c2ODVKanNjcW5kWEp4NjRrYWwwTllTZnFPX2xLRU5vbWRIdXFOZEdpdzFBYXpxTnNfSmotQ1lwbFBKSTZGU1FjcWRNV1hramNMbkNrZU00dHpkbG10WnNpRmRSRTlyY2V6ZkowSGFFY0lLeC12cDNmcV8zb0lsTnFidGxxQQ?oc=5",
+   "host": "www.memurlar.net"
+  },
+  {
    "id": "oto-473b6957b0",
    "date": "2026-12-28",
    "title": "Bakan Memişoğlu Ambulans ve UMKE Araçları Hizmete Alım Töreni’ne Katıldı",
@@ -294,7 +382,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-29T01:16:29Z",
+  "checkedAt": "2026-12-29T13:58:53Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

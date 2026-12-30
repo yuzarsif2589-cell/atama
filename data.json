@@ -34,6 +34,17 @@
    "host": "www.memurlar.net"
   },
   {
+   "id": "oto-bbc39b11b9",
+   "date": "2026-12-30",
+   "title": "Sağlık Bakanlığı 29061 personel alımı başvuru ekranı (ais.osym.gov.tr) Sağlık Bakanlığı personel alımı şartları ve alım yapılacak iller",
+   "summary": "",
+   "source": "Yeni Şafak",
+   "official": false,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZjNNNFdYVldYcnd2cjZpUTNzTkNuTElHcXVIeEplbkNTSVRscVBadDd2RC1IQlRUQzQwOUo3SEJjV0NJOW1XVGc1SXFJX1pvZktPM0tQRmFIcTdrTnUtUWtneUlCQlFNUHNJRk9KaHZWQTkwenAtS3NidmVsWU9BSjdsdzROYkFGbWpESXNwWER5RW5EQTRTbnJhc01hOThtTUlDa0dPcURRSWhSRWgtc29LdjZCNkRDcWNsdlRnSDBNNE9YMXM0TklVNzR3NVVKbUxsNklZNDRtcmV3TDJBZlBvbTg3VE1sbVZmUFAtRjJCSUtnMmVTcFRCeWFkOG1UWUJtVy10NlI?oc=5",
+   "host": "www.yenisafak.com"
+  },
+  {
    "id": "oto-13cf431d81",
    "date": "2026-12-29",
    "title": "Sağlık Bakanlığı alımında en fazla kadro ayrılan iller",
@@ -426,7 +437,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-30T13:10:58Z",
+  "checkedAt": "2026-12-30T22:57:44Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,

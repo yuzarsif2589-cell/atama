@@ -144,6 +144,17 @@
    "host": "www.yenisafak.com"
   },
   {
+   "id": "oto-ff7ecf2bc6",
+   "date": "2026-12-29",
+   "title": "İlan Metni - (https://dosyamerkez.saglik.gov.tr). - Sağlık Bakanlığı",
+   "summary": "",
+   "source": "Sağlık Bakanlığı",
+   "official": true,
+   "tag": "Kadro",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yem5YOFdGcDBjcjJRS0s5MUpEMzNpZExTeUxGRFUwUXd0elE4Z2NPUU90ZlQ5bVNITXhMdElESnVvX3lVcVplVXlCNDNrS29KQlpMbkU2dGFCOU1UaDU5N3V5SXB0amJNMFVkWVlEMF96WTdiSUE?oc=5",
+   "host": "dosyamerkez.saglik.gov.tr"
+  },
+  {
    "id": "oto-473b6957b0",
    "date": "2026-12-28",
    "title": "Bakan Memişoğlu Ambulans ve UMKE Araçları Hizmete Alım Töreni’ne Katıldı",
@@ -437,7 +448,7 @@
   }
  ],
  "meta": {
-  "checkedAt": "2026-12-30T22:57:44Z",
+  "checkedAt": "2026-12-31T13:29:11Z",
   "kilavuzUrl": null,
   "lead": "Bakanlık 12.966 hemşire alımını duyurdu; ÖSYM kılavuzu, tercih tarihleri ve hastane listesi henüz açıklanmadı.",
   "lisans": null,
